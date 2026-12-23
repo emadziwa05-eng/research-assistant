@@ -506,18 +506,6 @@
    ]
   },
   {
-   "id": "uzh",
-   "name": "University of Zurich",
-   "group": "institute",
-   "home": "https://www.news.uzh.ch/en.html",
-   "feeds": [
-    "https://www.news.uzh.ch/uzhNewsFeeds/news/en/allnews"
-   ],
-   "weight": 1,
-   "focused": false,
-   "require": "peace|security|conflict|\\bwars?\\b|weapon|defen[cs]e|international law|human rights|geopoliti|diploma|disarm|quantum|neurotech|governance"
-  },
-  {
    "id": "arxiv",
    "name": "arXiv",
    "group": "papers",
