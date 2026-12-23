@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-23T19:08:03Z",
+ "updated": "2026-12-23T20:10:43Z",
  "items": [
+  {
+   "id": "7cac017246e830c6",
+   "title": "Update 381 – IAEA Director General Statement on Situation in Ukraine",
+   "link": "http://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
+   "date": "2026-12-23T18:23:57Z",
+   "summary": "",
+   "source": "iaea",
+   "name": "IAEA",
+   "group": "un",
+   "topics": [
+    "nuclear"
+   ]
+  },
   {
    "id": "efa3a3f3b193f76b",
    "title": "How to Design Judicial Review of AI Shutdown Orders",
@@ -80,6 +93,19 @@
    ]
   },
   {
+   "id": "02e94133b4e8939c",
+   "title": "In The Gambia v. Myanmar, the ICJ Recognizes Acts of Sexual and Gender-Based Violence as Acts of Genocide",
+   "link": "https://www.justsecurity.org/179839/gambia-v-myanmar-gender-violence-genocide/?utm_source=rss&utm_medium=rss&utm_campaign=gambia-v-myanmar-gender-violence-genocide",
+   "date": "2026-12-22T14:14:39Z",
+   "summary": "The decision marks the first time the Court recognized acts of sexual and gender-based violence as evidence of genocidal intent.",
+   "source": "justsecurity",
+   "name": "Just Security",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
    "id": "18293e18fd30ef76",
    "title": "Collection: The Gambia v. Myanmar at the International Court of Justice",
    "link": "https://www.justsecurity.org/166036/collection-gambia-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=collection-gambia-myanmar-icj",
@@ -87,6 +113,32 @@
    "summary": "This collection brings together analysis of the landmark International Court of Justice judgment against Myanmar.",
    "source": "justsecurity",
    "name": "Just Security",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "a0d56d5be0b51d81",
+   "title": "[New publication] New manual strengthens international criminal law teaching in Ukraine",
+   "link": "https://www.asser.nl/news/new-publication-new-manual-strengthens-international-criminal-law-teaching-in-ukraine/",
+   "date": "2026-12-22T12:00:00Z",
+   "summary": "A new manual aims to help Ukrainian law schools prepare future legal professionals to address international crimes and support justice and accountability. The Asser Institute and the EUAM Trust Through Justice project launched the updated Manual on teaching international criminal law, developed…",
+   "source": "asser",
+   "name": "Asser Institute",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "d725f1f51dcbe98a",
+   "title": "The Makkah Alliance’s First Test: Collective Self-defense Against the Houthis",
+   "link": "https://opiniojuris.org/2026/12/22/the-makkah-alliances-first-test-collective-self-defense-against-the-houthis/",
+   "date": "2026-12-22T11:00:00Z",
+   "summary": "[Dr. Nora Salem is a Senior Scientist, Research Network Democracy and Human Rights, Institute of Constitutional and Administrative Law, University of Vienna, Austria.] On 7 August 2026, Saudi Arabia, Pakistan and Turkey signed the Makkah Joint Defence Agreement (Makkah Accord), under which an armed…",
+   "source": "opinio",
+   "name": "Opinio Juris",
    "group": "law",
    "topics": [
     "law"
@@ -114,6 +166,19 @@
    "group": "un",
    "topics": [
     "cbw"
+   ]
+  },
+  {
+   "id": "e0b2f07245244c33",
+   "title": "Assessment of the Impact of Brain-Computer Interfaces for Military Applications",
+   "link": "https://www.rand.org/pubs/research_reports/RRA3874-1.html",
+   "date": "2026-12-22T08:30:00Z",
+   "summary": "The authors consider the state of the art and near-term and far-term potential of brain-computer interface (BCI) technology for the U.S. Department of War and make recommendations on investment priorities regarding BCI technology.",
+   "source": "rand",
+   "name": "RAND",
+   "group": "institute",
+   "topics": [
+    "neurotech"
    ]
   },
   {
@@ -151,7 +216,9 @@
    "source": "lieber",
    "name": "Articles of War, Lieber Institute",
    "group": "law",
-   "topics": []
+   "topics": [
+    "ihl"
+   ]
   },
   {
    "id": "3c997070b3a23cbf",
@@ -178,7 +245,7 @@
    "name": "Articles of War, Lieber Institute",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
    ]
   },
   {
@@ -194,6 +261,32 @@
     "conventional",
     "dual-use",
     "disarmament"
+   ]
+  },
+  {
+   "id": "8d2f4f265d787589",
+   "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+   "date": "2026-12-21T12:00:00Z",
+   "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "d09632ac3da74b6d",
+   "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+   "date": "2026-12-21T12:00:00Z",
+   "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country…",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "topics": [
+    "peacebuilding"
    ]
   },
   {
@@ -261,7 +354,7 @@
    "group": "law",
    "topics": [
     "dual-use",
-    "law"
+    "ihl"
    ]
   },
   {
@@ -275,7 +368,8 @@
    "group": "institute",
    "topics": [
     "ai-governance",
-    "dual-use"
+    "dual-use",
+    "sti"
    ]
   },
   {
@@ -301,7 +395,8 @@
    "name": "Articles of War, Lieber Institute",
    "group": "law",
    "topics": [
-    "dual-use"
+    "dual-use",
+    "law"
    ]
   },
   {
@@ -318,6 +413,19 @@
    ]
   },
   {
+   "id": "e536a20106fcf025",
+   "title": "Tim Rühlig's Commentary cited in El Mundo",
+   "link": "https://www.iss.europa.eu/press/tim-ruhligs-commentary-cited-el-mundo",
+   "date": "2026-12-18T15:08:18Z",
+   "summary": "marianna.liana… Fri, 12/18/2026 - 16:08 Tim Rühlig's Commentary, 'The weak point: Why pharmaceutical security belongs at the heart of European defence' , was cited by El Mundo in an article examining China's dominance in the biotechnology industry. The article highlights Tim's findings on Europe's…",
+   "source": "euiss",
+   "name": "EU Institute for Security Studies",
+   "group": "institute",
+   "topics": [
+    "sti"
+   ]
+  },
+  {
    "id": "990a62240068a0fd",
    "title": "Japan Should Uphold, Not Undermine, ICC’s Independence",
    "link": "https://www.hrw.org/news/2026/12/18/japan-should-uphold-not-undermine-iccs-independence",
@@ -331,11 +439,24 @@
    ]
   },
   {
+   "id": "756a7a05ce40d569",
+   "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+   "date": "2026-12-18T12:00:00Z",
+   "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
    "id": "5de58ca91198c5ec",
    "title": "Iran, AI, Ukraine and the ‘New Yalta’: How 2026 changed the world",
    "link": "https://www.chathamhouse.org/2026/12/iran-ai-ukraine-and-new-yalta-how-2026-changed-world-independent-thinking-podcast",
    "date": "2026-12-18T11:20:55Z",
-   "summary": "Iran, AI, Ukraine and the ‘New Yalta’: How 2026 changed the world Audio sseth.drupal@c… 18 December 2026 On this week’s episode of Independent Thinking, our experts look back at the big international moments of 2026. It has been a tumultuous year. The conflicts of 2026 and their repercussions have…",
+   "summary": "On this week’s episode of Independent Thinking, our experts look back at the big international moments of 2026. It has been a tumultuous year. The conflicts of 2026 and their repercussions have cast doubt on many previously held certainties, from international alliances to American military power…",
    "source": "chatham",
    "name": "Chatham House",
    "group": "institute",
@@ -353,7 +474,8 @@
    "name": "SIPRI",
    "group": "institute",
    "topics": [
-    "conventional"
+    "conventional",
+    "sti"
    ]
   },
   {
@@ -379,7 +501,20 @@
    "name": "ICRC",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
+   ]
+  },
+  {
+   "id": "d1b4fac6a7ed32b7",
+   "title": "North Korea’s Emerging Drone-Enabled Way of War",
+   "link": "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/",
+   "date": "2026-12-18T08:30:12Z",
+   "summary": "What lessons has North Korea learned from the Russo-Ukrainian War, and how will these lessons drive North Korea’s military innovation? Since North Korea strengthened its military cooperation with Russia and dispatched its four special operations brigades to Russia two years ago, North Korea has…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "sti"
    ]
   },
   {
@@ -391,14 +526,16 @@
    "source": "cset",
    "name": "CSET Georgetown",
    "group": "institute",
-   "topics": []
+   "topics": [
+    "sti"
+   ]
   },
   {
    "id": "c902905d546285dc",
    "title": "New Fact Sheet on Weapons Proliferation in Ukraine",
    "link": "https://www.smallarmssurvey.org/highlight/new-fact-sheet-weapons-proliferation-ukraine",
    "date": "2026-12-17T17:40:30Z",
-   "summary": "New Fact Sheet on Weapons Proliferation in Ukraine Katie Lazaro 17 December, 2026",
+   "summary": "Katie Lazaro 17 December, 2026",
    "source": "sas",
    "name": "Small Arms Survey",
    "group": "institute",
@@ -411,7 +548,7 @@
    "title": "Countries advance efforts to uphold chemical weapons ban at annual national authorities meeting",
    "link": "https://www.opcw.org/media-centre/news/2026/11/countries-advance-efforts-uphold-chemical-weapons-ban-annual-national",
    "date": "2026-12-17T14:38:47Z",
-   "summary": "Countries advance efforts to uphold chemical weapons ban at annual national authorities meeting Participants pose for a group photo during the 28th Annual Meeting of National Authorities (AMNA) at OPCW Headquarters in The Hague. (Photo: OPCW) THE HAGUE, Netherlands— 20 November 2026 — More than 200…",
+   "summary": "Participants pose for a group photo during the 28th Annual Meeting of National Authorities (AMNA) at OPCW Headquarters in The Hague. (Photo: OPCW) THE HAGUE, Netherlands— 20 November 2026 — More than 200 participants representing 136 States Parties from all geographic regions gathered at the…",
    "source": "opcw",
    "name": "OPCW",
    "group": "un",
@@ -429,7 +566,8 @@
    "name": "EU Non-Proliferation and Disarmament Consortium",
    "group": "institute",
    "topics": [
-    "cbw"
+    "cbw",
+    "sti"
    ]
   },
   {
@@ -472,6 +610,19 @@
    ]
   },
   {
+   "id": "5dd4843e9b4631a5",
+   "title": "Enforcement, jus cogens and the Veto: The Future of the ICJ’s Gambia v. Myanmar Judgement",
+   "link": "https://opiniojuris.org/2026/12/17/enforcement-jus-cogens-and-the-veto-the-future-of-the-icjs-gambia-v-myanmar-judgement/",
+   "date": "2026-12-17T13:00:00Z",
+   "summary": "[Carlo Carvajal Aguilar is a PhD Researcher in the Research Group of Public International Law and International Relations at the Pompeu Fabra University (Barcelona). Diego E. Sanchez Borjas is a PhD “Ramón Areces” Researcher in the Research Group of Public International Law and International…",
+   "source": "opinio",
+   "name": "Opinio Juris",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
    "id": "e240f03850d10d16",
    "title": "[Save the date] Military AI and the push for regulation: Course returns in 2027",
    "link": "https://www.asser.nl/news/save-the-date-military-ai-and-the-push-for-regulation-course-returns-in-2027/",
@@ -482,7 +633,60 @@
    "group": "law",
    "topics": [
     "ai-military",
-    "ai-governance"
+    "ai-governance",
+    "law"
+   ]
+  },
+  {
+   "id": "9bbe4ede45f6c691",
+   "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+   "date": "2026-12-17T12:00:00Z",
+   "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger…",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "a206be829916e399",
+   "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+   "date": "2026-12-17T12:00:00Z",
+   "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "6e77c50f0517628e",
+   "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+   "date": "2026-12-17T12:00:00Z",
+   "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation…",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "fb2241aa5ccbac05",
+   "title": "Starlink’s Services Disruption in the Ukraine War: Direct Responsibility or Complicity of the State?",
+   "link": "https://opiniojuris.org/2026/12/17/starlinks-services-disruption-in-the-ukraine-war-direct-responsibility-or-complicity-of-the-state/",
+   "date": "2026-12-17T11:00:00Z",
+   "summary": "[Ludovica Di Lullo is Adjunct Professor of International Law at the University of Perugia.] Since February 2022, Starlink, a ‘mega constellation’ of communication satellites operated by SpaceX, and its military segment Starshield, have become integral to the Ukrainian defence, supporting drone…",
+   "source": "opinio",
+   "name": "Opinio Juris",
+   "group": "law",
+   "topics": [
+    "law"
    ]
   },
   {
@@ -509,6 +713,19 @@
     "ai-governance",
     "nuclear",
     "cyber"
+   ]
+  },
+  {
+   "id": "8b0f0bfeb3af5491",
+   "title": "Too Little, Too Late: No Ambition in Germany’s Fourth National Action Plan (NAP) on Women, Peace and Security (WPS)",
+   "link": "https://blog.prif.org/2026/12/17/too-little-too-late-no-ambition-in-germanys-fourth-national-action-plan-nap-on-women-peace-and-security-wps/",
+   "date": "2026-12-17T09:41:00Z",
+   "summary": "On 9 December 2026, the German Federal Government adopted its fourth National Action Plan on the Women, Peace and Security Agenda, almost two years after its predecessor expired. The revised plan refers to both digital and technological challenges, yet the absence of a concrete budget, a disregard…",
+   "source": "prif",
+   "name": "PRIF Blog",
+   "group": "institute",
+   "topics": [
+    "peacebuilding"
    ]
   },
   {
@@ -542,7 +759,7 @@
    "title": "2026 Arms Control Person of the Year",
    "link": "https://www.armscontrol.org/node/15620",
    "date": "2026-12-16T21:15:33Z",
-   "summary": "2026 Arms Control Person of the Year Vote Now ryan@armscontrol.org Wed, 12/16/2026 - 16:15 Slide Image Slide URL link https://www.armscontrol.org/acpoy/2026",
+   "summary": "Vote Now ryan@armscontrol.org Wed, 12/16/2026 - 16:15 Slide Image Slide URL link https://www.armscontrol.org/acpoy/2026",
    "source": "aca",
    "name": "Arms Control Association",
    "group": "institute",
@@ -555,7 +772,7 @@
    "title": "2026 Arms Control Person(s) of the Year Nominees Announced",
    "link": "https://www.armscontrol.org/pressroom/2026-12/2026-arms-control-persons-year-nominees-announced",
    "date": "2026-12-16T20:48:16Z",
-   "summary": "2026 Arms Control Person(s) of the Year Nominees Announced ryan@armscontrol.org Wed, 12/16/2026 - 15:48",
+   "summary": "ryan@armscontrol.org Wed, 12/16/2026 - 15:48",
    "source": "aca",
    "name": "Arms Control Association",
    "group": "institute",
@@ -577,6 +794,19 @@
    ]
   },
   {
+   "id": "c248090179e303fa",
+   "title": "Engineering Torture: Israel’s Blockade of Reconstruction and Extreme Weather",
+   "link": "https://opiniojuris.org/2026/12/16/engineering-torture-israels-blockade-of-reconstruction-and-extreme-weather/",
+   "date": "2026-12-16T15:00:00Z",
+   "summary": "[Dr Shahd Hammouri is a Senior Lecturer in Law at the University of Kent, and a Senior Legal Consultant at Law for Palestine. She is the author of Corporate War Profiteering and International Law (CUP, 2027) and the co-author of The Gaza Tribunal: British Complicity in Genocide (Pluto Press…",
+   "source": "opinio",
+   "name": "Opinio Juris",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
    "id": "b9eba2d1e422f0d5",
    "title": "Stepping back from the nuclear brink: The case for non-offensive defence in NATO",
    "link": "https://www.sipri.org/commentary/essay/2026/stepping-back-nuclear-brink-case-non-offensive-defence-nato",
@@ -590,6 +820,19 @@
    ]
   },
   {
+   "id": "4354e599c7bc1232",
+   "title": "Peacemaking in Liberia and Sierra Leone: What Makes Peace Last?",
+   "link": "https://www.gcsp.ch/multimedia/peacemaking-liberia-and-sierra-leone-what-makes-peace-last",
+   "date": "2026-12-16T14:39:37Z",
+   "summary": "Antoine Wed, 12/16/2026 - 15:39 Why do some countries relapse into conflict after peace agreements, while others manage to sustain peace despite persistent political, economic, and institutional fragilities? More than two decades after the end of their civil wars, Liberia and Sierra Leone offer…",
+   "source": "gcsp",
+   "name": "Geneva Centre for Security Policy",
+   "group": "institute",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
    "id": "3206a26f74d43d7f",
    "title": "3D-Printed Ammunition: Technical Feasibility and EU Policy Challenges",
    "link": "https://nonproliferation.eu/3d-printed-ammunition-technical-feasibility-and-eu-policy-challenges/",
@@ -600,7 +843,21 @@
    "group": "institute",
    "topics": [
     "conventional",
-    "dual-use"
+    "dual-use",
+    "sti"
+   ]
+  },
+  {
+   "id": "e6b8609fb7cdb2fd",
+   "title": "Symposium on Propaganda for War: A View from Ukraine – How Propaganda Turns Children into Soldiers",
+   "link": "https://opiniojuris.org/2026/12/16/symposium-on-propaganda-for-war-a-view-from-ukraine-how-propaganda-turns-children-into-soldiers/",
+   "date": "2026-12-16T13:00:00Z",
+   "summary": "[The Reckoning Project’s media team pursues justice through journalistic work, translating legal evidence into stories that shape understanding and accountability.] Amidst the discussions on the application of international law to propaganda for war, we must not lose sight of the human dimension…",
+   "source": "opinio",
+   "name": "Opinio Juris",
+   "group": "law",
+   "topics": [
+    "law"
    ]
   },
   {
@@ -630,6 +887,32 @@
    ]
   },
   {
+   "id": "f7d4eb405070f46c",
+   "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+   "date": "2026-12-16T12:00:00Z",
+   "summary": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "71c6db45a49c77af",
+   "title": "Security Council LIVE: How do we make peace last?",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169013",
+   "date": "2026-12-16T12:00:00Z",
+   "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best…",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
    "id": "586109c81f9f6d55",
    "title": "Climate, Peace and Security Fact Sheet: Syria (2026)",
    "link": "https://www.sipri.org/publications/2026/partner-publications/climate-peace-and-security-fact-sheet-syria-2026",
@@ -638,7 +921,22 @@
    "source": "sipri",
    "name": "SIPRI",
    "group": "institute",
-   "topics": []
+   "topics": [
+    "climate"
+   ]
+  },
+  {
+   "id": "a894a1138fa0e7a1",
+   "title": "Symposium on Propaganda for War: Caging Minds – Militarised Indoctrination as a Legal Wrong",
+   "link": "https://opiniojuris.org/2026/12/16/symposium-on-propaganda-for-war-caging-minds-militarised-indoctrination-as-a-legal-wrong/",
+   "date": "2026-12-16T11:00:00Z",
+   "summary": "[Dr Tsvetelina van Benthem is a Lecturer in Law and Director of Global Law Programmes at the University of Reading and a Lecturer in International Law at the University of Oxford. She is a senior legal advisor at The Reckoning Project.] Introduction Children living in occupied Ukrainian territories…",
+   "source": "opinio",
+   "name": "Opinio Juris",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
   },
   {
    "id": "1ab63b7e51b142f7",
@@ -691,7 +989,7 @@
    "name": "Articles of War, Lieber Institute",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
    ]
   },
   {
@@ -703,7 +1001,9 @@
    "source": "cset",
    "name": "CSET Georgetown",
    "group": "institute",
-   "topics": []
+   "topics": [
+    "sti"
+   ]
   },
   {
    "id": "22fcd524d6776d7c",
@@ -715,7 +1015,21 @@
    "name": "Geneva Academy",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
+   ]
+  },
+  {
+   "id": "65e4df661c93482a",
+   "title": "DHS hunts aging encryption as AI advances rattle officials",
+   "link": "https://www.defenseone.com/threats/2026/12/dhs-intelligence-arm-hunts-aging-encryption-ai-advances-rattle-officials/417798/",
+   "date": "2026-12-15T16:00:00Z",
+   "summary": "The Office of Intelligence and Analysis is asking vendors to help it find vulnerable cryptography and prep for quantum-resistant upgrades.",
+   "source": "defenseone",
+   "name": "Defense One",
+   "group": "news",
+   "topics": [
+    "quantum",
+    "ai-governance"
    ]
   },
   {
@@ -727,7 +1041,9 @@
    "source": "unidir",
    "name": "UNIDIR",
    "group": "un",
-   "topics": []
+   "topics": [
+    "peacebuilding"
+   ]
   },
   {
    "id": "ce656fed9dc55fa8",
@@ -758,6 +1074,19 @@
    ]
   },
   {
+   "id": "22001f56c7ad71b8",
+   "title": "ICRC President: International Law in a Divided World – Part II",
+   "link": "https://www.icrc.org/en/statement/icrc-president-international-law-divided-world-geneva-graduate-institute",
+   "date": "2026-12-15T14:15:23Z",
+   "summary": "",
+   "source": "icrc",
+   "name": "ICRC",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
    "id": "00cc4adcf12cc8a2",
    "title": "The Politics of Verification in Frontier AI Governance",
    "link": "https://arxiv.org/abs/2612.24531v2",
@@ -779,7 +1108,9 @@
    "source": "sipri",
    "name": "SIPRI",
    "group": "institute",
-   "topics": []
+   "topics": [
+    "peacebuilding"
+   ]
   },
   {
    "id": "0f2c05fdd05778a1",
@@ -797,7 +1128,7 @@
    "title": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council",
    "link": "https://www.opcw.org/media-centre/speeches-statements/2026/12/statement-director-general-opcw-sabrina-dallafior-united-0",
    "date": "2026-12-15T12:50:03Z",
-   "summary": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council ppuhm Tue 15/12/2026 - 13:50 As delivered New York–14 December 2026 Mr. President, Distinguished Members of the Security Council, Thank you for the opportunity to update the Council on the work…",
+   "summary": "ppuhm Tue 15/12/2026 - 13:50 As delivered New York–14 December 2026 Mr. President, Distinguished Members of the Security Council, Thank you for the opportunity to update the Council on the work of the Organisation for the Prohibition of Chemical Weapons (OPCW) in the Syrian Arab Republic. Let me…",
    "source": "opcw",
    "name": "OPCW",
    "group": "un",
@@ -810,7 +1141,7 @@
    "title": "Director-General Sabrina Dallafior updates UN Security Council on OPCW’s work in the Syrian Arab Republic",
    "link": "https://www.opcw.org/media-centre/news/2026/12/director-general-sabrina-dallafior-updates-un-security-council-opcws-work",
    "date": "2026-12-15T12:17:51Z",
-   "summary": "Director-General Sabrina Dallafior updates UN Security Council on OPCW’s work in the Syrian Arab Republic Sabrina Dallafior, Director-General of the Organisation for the Prohibition of Chemical Weapons (OPCW), briefs the Security Council meeting on the situation in the Middle East (Syria). (UN…",
+   "summary": "Sabrina Dallafior, Director-General of the Organisation for the Prohibition of Chemical Weapons (OPCW), briefs the Security Council meeting on the situation in the Middle East (Syria). (UN Photo/Manuel Elías) New York —14 December 2026— OPCW Director-General Sabrina Dallafior updated the UN…",
    "source": "opcw",
    "name": "OPCW",
    "group": "un",
@@ -823,7 +1154,7 @@
    "title": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council",
    "link": "https://www.opcw.org/media-centre/news/2026/12/statement-director-general-opcw-sabrina-dallafior-united-nations-security",
    "date": "2026-12-15T12:09:32Z",
-   "summary": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council New York–14 December 2026 Mr. President, Distinguished Members of the Security Council, Thank you for the opportunity to update the Council on the work of the Organisation for the Prohibition of…",
+   "summary": "New York–14 December 2026 Mr. President, Distinguished Members of the Security Council, Thank you for the opportunity to update the Council on the work of the Organisation for the Prohibition of Chemical Weapons (OPCW) in the Syrian Arab Republic. Let me start by expressing my appreciation to High…",
    "source": "opcw",
    "name": "OPCW",
    "group": "un",
@@ -843,6 +1174,32 @@
    "topics": [
     "ai-military",
     "ai-governance",
+    "ihl"
+   ]
+  },
+  {
+   "id": "72694ebe941b18d3",
+   "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+   "date": "2026-12-15T12:00:00Z",
+   "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders still too often lack influence, funding and protection –…",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "60c69da5af7c5fa4",
+   "title": "Symposium on Propaganda for War: The Temporal Scope of the Prohibition of Propaganda for War",
+   "link": "https://opiniojuris.org/2026/12/15/symposium-on-propaganda-for-war-the-temporal-scope-of-the-prohibition-of-propaganda-for-war/",
+   "date": "2026-12-15T11:00:00Z",
+   "summary": "[Dr Tsvetelina van Benthem is a Lecturer in Law and Director of Global Law Programmes at the University of Reading and a Lecturer in International Law at the University of Oxford. She is also a senior legal advisor at The Reckoning Project. Wendy Betts is the Legal Director at The Reckoning…",
+   "source": "opinio",
+   "name": "Opinio Juris",
+   "group": "law",
+   "topics": [
     "law"
    ]
   },
@@ -897,6 +1254,19 @@
    ]
   },
   {
+   "id": "532b560771e7cf85",
+   "title": "Symposium on Propaganda for War: Reflections on War Propaganda and Free Expression Standards",
+   "link": "https://opiniojuris.org/2026/12/15/symposium-on-propaganda-for-war-reflections-on-war-propaganda-and-free-expression-standards/",
+   "date": "2026-12-15T09:00:00Z",
+   "summary": "[Professor Evelyn Mary Aswad is the Herman G. Kaiser Chair in International Law at the University of Oklahoma College of Law and the director of its Center for International Business & Human Rights.] Since Russia’s illegal invasion of Ukraine in 2022, the European Union (EU) has, inter alia…",
+   "source": "opinio",
+   "name": "Opinio Juris",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
    "id": "42be414068510b80",
    "title": "Beyond Usefulness: A Child-Rights and AI-Governance Audit of AIEdTech Tools for Teachers",
    "link": "https://arxiv.org/abs/2612.24037v1",
@@ -914,7 +1284,7 @@
    "title": "Return of the Moat: Defensive Rewilding Is the New Ally",
    "link": "https://www.gcsp.ch/publications/return-moat-defensive-rewilding-new-ally",
    "date": "2026-12-15T02:55:48Z",
-   "summary": "Return of the Moat: Defensive Rewilding Is the New Ally Antoine Tue, 12/15/2026 - 03:55 In Focus Global In an era of modern warfare where tech and AI seem to be king, there is a quiet revival of what could be called a “green queen” – the use of mother nature as protector and dependable regenerative…",
+   "summary": "Antoine Tue, 12/15/2026 - 03:55 In Focus Global In an era of modern warfare where tech and AI seem to be king, there is a quiet revival of what could be called a “green queen” – the use of mother nature as protector and dependable regenerative ally against aggression and invasion. From Finland to…",
    "source": "gcsp",
    "name": "Geneva Centre for Security Policy",
    "group": "institute",
@@ -985,7 +1355,8 @@
    "name": "arXiv",
    "group": "papers",
    "topics": [
-    "ai-governance"
+    "ai-governance",
+    "sti"
    ]
   },
   {
@@ -1017,6 +1388,32 @@
    ]
   },
   {
+   "id": "6bc2f2b2d0319375",
+   "title": "A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing",
+   "link": "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing/",
+   "date": "2026-12-14T09:00:20Z",
+   "summary": "Two phenomena are colliding in the defense technology market: a massive infusion of venture capital and cuts to the Pentagon’s independent test and evaluation enterprise. Taken together, they portend a perfect storm of risk, in which the best-capitalized early-movers — not necessarily the best…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "sti"
+   ]
+  },
+  {
+   "id": "2b9877f6673bfcf5",
+   "title": "SWIRMO: The ICRC and the Senegalese armed forces bring together more than 90 states to discuss the law of war",
+   "link": "https://www.icrc.org/en/news-release/swirmo-icrc-and-senegalese-armed-forces-bring-together-more-90-states-discuss-law-war",
+   "date": "2026-12-14T08:00:00Z",
+   "summary": "",
+   "source": "icrc",
+   "name": "ICRC",
+   "group": "law",
+   "topics": [
+    "ihl"
+   ]
+  },
+  {
    "id": "b5430e30fbe41972",
    "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
    "link": "https://cset.georgetown.edu/article/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china/",
@@ -1038,7 +1435,9 @@
    "source": "cset",
    "name": "CSET Georgetown",
    "group": "institute",
-   "topics": []
+   "topics": [
+    "sti"
+   ]
   },
   {
    "id": "0632ce07d6b74ab6",
@@ -1058,7 +1457,7 @@
    "title": "Nigeria’s 2027 election will test AI’s impact on democracy",
    "link": "https://www.chathamhouse.org/2026/12/nigerias-2027-election-will-test-ais-impact-democracy",
    "date": "2026-12-11T16:19:40Z",
-   "summary": "Nigeria’s 2027 election will test AI’s impact on democracy Expert comment thilton.drupal… 11 December 2026 AI and digital systems offer potential solutions to issues that undermined confidence in Nigeria’s last election process. But they also present a significant threat as democracies worldwide…",
+   "summary": "AI and digital systems offer potential solutions to issues that undermined confidence in Nigeria’s last election process. But they also present a significant threat as democracies worldwide grapple with unprecedented cyberthreats. Nigeria’s presidential and National Assembly elections on 16 January…",
    "source": "chatham",
    "name": "Chatham House",
    "group": "institute",
@@ -1071,7 +1470,7 @@
    "title": "Australia fears China tested missile for 'weapon of mass destruction': govt documents",
    "link": "https://www.armscontrol.org/media-citations/afp/2026-12-11",
    "date": "2026-12-11T15:32:46Z",
-   "summary": "Australia fears China tested missile for 'weapon of mass destruction': govt documents ryan@armscontrol.org Fri, 12/11/2026 - 10:32 News Link https://www.afp.com/en/australia-fears-china-tested-missile-weapon-mass-destruc… News Source AFP Cited Arms Control Association News Date Thursday, December…",
+   "summary": "ryan@armscontrol.org Fri, 12/11/2026 - 10:32 News Link https://www.afp.com/en/australia-fears-china-tested-missile-weapon-mass-destruc… News Source AFP Cited Arms Control Association News Date Thursday, December 10, 2026 - 12:00",
    "source": "aca",
    "name": "Arms Control Association",
    "group": "institute",
@@ -1105,6 +1504,19 @@
    "topics": []
   },
   {
+   "id": "20a0fa1c4ec5e2eb",
+   "title": "You Can’t Step Into the Same River Twice: Ahead of the UN Water Conference, Threats to Water Have Changed",
+   "link": "https://www.stimson.org/2026/you-cant-step-into-the-same-river-twice-ahead-of-the-un-water-conference-threats-to-water-have-changed/",
+   "date": "2026-12-11T14:50:53Z",
+   "summary": "As the UN Water Conference convenes, an exploration of how attacks, aid cuts, eroding cooperation, and new demand are reshaping water security.",
+   "source": "stimson",
+   "name": "Stimson Center",
+   "group": "institute",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
    "id": "4b0f99c6f16f72e2",
    "title": "Avoiding a Crisis: US and Chinese Views on Reducing Outer Space Risks",
    "link": "https://www.stimson.org/2026/avoiding-a-crisis-us-and-chinese-views-on-reducing-outer-space-risks/",
@@ -1122,7 +1534,7 @@
    "title": "Belgium provides EUR 280,000 in voluntary funding to enhance OPCW’s work",
    "link": "https://www.opcw.org/media-centre/news/2026/12/belgium-provides-eur-280000-voluntary-funding-enhance-opcws-work",
    "date": "2026-12-11T13:26:52Z",
-   "summary": "Belgium provides EUR 280,000 in voluntary funding to enhance OPCW’s work H.E. Mr Wouter Detavernier, Permanent Representative of the Kingdom of Belgium to the OPCW, and OPCW Director-General Sabrina Dallafior. (Photo: OPCW) The Kingdom of Belgium has contributed EUR 280,000 to the Trust Fund for…",
+   "summary": "H.E. Mr Wouter Detavernier, Permanent Representative of the Kingdom of Belgium to the OPCW, and OPCW Director-General Sabrina Dallafior. (Photo: OPCW) The Kingdom of Belgium has contributed EUR 280,000 to the Trust Fund for Syria Missions and the Trust Fund for Training. The contribution to the…",
    "source": "opcw",
    "name": "OPCW",
    "group": "un",
@@ -1135,7 +1547,7 @@
    "title": "Is the world heading for a new nuclear arms race?",
    "link": "https://www.chathamhouse.org/2026/12/world-heading-new-nuclear-arms-race-independent-thinking-podcast",
    "date": "2026-12-11T12:31:35Z",
-   "summary": "Is the world heading for a new nuclear arms race? Audio sseth.drupal@c… 11 December 2026 On this week’s episode of Independent Thinking, our experts discuss the state of nuclear non-proliferation. Are we entering a new age of nuclear anxiety? Fears over the spread of nuclear weapons are at their…",
+   "summary": "On this week’s episode of Independent Thinking, our experts discuss the state of nuclear non-proliferation. Are we entering a new age of nuclear anxiety? Fears over the spread of nuclear weapons are at their highest in decades. The number of nuclear warheads worldwide is rising, and since the New…",
    "source": "chatham",
    "name": "Chatham House",
    "group": "institute",
@@ -1167,7 +1579,9 @@
    "source": "sipri",
    "name": "SIPRI",
    "group": "institute",
-   "topics": []
+   "topics": [
+    "peacebuilding"
+   ]
   },
   {
    "id": "014e71169fcb4325",
@@ -1214,7 +1628,7 @@
    "title": "2026 Arms Control Person(s) of the Year",
    "link": "https://www.armscontrol.org/acpoy/2026",
    "date": "2026-12-10T15:38:58Z",
-   "summary": "2026 Arms Control Person(s) of the Year ryan@armscontrol.org Thu, 12/10/2026 - 10:38",
+   "summary": "ryan@armscontrol.org Thu, 12/10/2026 - 10:38",
    "source": "aca",
    "name": "Arms Control Association",
    "group": "institute",
@@ -1223,11 +1637,24 @@
    ]
   },
   {
+   "id": "dd016f444995e62d",
+   "title": "The Climate Briefing: Where next for climate progress after COP31?",
+   "link": "https://www.chathamhouse.org/2026/12/climate-briefing-where-next-climate-progress-after-cop31",
+   "date": "2026-12-10T13:25:57Z",
+   "summary": "Audio LToremark 10 December 2026 This episode captures a recent Chatham House event on the geopolitics of climate change and what progress can be made after COP31. COP31 ended without an overarching deal after the longest UN climate talks on record. Disputes over fossil fuels and climate finance…",
+   "source": "chatham",
+   "name": "Chatham House",
+   "group": "institute",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
    "id": "2d54943fe461d6b3",
    "title": "AI is helping to discover new medicines. Is the patent system fit for purpose?",
    "link": "https://www.chathamhouse.org/2026/12/ai-helping-discover-new-medicines-patent-system-fit-purpose",
    "date": "2026-12-10T13:03:21Z",
-   "summary": "AI is helping to discover new medicines. Is the patent system fit for purpose? Expert comment thilton.drupal… 10 December 2026 AI is changing how new medicines are discovered, but the patent system still rests on the idea of a human inventor. Changes to the system may be needed. AI is rapidly…",
+   "summary": "AI is changing how new medicines are discovered, but the patent system still rests on the idea of a human inventor. Changes to the system may be needed. AI is rapidly becoming part of how medicines are discovered. AI tools such as Google DeepMind’s Nobel Prize-winning AlphaFold are becoming…",
    "source": "chatham",
    "name": "Chatham House",
    "group": "institute",
@@ -1258,7 +1685,7 @@
    "name": "Asser Institute",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
    ]
   },
   {
@@ -1271,7 +1698,7 @@
    "name": "ICRC Humanitarian Law and Policy",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
    ]
   },
   {
@@ -1285,7 +1712,8 @@
    "group": "institute",
    "topics": [
     "ai-governance",
-    "dual-use"
+    "dual-use",
+    "sti"
    ]
   },
   {
@@ -1318,7 +1746,7 @@
    "title": "Statement on the Senate Effort to Disapprove of the Flawed U.S.-Saudi Nuclear Cooperation Agreement",
    "link": "https://www.armscontrol.org/pressroom/2026-12/statement-senate-effort-disapprove-flawed-us-saudi-nuclear-cooperation-agreement",
    "date": "2026-12-08T21:17:04Z",
-   "summary": "Statement on the Senate Effort to Disapprove of the Flawed U.S.-Saudi Nuclear Cooperation Agreement Libby Flatoff Tue, 12/08/2026 - 16:17",
+   "summary": "Libby Flatoff Tue, 12/08/2026 - 16:17",
    "source": "aca",
    "name": "Arms Control Association",
    "group": "institute",
@@ -1364,6 +1792,19 @@
    ]
   },
   {
+   "id": "0f5bd5e317a8678e",
+   "title": "From horseback to helicopters: the Mongolian fire rangers combining tradition with tech",
+   "link": "https://www.chathamhouse.org/publications/the-world-today/2026-12/horseback-helicopters-mongolian-fire-rangers-combining",
+   "date": "2026-12-08T13:15:30Z",
+   "summary": "Old ways of tackling wildfires have found new relevance on the Mongolian steppe as the climate crisis intensifies, photographer Michael O Snyder tells Iona Allan. You visited eastern Mongolia last year to photograph groups of rangers on horseback patrolling for wildfires. Is this a longstanding…",
+   "source": "chatham",
+   "name": "Chatham House",
+   "group": "institute",
+   "topics": [
+    "climate"
+   ]
+  },
+  {
    "id": "1c84fcf60036c2ec",
    "title": "Agentic AI Red Teaming Framework in the Military Domain",
    "link": "https://arxiv.org/abs/2612.13035v1",
@@ -1381,7 +1822,7 @@
    "title": "Book reviews: Logic behind Tehran’s nuclear drive and the decade the West lost out",
    "link": "https://www.chathamhouse.org/publications/the-world-today/2026-12/book-reviews-logic-behind-tehrans-nuclear-drive-and-decade",
    "date": "2026-12-08T10:49:11Z",
-   "summary": "Book reviews: Logic behind Tehran’s nuclear drive and the decade the West lost out The World Today iallan.drupal 8 December 2026 A potted selection of reviews from our sister journal ‘International Affairs’, by its editorial coordinator Aroni Sarkar. Iran and the Bomb: The United States, Iran and…",
+   "summary": "A potted selection of reviews from our sister journal ‘International Affairs’, by its editorial coordinator Aroni Sarkar. Iran and the Bomb: The United States, Iran and the Nuclear Question By Sina Azodi, IB Taurus, £20.37 What is the strategic logic of Iran’s civilian nuclear programme and why has…",
    "source": "chatham",
    "name": "Chatham House",
    "group": "institute",
@@ -1413,7 +1854,7 @@
    "name": "ICRC Humanitarian Law and Policy",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
    ]
   },
   {
@@ -1451,7 +1892,9 @@
    "source": "cset",
    "name": "CSET Georgetown",
    "group": "institute",
-   "topics": []
+   "topics": [
+    "sti"
+   ]
   },
   {
    "id": "9812ef00eaf2d08e",
@@ -1488,14 +1931,29 @@
    "source": "lieber",
    "name": "Articles of War, Lieber Institute",
    "group": "law",
-   "topics": []
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "0b62438891143e4f",
+   "title": "The Asser Institute and the International Nuremberg Principles Academy increase cooperation",
+   "link": "https://www.asser.nl/news/the-asser-institute-and-the-international-nuremberg-principles-academy-increase-cooperation/",
+   "date": "2026-12-07T12:00:00Z",
+   "summary": "As pressure on international criminal law institutions continues to mount, the T.M.C. Asser Instituut and the International Nuremberg Principles Academy signed a Memorandum of Understanding (MoU). This agreement reaffirms the shared commitment to strengthening cooperation in international criminal…",
+   "source": "asser",
+   "name": "Asser Institute",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
   },
   {
    "id": "6374b9cbfa03ce15",
    "title": "Ghana President John Dramani Mahama Visits the OPCW",
    "link": "https://www.opcw.org/media-centre/news/2026/12/ghana-president-john-dramani-mahama-visits-opcw",
    "date": "2026-12-07T10:41:27Z",
-   "summary": "Ghana President John Dramani Mahama Visits the OPCW OPCW Director-General Sabrina Dallafior received the President of the Republic of Ghana, H.E. Mr John Dramani Mahama, at the OPCW headquarters. (Photo: OPCW) THE HAGUE, Netherlands—08 December 2026—The Director-General of the OPCW, Sabrina…",
+   "summary": "OPCW Director-General Sabrina Dallafior received the President of the Republic of Ghana, H.E. Mr John Dramani Mahama, at the OPCW headquarters. (Photo: OPCW) THE HAGUE, Netherlands—08 December 2026—The Director-General of the OPCW, Sabrina Dallafior, received the President of the Republic of Ghana…",
    "source": "opcw",
    "name": "OPCW",
    "group": "un",
@@ -1536,7 +1994,9 @@
    "source": "lieber",
    "name": "Articles of War, Lieber Institute",
    "group": "law",
-   "topics": []
+   "topics": [
+    "law"
+   ]
   },
   {
    "id": "2d06b10cd3f34f37",
@@ -1554,7 +2014,7 @@
    "title": "How the UK should push for safer AI",
    "link": "https://www.chathamhouse.org/2026/12/how-uk-should-push-safer-ai",
    "date": "2026-12-04T14:16:49Z",
-   "summary": "How the UK should push for safer AI Expert comment thilton.drupal… 4 December 2026 The UK can use its G20 presidency to lead on securing global guardrails to prevent the loss of control over increasingly powerful AI. But it needs the US and China on board. This week, UK prime minister Andy Burnham…",
+   "summary": "The UK can use its G20 presidency to lead on securing global guardrails to prevent the loss of control over increasingly powerful AI. But it needs the US and China on board. This week, UK prime minister Andy Burnham warned the world was reaching a ‘tipping point’ as he raised concerns about runaway…",
    "source": "chatham",
    "name": "Chatham House",
    "group": "institute",
@@ -1567,7 +2027,7 @@
    "title": "What Are the Real Risks of a Dirty Bomb Attack?",
    "link": "https://www.armscontrol.org/media-citations/war-rocks/2026-12-03-0",
    "date": "2026-12-04T03:35:41Z",
-   "summary": "What Are the Real Risks of a Dirty Bomb Attack? Kelsey Davenport Thu, 12/03/2026 - 22:35 News Link https://warontherocks.com/what-are-the-real-risks-of-a-dirty-bomb-attack/?utm_s… News Source War on the Rocks Cited Kelsey Davenport News Date Wednesday, December 2, 2026 - 12:00",
+   "summary": "Kelsey Davenport Thu, 12/03/2026 - 22:35 News Link https://warontherocks.com/what-are-the-real-risks-of-a-dirty-bomb-attack/?utm_s… News Source War on the Rocks Cited Kelsey Davenport News Date Wednesday, December 2, 2026 - 12:00",
    "source": "aca",
    "name": "Arms Control Association",
    "group": "institute",
@@ -1578,7 +2038,7 @@
    "title": "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?",
    "link": "https://www.armscontrol.org/media-citations/al-jazeera/2026-12-03",
    "date": "2026-12-04T03:34:54Z",
-   "summary": "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia? Kelsey Davenport Thu, 12/03/2026 - 22:34 News Link https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block… News Source Al Jazeera Cited Kelsey Davenport News Date Wednesday, December 2, 2026 - 12:00",
+   "summary": "Kelsey Davenport Thu, 12/03/2026 - 22:34 News Link https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block… News Source Al Jazeera Cited Kelsey Davenport News Date Wednesday, December 2, 2026 - 12:00",
    "source": "aca",
    "name": "Arms Control Association",
    "group": "institute",
@@ -1596,7 +2056,20 @@
    "name": "Geneva Academy",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
+   ]
+  },
+  {
+   "id": "404af1783fd7f481",
+   "title": "Chatham House appoints new Director for Asia-Pacific Programme",
+   "link": "https://www.chathamhouse.org/2026/12/chatham-house-appoints-new-director-asia-pacific-programme",
+   "date": "2026-12-03T16:23:32Z",
+   "summary": "James Kynge will begin the role in January 2027. James Kynge has been announced as the new director of the Asia-Pacific Programme at Chatham House. James joined Chatham House in 2025 as a Senior Research Fellow for China and the World. His research has focused on topics including China’s AI…",
+   "source": "chatham",
+   "name": "Chatham House",
+   "group": "institute",
+   "topics": [
+    "ai-governance"
    ]
   },
   {
@@ -1604,7 +2077,7 @@
    "title": "Trump, Xi and Putin release ‘peace declaration’ from unprecedented summit",
    "link": "https://www.armscontrol.org/media-citations/philadelphia-inquirer/2026-12-03",
    "date": "2026-12-03T15:49:50Z",
-   "summary": "Trump, Xi and Putin release ‘peace declaration’ from unprecedented summit ryan@armscontrol.org Thu, 12/03/2026 - 10:49 News Link https://www.inquirer.com/news/nation-world/united-state-china-russia-talks-2026… News Source Philadelphia Inquirer, The Cited Daryl Kimball News Date Thursday, November…",
+   "summary": "ryan@armscontrol.org Thu, 12/03/2026 - 10:49 News Link https://www.inquirer.com/news/nation-world/united-state-china-russia-talks-2026… News Source Philadelphia Inquirer, The Cited Daryl Kimball News Date Thursday, November 19, 2026 - 12:00",
    "source": "aca",
    "name": "Arms Control Association",
    "group": "institute",
@@ -1615,7 +2088,7 @@
    "title": "Trump, Xi and Putin release ‘peace declaration’ from unprecedented summit",
    "link": "https://www.armscontrol.org/media-citations/asahi-shimbun/2026-12-03",
    "date": "2026-12-03T15:47:41Z",
-   "summary": "Trump, Xi and Putin release ‘peace declaration’ from unprecedented summit ryan@armscontrol.org Thu, 12/03/2026 - 10:47 News Link https://www.asahi.com/ajw/articles/17067394 News Source Asahi Shimbun, The Cited Daryl Kimball News Date Friday, November 20, 2026 - 12:00",
+   "summary": "ryan@armscontrol.org Thu, 12/03/2026 - 10:47 News Link https://www.asahi.com/ajw/articles/17067394 News Source Asahi Shimbun, The Cited Daryl Kimball News Date Friday, November 20, 2026 - 12:00",
    "source": "aca",
    "name": "Arms Control Association",
    "group": "institute",
@@ -1626,7 +2099,7 @@
    "title": "Trump calls it ‘12 out of 10’···Foreign media slam it as “a talk-only spectacle with no diplomatic breakthrough”",
    "link": "https://www.armscontrol.org/media-citations/kyunghyang-shinmun/2026-12-03",
    "date": "2026-12-03T15:27:18Z",
-   "summary": "Trump calls it ‘12 out of 10’···Foreign media slam it as “a talk-only spectacle with no diplomatic breakthrough” ryan@armscontrol.org Thu, 12/03/2026 - 10:27 News Link https://www.khan.co.kr/en/article/202611201339027 News Source The Kyunghyang Shinmun Cited Daryl Kimball News Date Friday, November…",
+   "summary": "ryan@armscontrol.org Thu, 12/03/2026 - 10:27 News Link https://www.khan.co.kr/en/article/202611201339027 News Source The Kyunghyang Shinmun Cited Daryl Kimball News Date Friday, November 20, 2026 - 12:00",
    "source": "aca",
    "name": "Arms Control Association",
    "group": "institute",
@@ -1637,7 +2110,7 @@
    "title": "AI’s environmental footprint is growing in developing and emerging economies. Without strong water governance the impacts will be hard to reverse",
    "link": "https://www.chathamhouse.org/2026/12/ais-environmental-footprint-growing-developing-and-emerging-countries-without-strong-water",
    "date": "2026-12-03T15:21:16Z",
-   "summary": "AI’s environmental footprint is growing in developing and emerging economies. Without strong water governance the impacts will be hard to reverse Expert comment LToremark 3 December 2026 Environmental governance is failing to keep pace with the speed of the data centre rollout. Governments urgently…",
+   "summary": "Expert comment LToremark 3 December 2026 Environmental governance is failing to keep pace with the speed of the data centre rollout. Governments urgently need clearer rules on water use. As the global roll out of AI infrastructure continues to accelerate, the data centres powering it are…",
    "source": "chatham",
    "name": "Chatham House",
    "group": "institute",
@@ -1663,7 +2136,7 @@
    "title": "Opening Statement by Director-General Sabrina Dallafior to the Thirty-First Session of the Conference of the States Parties",
    "link": "https://www.opcw.org/media-centre/speeches-statements/2026/11/opening-statement-director-general-sabrina-dallafior",
    "date": "2026-12-03T09:18:03Z",
-   "summary": "Opening Statement by Director-General Sabrina Dallafior to the Thirty-First Session of the Conference of the States Parties kviray Thu 03/12/2026 - 10:18 Opening Statement by OPCW Director-General Sabrina Dallafior Excellencies, distinguished delegates, good morning and welcome to the Thirty-First…",
+   "summary": "kviray Thu 03/12/2026 - 10:18 Opening Statement by OPCW Director-General Sabrina Dallafior Excellencies, distinguished delegates, good morning and welcome to the Thirty-First Session of the Conference of the States Parties. My thanks go to Ambassador Agustín Vásquez Gómez of El Salvador, as…",
    "source": "opcw",
    "name": "OPCW",
    "group": "un",
@@ -1703,13 +2176,27 @@
    "title": "Quantum poses the next big cybersecurity threat. Urgent preparation is needed",
    "link": "https://www.chathamhouse.org/2026/12/quantum-poses-next-big-cybersecurity-threat-urgent-preparation-needed",
    "date": "2026-12-02T11:48:03Z",
-   "summary": "Quantum poses the next big cybersecurity threat. Urgent preparation is needed Expert comment thilton.drupal… 2 December 2026 AI is already exposing vulnerabilities in critical digital infrastructure, with recent advances raising concerns about the security of widely used cryptographic systems. The…",
+   "summary": "AI is already exposing vulnerabilities in critical digital infrastructure, with recent advances raising concerns about the security of widely used cryptographic systems. The Bank of England and the Financial Conduct Authority recently made a remarkable intervention: they urged financial…",
    "source": "chatham",
    "name": "Chatham House",
    "group": "institute",
    "topics": [
+    "quantum",
     "ai-governance",
     "cyber"
+   ]
+  },
+  {
+   "id": "f878d79331824bea",
+   "title": "Tuition Discount for Spring Intensive Course Participants Admitted to the Executive Master – MAS",
+   "link": "https://geneva-academy.ch/tuition-discount-for-summer-intensive-participants-admitted-to-the-executive-master-mas-in-international-law-in-armed-conflict/",
+   "date": "2026-12-02T10:42:43Z",
+   "summary": "Professionals who participate in one of the Geneva Academy’s Spring Intensive Courses in 2027 are invited to apply to the Executive Master – Master of Advanced Studies (ExMas – MAS) in International Law in Armed Conflict (2027–2029). Participants who are admitted to the programme after completing a…",
+   "source": "genevaacademy",
+   "name": "Geneva Academy",
+   "group": "law",
+   "topics": [
+    "law"
    ]
   },
   {
@@ -1754,7 +2241,7 @@
    "title": "OPCW launches guidelines to prevent misuse of chemicals across global supply chains",
    "link": "https://www.opcw.org/media-centre/news/2026/12/opcw-launches-guidelines-prevent-misuse-chemicals-across-global-supply",
    "date": "2026-12-01T09:21:56Z",
-   "summary": "OPCW launches guidelines to prevent misuse of chemicals across global supply chains THE HAGUE, Netherlands— 1 December 2026 —The Organisation for the Prohibition of Chemical Weapons (OPCW) launched the Indicative Guidelines on Know Your Customer (KYC) in the Chemical Supply Chain , providing…",
+   "summary": "THE HAGUE, Netherlands— 1 December 2026 —The Organisation for the Prohibition of Chemical Weapons (OPCW) launched the Indicative Guidelines on Know Your Customer (KYC) in the Chemical Supply Chain , providing chemical industry stakeholders with practical tools to help prevent the diversion of dual…",
    "source": "opcw",
    "name": "OPCW",
    "group": "un",
@@ -1783,6 +2270,7 @@
    "name": "Articles of War, Lieber Institute",
    "group": "law",
    "topics": [
+    "ihl",
     "law"
    ]
   },
@@ -1812,7 +2300,8 @@
    "topics": [
     "ai-military",
     "ai-governance",
-    "disarmament"
+    "disarmament",
+    "sti"
    ]
   },
   {
@@ -1841,6 +2330,19 @@
    "group": "institute",
    "topics": [
     "nuclear"
+   ]
+  },
+  {
+   "id": "50ec6b59f41be7a1",
+   "title": "Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring",
+   "link": "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/",
+   "date": "2026-11-30T08:00:53Z",
+   "summary": "On Oct. 28, the White House announced the long-awaited results of last year’s Section 232 investigation into robotics and industrial machinery. Finding that the United States relies on imports for most of its robots and machine tools, the investigation determined that reliance “poses risks to the…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "sti"
    ]
   },
   {
@@ -1904,7 +2406,7 @@
    "name": "ICRC Humanitarian Law and Policy",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
    ]
   },
   {
@@ -1954,14 +2456,16 @@
    "source": "lieber",
    "name": "Articles of War, Lieber Institute",
    "group": "law",
-   "topics": []
+   "topics": [
+    "ihl"
+   ]
   },
   {
    "id": "3cd4f1777da8ab30",
    "title": "OPCW takes key step towards designation of laboratories for biotoxin analysis",
    "link": "https://www.opcw.org/media-centre/news/2026/11/opcw-takes-key-step-towards-designation-laboratories-biotoxin-analysis",
    "date": "2026-11-25T11:27:15Z",
-   "summary": "OPCW takes key step towards designation of laboratories for biotoxin analysis The OPCW Conference of the States Parties adopted a decision on the designation of laboratories capable of analysing authentic samples for the presence of biotoxins, as well as guidelines for conducting the relevant…",
+   "summary": "The OPCW Conference of the States Parties adopted a decision on the designation of laboratories capable of analysing authentic samples for the presence of biotoxins, as well as guidelines for conducting the relevant official proficiency tests. (Photo: OPCW) THE HAGUE, Netherlands – 25 November 2026…",
    "source": "opcw",
    "name": "OPCW",
    "group": "un",
@@ -1988,7 +2492,7 @@
    "title": "OPCW honours victims of chemical weapons at Conference of the States Parties",
    "link": "https://www.opcw.org/media-centre/news/2026/11/opcw-honours-victims-chemical-weapons-conference-states-parties",
    "date": "2026-11-25T10:22:14Z",
-   "summary": "OPCW honours victims of chemical weapons at Conference of the States Parties A wreath-laying ceremony and a minute of silence invited participants to reflect on those who have lost their lives or continue to suffer the consequences of chemical weapons use. (Photo: OPCW) THE HAGUE, Netherlands, 25…",
+   "summary": "A wreath-laying ceremony and a minute of silence invited participants to reflect on those who have lost their lives or continue to suffer the consequences of chemical weapons use. (Photo: OPCW) THE HAGUE, Netherlands, 25 November 2026 — Representatives of States Parties, the Hague Municipality…",
    "source": "opcw",
    "name": "OPCW",
    "group": "un",
@@ -2006,7 +2510,9 @@
    "name": "Articles of War, Lieber Institute",
    "group": "law",
    "topics": [
-    "cyber"
+    "neurotech",
+    "cyber",
+    "ihl"
    ]
   },
   {
@@ -2095,7 +2601,8 @@
    "name": "BASIC",
    "group": "institute",
    "topics": [
-    "nuclear"
+    "nuclear",
+    "climate"
    ]
   },
   {
@@ -2119,7 +2626,8 @@
    "name": "ICRC Humanitarian Law and Policy",
    "group": "law",
    "topics": [
-    "law"
+    "ihl",
+    "climate"
    ]
   },
   {
@@ -2225,7 +2733,7 @@
    "group": "law",
    "topics": [
     "transfers",
-    "law"
+    "ihl"
    ]
   },
   {
@@ -2238,7 +2746,7 @@
    "name": "Articles of War, Lieber Institute",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
    ]
   },
   {
@@ -2264,7 +2772,8 @@
    "name": "Geneva Academy",
    "group": "law",
    "topics": [
-    "law"
+    "ihl",
+    "peacebuilding"
    ]
   },
   {
@@ -2291,7 +2800,7 @@
    "name": "Asser Institute",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
    ]
   },
   {
@@ -2342,7 +2851,21 @@
    "group": "law",
    "topics": [
     "ai-military",
-    "ai-governance"
+    "ai-governance",
+    "law"
+   ]
+  },
+  {
+   "id": "f22de738d638da22",
+   "title": "[COP31 side event] Ending ISDS to deliver the transition away from fossil fuels",
+   "link": "https://www.asser.nl/news/cop31-side-event-ending-isds-to-deliver-the-transition-away-from-fossil-fuels/",
+   "date": "2026-11-12T12:00:00Z",
+   "summary": "Asser Institute researcher Stephanie Triefus will moderate a side event at the 31st United Nations Climate Change Conference (COP31) in Antalya, Türkiye, examining how states can end investor-state dispute settlement (ISDS) to accelerate the transition away from fossil fuels. The panel, Unblocking…",
+   "source": "asser",
+   "name": "Asser Institute",
+   "group": "law",
+   "topics": [
+    "climate"
    ]
   },
   {
@@ -2355,7 +2878,7 @@
    "name": "ICRC Humanitarian Law and Policy",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
    ]
   },
   {
@@ -2402,7 +2925,7 @@
    "title": "New update to the Unplanned Explosions at Munitions Sites database",
    "link": "https://www.smallarmssurvey.org/highlight/new-update-unplanned-explosions-munitions-sites-database-0",
    "date": "2026-11-11T10:42:27Z",
-   "summary": "New update to the Unplanned Explosions at Munitions Sites database Katie Lazaro 11 November, 2026",
+   "summary": "Katie Lazaro 11 November, 2026",
    "source": "sas",
    "name": "Small Arms Survey",
    "group": "institute",
@@ -2443,7 +2966,7 @@
    "group": "law",
    "topics": [
     "dual-use",
-    "law"
+    "ihl"
    ]
   },
   {
@@ -2469,7 +2992,7 @@
    "name": "Geneva Academy",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
    ]
   },
   {
@@ -2477,7 +3000,7 @@
    "title": "Frontier AI Safety and Governance 2026: Risk Understanding and Coordinated Governance",
    "link": "https://arxiv.org/abs/2611.12434v2",
    "date": "2026-11-09T13:58:00Z",
-   "summary": "Frontier AI Safety and Governance 2026: Risk Understanding and Coordinated Governance is a key outcome of the AI Safety and Governance Program of World Internet Conference Specialized Committee on AI in 2026. Drawing on the latest developments in frontier AI capabilities and applications, the…",
+   "summary": "is a key outcome of the AI Safety and Governance Program of World Internet Conference Specialized Committee on AI in 2026. Drawing on the latest developments in frontier AI capabilities and applications, the report systematically examines the evolving risk landscape, analyzing key risk areas, their…",
    "source": "arxiv",
    "name": "arXiv",
    "group": "papers",
@@ -2495,7 +3018,8 @@
    "name": "Asser Institute",
    "group": "law",
    "topics": [
-    "ai-governance"
+    "ai-governance",
+    "law"
    ]
   },
   {
@@ -2508,7 +3032,7 @@
    "name": "Articles of War, Lieber Institute",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
    ]
   },
   {
@@ -2650,7 +3174,22 @@
    "source": "lieber",
    "name": "Articles of War, Lieber Institute",
    "group": "law",
-   "topics": []
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "1dafc016aff3d808",
+   "title": "WILPF at COP31: Move the Money from War to Climate Justice!",
+   "link": "https://www.wilpf.org/wilpf-at-cop31-move-the-money-from-war-to-climate-justice/",
+   "date": "2026-11-02T17:59:48Z",
+   "summary": "From 9 to 20 November, WILPF will participate in the 31st session of the Conference of the Parties (COP31) to the United Nations Framework Convention on Climate Change (UNFCCC) in […]",
+   "source": "wilpf",
+   "name": "Reaching Critical Will / WILPF",
+   "group": "institute",
+   "topics": [
+    "climate"
+   ]
   },
   {
    "id": "3531e657e193b7cc",
@@ -2708,7 +3247,8 @@
    "name": "arXiv",
    "group": "papers",
    "topics": [
-    "ai-governance"
+    "ai-governance",
+    "sti"
    ]
   },
   {
@@ -2721,7 +3261,7 @@
    "name": "Geneva Academy",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
    ]
   },
   {
@@ -2759,6 +3299,19 @@
    "name": "Articles of War, Lieber Institute",
    "group": "law",
    "topics": []
+  },
+  {
+   "id": "3cd4093b956ed145",
+   "title": "[Annual T.M.C. Asser Lecture 2026] What role for Europe in the international order - Nathalie Tocci to deliver annual lecture",
+   "link": "https://www.asser.nl/news/annual-tmc-asser-lecture-2026-what-role-for-europe-in-the-international-order-nathalie-tocci-to-deliver-annual-lecture/",
+   "date": "2026-10-28T12:00:00Z",
+   "summary": "Multilateral institutions, international law, and democratic principles no longer shape global affairs as they once did. As Europe shifts toward power, defense, and transactional relationships, what does it risk losing along the way? Professor Nathalie Tocci will address this question at the 11th…",
+   "source": "asser",
+   "name": "Asser Institute",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
   },
   {
    "id": "78afd8e4b9338f56",
@@ -2811,7 +3364,8 @@
    "name": "arXiv",
    "group": "papers",
    "topics": [
-    "ai-governance"
+    "ai-governance",
+    "sti"
    ]
   },
   {
@@ -2936,7 +3490,9 @@
    "source": "unidir",
    "name": "UNIDIR",
    "group": "un",
-   "topics": []
+   "topics": [
+    "law"
+   ]
   },
   {
    "id": "8325c95646238b70",
@@ -2998,7 +3554,7 @@
    "name": "Articles of War, Lieber Institute",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
    ]
   },
   {
@@ -3024,7 +3580,7 @@
    "name": "Articles of War, Lieber Institute",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
    ]
   },
   {
@@ -3045,7 +3601,7 @@
    "title": "New Paper on Counter-improvised Explosive Device Responses for Contemporary Threat Environments",
    "link": "https://www.smallarmssurvey.org/highlight/new-paper-counter-improvised-explosive-device-responses-contemporary-threat-environments",
    "date": "2026-10-20T07:21:41Z",
-   "summary": "New Paper on Counter-improvised Explosive Device Responses for Contemporary Threat Environments Katie Lazaro 20 October, 2026",
+   "summary": "Katie Lazaro 20 October, 2026",
    "source": "sas",
    "name": "Small Arms Survey",
    "group": "institute",
@@ -3165,6 +3721,32 @@
    ]
   },
   {
+   "id": "b27bc2991fd9396e",
+   "title": "Why Navi Pillay’s Nobel Peace Prize resonates in The Hague",
+   "link": "https://www.asser.nl/news/why-navi-pillay-s-nobel-peace-prize-resonates-in-the-hague/",
+   "date": "2026-10-12T12:00:00Z",
+   "summary": "Last week, the Nobel Peace Prize was awarded to Navi Pillay, one of the world’s most prominent advocates of international justice ‘for her efforts to promote peace and international law’. Within hours of the announcement, the United States announced new sanctions against the International Criminal…",
+   "source": "asser",
+   "name": "Asser Institute",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "4271f1aa730b8ccf",
+   "title": "South Asia Dialogue on Peacetime Preparedness for Protection of Civilians in Conflict",
+   "link": "https://www.icrc.org/en/article/south-asia-dialogue-peacetime-preparedness-protection-civilians",
+   "date": "2026-10-10T04:00:45Z",
+   "summary": "",
+   "source": "icrc",
+   "name": "ICRC",
+   "group": "law",
+   "topics": [
+    "ihl"
+   ]
+  },
+  {
    "id": "04ad9a494dd576ca",
    "title": "GC IV Commentary Series – The Prohibition of Deportation and Forcible Transfer",
    "link": "https://lieber.westpoint.edu/prohibition-deportation-forcible-transfer/",
@@ -3185,6 +3767,19 @@
    "name": "Control Arms",
    "group": "institute",
    "topics": []
+  },
+  {
+   "id": "16d7ed4da145dc59",
+   "title": "Influencer, gamer, soldier, spy: the online era of child recruitment and its implications in international law (Part II)",
+   "link": "https://blogs.icrc.org/law-and-policy/2026/10/08/influencer-gamer-soldier-spy-the-online-era-of-child-recruitment-and-its-implications-in-international-law-part-ii/",
+   "date": "2026-10-08T07:37:39Z",
+   "summary": "As social media and gaming platforms create new interfaces between tech-savvy children and armed actors, new questions should be asked regarding how the law prohibiting child recruitment and use in hostilities can be promoted and enforced online. In this two-part post, ICRC Advisers Vanessa Murphy…",
+   "source": "icrc-blog",
+   "name": "ICRC Humanitarian Law and Policy",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
   },
   {
    "id": "8a467890df9306dc",
@@ -3236,7 +3831,7 @@
    "topics": [
     "ai-military",
     "ai-governance",
-    "law"
+    "ihl"
    ]
   },
   {
@@ -3248,7 +3843,9 @@
    "source": "lieber",
    "name": "Articles of War, Lieber Institute",
    "group": "law",
-   "topics": []
+   "topics": [
+    "law"
+   ]
   },
   {
    "id": "edfb61fa28db9891",
@@ -3407,7 +4004,7 @@
    "title": "New HSBA Briefing Paper on Sudan, multipolarity, and the limits of US influence",
    "link": "https://www.smallarmssurvey.org/highlight/new-hsba-briefing-paper-sudan-multipolarity-and-limits-us-influence",
    "date": "2026-09-28T12:47:51Z",
-   "summary": "New HSBA Briefing Paper on Sudan, multipolarity, and the limits of US influence Katie Lazaro 28 September, 2026",
+   "summary": "Katie Lazaro 28 September, 2026",
    "source": "sas",
    "name": "Small Arms Survey",
    "group": "institute",
@@ -3436,7 +4033,8 @@
    "name": "Asser Institute",
    "group": "law",
    "topics": [
-    "dual-use"
+    "dual-use",
+    "law"
    ]
   },
   {
@@ -3449,7 +4047,7 @@
    "name": "Geneva Academy",
    "group": "law",
    "topics": [
-    "law"
+    "ihl"
    ]
   },
   {
@@ -3554,6 +4152,19 @@
    "group": "papers",
    "topics": [
     "ai-governance"
+   ]
+  },
+  {
+   "id": "efcd6b6d29e4b8f5",
+   "title": "[Update] Asser Institute and Clingendael Institute join forces on the resilience of international law",
+   "link": "https://www.asser.nl/news/update-asser-institute-and-clingendael-institute-join-forces-on-the-resilience-of-international-law/",
+   "date": "2026-09-18T12:00:00Z",
+   "summary": "On Monday, the Clingendael Institute and Asser Institute joined forces to organise an event entitled ‘The Resilience of International Law: Creating New Alliances for International Cooperation’. The closed discussion featured a panel composed of René Lefeber (Legal Adviser and Head of the…",
+   "source": "asser",
+   "name": "Asser Institute",
+   "group": "law",
+   "topics": [
+    "law"
    ]
   },
   {

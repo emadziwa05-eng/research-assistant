@@ -2,19 +2,22 @@
  "id": "2026-W52",
  "start": "2026-12-21",
  "end": "2026-12-27",
- "updated": "2026-12-23T19:08:03Z",
- "total": 16,
- "sources": 10,
+ "updated": "2026-12-23T20:10:43Z",
+ "total": 24,
+ "sources": 15,
  "topics": {
+  "nuclear": 5,
   "ai-governance": 3,
-  "nuclear": 4,
   "transfers": 2,
   "space-missiles": 2,
-  "law": 2,
+  "law": 4,
   "cbw": 1,
+  "neurotech": 1,
   "conventional": 4,
+  "ihl": 2,
   "dual-use": 2,
   "disarmament": 3,
+  "peacebuilding": 2,
   "ai-military": 1
  },
  "leading": [
@@ -90,23 +93,62 @@
    ]
   },
   {
-   "id": "69a98bd243c7830d",
-   "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
-   "link": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
-   "date": "2026-12-23T08:30:41Z",
-   "summary": "What a year. In 2026, War on the Rocks members got exclusive, in-depth analysis as the biggest national security stories unfolded: the capture of Venezuelan President Nicolás Maduro, the wars in Iran and Ukraine, the evolving role of AI in war, nuclear risks, the shifting center of transnational…",
-   "source": "wotr",
-   "name": "War on the Rocks",
-   "group": "news",
+   "id": "7cac017246e830c6",
+   "title": "Update 381 – IAEA Director General Statement on Situation in Ukraine",
+   "link": "http://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
+   "date": "2026-12-23T18:23:57Z",
+   "summary": "",
+   "source": "iaea",
+   "name": "IAEA",
+   "group": "un",
    "topics": [
-    "ai-governance",
     "nuclear"
    ]
   }
  ],
  "sections": {
-  "un": [],
+  "un": [
+   {
+    "id": "8d2f4f265d787589",
+    "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+    "date": "2026-12-21T12:00:00Z",
+    "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
+    "source": "un-news",
+    "name": "UN News: Peace and Security",
+    "group": "un",
+    "topics": [
+     "peacebuilding"
+    ]
+   },
+   {
+    "id": "d09632ac3da74b6d",
+    "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+    "date": "2026-12-21T12:00:00Z",
+    "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country…",
+    "source": "un-news",
+    "name": "UN News: Peace and Security",
+    "group": "un",
+    "topics": [
+     "peacebuilding"
+    ]
+   }
+  ],
   "institute": [
+   {
+    "id": "e0b2f07245244c33",
+    "title": "Assessment of the Impact of Brain-Computer Interfaces for Military Applications",
+    "link": "https://www.rand.org/pubs/research_reports/RRA3874-1.html",
+    "date": "2026-12-22T08:30:00Z",
+    "summary": "The authors consider the state of the art and near-term and far-term potential of brain-computer interface (BCI) technology for the U.S. Department of War and make recommendations on investment priorities regarding BCI technology.",
+    "source": "rand",
+    "name": "RAND",
+    "group": "institute",
+    "topics": [
+     "neurotech"
+    ]
+   },
    {
     "id": "f1ffbe730391aa44",
     "title": "Pugwash Workshop on the Effects of a Nuclear War: Bridging Science and Policy",
@@ -162,6 +204,19 @@
   ],
   "law": [
    {
+    "id": "02e94133b4e8939c",
+    "title": "In The Gambia v. Myanmar, the ICJ Recognizes Acts of Sexual and Gender-Based Violence as Acts of Genocide",
+    "link": "https://www.justsecurity.org/179839/gambia-v-myanmar-gender-violence-genocide/?utm_source=rss&utm_medium=rss&utm_campaign=gambia-v-myanmar-gender-violence-genocide",
+    "date": "2026-12-22T14:14:39Z",
+    "summary": "The decision marks the first time the Court recognized acts of sexual and gender-based violence as evidence of genocidal intent.",
+    "source": "justsecurity",
+    "name": "Just Security",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
     "id": "18293e18fd30ef76",
     "title": "Collection: The Gambia v. Myanmar at the International Court of Justice",
     "link": "https://www.justsecurity.org/166036/collection-gambia-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=collection-gambia-myanmar-icj",
@@ -175,6 +230,45 @@
     ]
    },
    {
+    "id": "a0d56d5be0b51d81",
+    "title": "[New publication] New manual strengthens international criminal law teaching in Ukraine",
+    "link": "https://www.asser.nl/news/new-publication-new-manual-strengthens-international-criminal-law-teaching-in-ukraine/",
+    "date": "2026-12-22T12:00:00Z",
+    "summary": "A new manual aims to help Ukrainian law schools prepare future legal professionals to address international crimes and support justice and accountability. The Asser Institute and the EUAM Trust Through Justice project launched the updated Manual on teaching international criminal law, developed…",
+    "source": "asser",
+    "name": "Asser Institute",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "d725f1f51dcbe98a",
+    "title": "The Makkah Alliance’s First Test: Collective Self-defense Against the Houthis",
+    "link": "https://opiniojuris.org/2026/12/22/the-makkah-alliances-first-test-collective-self-defense-against-the-houthis/",
+    "date": "2026-12-22T11:00:00Z",
+    "summary": "[Dr. Nora Salem is a Senior Scientist, Research Network Democracy and Human Rights, Institute of Constitutional and Administrative Law, University of Vienna, Austria.] On 7 August 2026, Saudi Arabia, Pakistan and Turkey signed the Makkah Joint Defence Agreement (Makkah Accord), under which an armed…",
+    "source": "opinio",
+    "name": "Opinio Juris",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "82df0b9efdc3b7e8",
+    "title": "2026 at a Glance – Law of War Transformation and Articles of War Technology Policy",
+    "link": "https://lieber.westpoint.edu/2026-glance-law-war-transformation-articles-war-technology-policy/",
+    "date": "2026-12-21T20:06:04Z",
+    "summary": "",
+    "source": "lieber",
+    "name": "Articles of War, Lieber Institute",
+    "group": "law",
+    "topics": [
+     "ihl"
+    ]
+   },
+   {
     "id": "7eed72ad404016d3",
     "title": "Behind the Controller: What a Drone Course in Kyiv Taught Me About IHL – Part II",
     "link": "https://lieber.westpoint.edu/behind-controller-what-drone-course-kyiv-taught-me-ihl-part-ii/",
@@ -184,7 +278,7 @@
     "name": "Articles of War, Lieber Institute",
     "group": "law",
     "topics": [
-     "law"
+     "ihl"
     ]
    },
    {
@@ -216,6 +310,20 @@
   ],
   "papers": [],
   "news": [
+   {
+    "id": "69a98bd243c7830d",
+    "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
+    "link": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
+    "date": "2026-12-23T08:30:41Z",
+    "summary": "What a year. In 2026, War on the Rocks members got exclusive, in-depth analysis as the biggest national security stories unfolded: the capture of Venezuelan President Nicolás Maduro, the wars in Iran and Ukraine, the evolving role of AI in war, nuclear risks, the shifting center of transnational…",
+    "source": "wotr",
+    "name": "War on the Rocks",
+    "group": "news",
+    "topics": [
+     "ai-governance",
+     "nuclear"
+    ]
+   },
    {
     "id": "420559207bf7f406",
     "title": "State clears potential arms sales for Saudi Arabia, Canada, UK",

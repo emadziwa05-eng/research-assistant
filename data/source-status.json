@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T19:08:03Z",
+ "checked": "2026-12-23T20:10:43Z",
  "feeds": [
   {
    "id": "sipri",
@@ -29,15 +29,17 @@
    "ok": true,
    "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
    "found": 30,
-   "relevant": 2
+   "relevant": 11
   },
   {
    "id": "un-press",
    "name": "UN Press",
    "group": "un",
    "home": "https://press.un.org/en",
-   "ok": false,
-   "error": "no items in feed"
+   "ok": true,
+   "feed": "https://press.un.org/en/rss.xml",
+   "found": 10,
+   "relevant": 0
   },
   {
    "id": "iaea",
@@ -47,7 +49,7 @@
    "ok": true,
    "feed": "https://www.iaea.org/feeds/topnews",
    "found": 15,
-   "relevant": 3
+   "relevant": 4
   },
   {
    "id": "opcw",
@@ -67,7 +69,7 @@
    "ok": true,
    "feed": "https://blogs.icrc.org/law-and-policy/feed/",
    "found": 12,
-   "relevant": 9
+   "relevant": 10
   },
   {
    "id": "lieber",
@@ -87,7 +89,7 @@
    "ok": true,
    "feed": "https://opiniojuris.org/feed/",
    "found": 15,
-   "relevant": 0
+   "relevant": 8
   },
   {
    "id": "justsecurity",
@@ -97,7 +99,7 @@
    "ok": true,
    "feed": "https://www.justsecurity.org/feed/",
    "found": 10,
-   "relevant": 2
+   "relevant": 3
   },
   {
    "id": "lawfare",
@@ -167,7 +169,7 @@
    "ok": true,
    "feed": "https://www.chathamhouse.org/path/whatsnew.xml",
    "found": 50,
-   "relevant": 8
+   "relevant": 11
   },
   {
    "id": "euiss",
@@ -177,7 +179,7 @@
    "ok": true,
    "feed": "https://www.iss.europa.eu/rss.xml",
    "found": 10,
-   "relevant": 0
+   "relevant": 1
   },
   {
    "id": "rand",
@@ -187,7 +189,7 @@
    "ok": true,
    "feed": "https://www.rand.org/pubs/new.xml",
    "found": 20,
-   "relevant": 2
+   "relevant": 3
   },
   {
    "id": "stimson",
@@ -197,7 +199,7 @@
    "ok": true,
    "feed": "https://www.stimson.org/feed/",
    "found": 12,
-   "relevant": 5
+   "relevant": 6
   },
   {
    "id": "sas",
@@ -217,7 +219,7 @@
    "ok": true,
    "feed": "https://www.wilpf.org/feed/",
    "found": 6,
-   "relevant": 0
+   "relevant": 1
   },
   {
    "id": "wotr",
@@ -227,7 +229,7 @@
    "ok": true,
    "feed": "https://warontherocks.com/feed/",
    "found": 100,
-   "relevant": 6
+   "relevant": 9
   },
   {
    "id": "defenseone",
@@ -237,7 +239,7 @@
    "ok": true,
    "feed": "https://www.defenseone.com/rss/all/",
    "found": 23,
-   "relevant": 2
+   "relevant": 3
   },
   {
    "id": "breaking",
@@ -287,7 +289,7 @@
    "ok": true,
    "feed": "https://blog.prif.org/feed/",
    "found": 10,
-   "relevant": 1
+   "relevant": 2
   },
   {
    "id": "basic",
@@ -337,7 +339,7 @@
    "ok": true,
    "feed": "https://www.gcsp.ch/rss.xml",
    "found": 10,
-   "relevant": 1
+   "relevant": 2
   },
   {
    "id": "asser",
@@ -347,7 +349,7 @@
    "ok": true,
    "feed": "https://www.asser.nl/rss",
    "found": 206,
-   "relevant": 18
+   "relevant": 24
   },
   {
    "id": "genevaacademy",
@@ -357,7 +359,7 @@
    "ok": true,
    "feed": "https://www.geneva-academy.ch/rss",
    "found": 10,
-   "relevant": 6
+   "relevant": 7
   },
   {
    "id": "hrw",
@@ -377,7 +379,7 @@
    "ok": true,
    "feed": "https://www.icrc.org/en/rss/news",
    "found": 20,
-   "relevant": 1
+   "relevant": 4
   },
   {
    "id": "arxiv",
@@ -387,7 +389,7 @@
    "ok": true,
    "feed": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22autonomous%20weapons%22%20OR%20abs%3A%22autonomous%20weapon%20systems%22%20OR%20abs%3A%22military%20AI%22%20OR%20abs%3A%22military%20artificial%20intelligence%22%20OR%20abs%3A%22nuclear%20command%22%20OR%20abs%3A%22AI%20arms%20race%22%29%20OR%20%28cat%3Acs.CY%20AND%20%28abs%3A%22AI%20governance%22%20OR%20abs%3A%22international%20security%22%20OR%20abs%3A%22dual-use%22%20OR%20abs%3A%22compute%20governance%22%29%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
    "found": 60,
-   "relevant": 40
+   "relevant": 39
   }
  ]
 }
