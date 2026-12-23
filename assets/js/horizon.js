@@ -58,7 +58,7 @@ function overview(list, story) {
   const newest = [...new Map(list.flatMap((t) => t.signals).map((i) => [i.id, i])).values()].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8);
   return [h("p", { class: "lead" }, "Technologies that could affect international peace and security. Open one to see the law, the latest signals and to add your own assessment."),
     placed ? [...TIMES.slice(1), TIMES[0]].map(([value, label]) => { const here = list.filter((t) => (t.mine.time || "") === value); return here.length > 0 && h("section", { class: "stage" }, h("h2", {}, label), h("div", { class: "techs" }, here.map(card))); }) : h("div", { class: "techs" }, list.map(card)),
-    h("div", { class: "cols after" }, h("section", {}, h("h2", {}, "Latest signals"), newest.length ? signalList(newest, story) : empty("No signals yet", "The monitor looks for new ones every morning.")),
+    h("div", { class: "cols after" }, h("section", {}, h("h2", {}, "Latest signals"), newest.length ? signalList(newest, story) : empty("No signals yet", "The monitor looks for new ones three times a day.")),
       h("aside", {}, h("section", { class: "block" }, h("h2", {}, "Write it up"), h("p", { class: "hint" }, "Brings together the notes, your assessments and the newest signals on every technology."), writer("Horizon scan", list, 5))))];
 }
 
@@ -72,7 +72,7 @@ function detail(t, checked, story) {
       h("section", { class: "block" }, h("h2", {}, "Why it matters"), h("ul", {}, t.matters.map((m) => h("li", {}, m)))),
       h("section", { class: "block" }, h("h2", {}, "Rules and forums"), h("ul", { class: "rules" }, t.rules.map((r) => h("li", {}, h("strong", {}, r.force), h("span", {}, r.text, r.url && [" ", ext(r.url, r.name)]))))),
       h("section", { class: "block" }, h("h2", {}, "What to watch"), h("ul", {}, t.watch.map((w) => h("li", {}, w))), h("p", { class: "hint" }, `Background notes last checked on ${day(checked)}. Confirm them before you cite them.`)),
-      h("section", { class: "block" }, h("h2", {}, "Latest signals"), t.signals.length ? signalList(t.signals.slice(0, 8), story) : empty("No signals in the last 100 days", "The monitor looks for new ones every morning."),
+      h("section", { class: "block" }, h("h2", {}, "Latest signals"), t.signals.length ? signalList(t.signals.slice(0, 8), story) : empty("No signals in the last 100 days", "The monitor looks for new ones three times a day."),
         more.length > 0 && h("details", { class: "fold" }, h("summary", {}, `${more.length} more`), signalList(more, story)))),
     h("aside", {},
       h("section", { class: "block" }, h("h2", {}, "Your assessment"), h("p", { class: "hint" }, "Saved in this browser only."),

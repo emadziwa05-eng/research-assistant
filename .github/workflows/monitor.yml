@@ -2,7 +2,7 @@ name: Update monitor
 
 on:
   schedule:
-    - cron: "23 4 * * *"
+    - cron: "23 4,12,20 * * *"
   workflow_dispatch:
   push:
     branches: [main]

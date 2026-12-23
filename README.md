@@ -13,7 +13,7 @@ This repository is public. It holds only the site and the public news items the 
 
 ## How the monitor updates
 
-`.github/workflows/monitor.yml` runs `scripts/collect.py` every morning. It reads the feeds in `data/sources.json`, tags items with the keywords in `data/topics.json`, and writes the results to `data/`. To add a source, add an entry to `data/sources.json`. Events are kept by hand in `data/events.json`. The notes behind Horizon scanning are in `data/horizon.json`; update its `checked` date whenever you check them.
+`.github/workflows/monitor.yml` runs `scripts/collect.py` three times a day. It reads the feeds in `data/sources.json`, tags items with the keywords in `data/topics.json`, and writes the results to `data/`. To add a source, add an entry to `data/sources.json`. Events are kept by hand in `data/events.json`. The notes behind Horizon scanning are in `data/horizon.json`; update its `checked` date whenever you check them.
 
 ## Run it locally
 

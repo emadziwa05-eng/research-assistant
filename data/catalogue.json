@@ -115,6 +115,9 @@
     {"name":"GIPRI","url":"https://gipri.ch/"},
     {"name":"University of Zurich news","url":"https://www.news.uzh.ch/en.html"},
     {"name":"Helsing (company newsroom)","url":"https://helsing.ai/newsroom"},
+    {"name":"Janes","url":"https://www.janes.com/defence-intelligence-insights/all-defence-news"},
+    {"name":"SpaceWar","url":"https://spacewar.com/"},
+    {"name":"GlobalSecurity.org","url":"https://www.globalsecurity.org/"},
     {"name":"Raincloud Defense (sign-in needed)","url":"https://raincloud.network/"}
   ]
 }

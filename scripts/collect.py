@@ -31,6 +31,7 @@ MAX_BYTES = 6_000_000
 MAX_PER_SOURCE = 60
 SUMMARY_CHARS = 300
 ARTICLES_PER_RUN = 15
+KEEP_PER_NEWS_SOURCE = 60  # busy outlets must not crowd out the rest or slow the site down
 MONTHS = {m: n for n, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
 GROUPS = ["un", "institute", "law", "papers", "news"]
 NOW = dt.datetime.now(dt.timezone.utc)
@@ -102,12 +103,13 @@ def compile_topics(topics):
             patterns.append(re.compile(r"(?<!\w)(" + "|".join(map(re.escape, exact)) + r")(?!\w)"))
         if loose:
             patterns.append(re.compile(r"(?<!\w)(" + "|".join(map(re.escape, loose)) + r")(?!\w)", re.I))
-        compiled.append((topic["id"], patterns))
+        compiled.append((topic["id"], patterns, topic.get("groups")))
     return compiled
 
 
-def tag(text, topics):
-    return [tid for tid, patterns in topics if any(p.search(text) for p in patterns)]
+def tag(text, topics, group=None):
+    """A topic with `groups` applies only to sources in those groups."""
+    return [tid for tid, patterns, groups in topics if (not groups or group in groups) and any(p.search(text) for p in patterns)]
 
 
 def discover(home):
@@ -160,7 +162,7 @@ def read_page(page, known):
 
 
 def topics_for(source, title, summary, topics):
-    return tag(f"{title} {summary}", topics) or source.get("default", [])
+    return tag(f"{title} {summary}", topics, source["group"]) or source.get("default", [])
 
 
 def collect_source(source, topics, known):
@@ -195,6 +197,11 @@ def collect_source(source, topics, known):
             url, entries = attempt(discover(source["home"]))
         except Exception as error:
             errors.append(f"home page: {reason(error)}")
+    for number in range(2, source.get("pages", 1) + 1 if entries else 0):  # older pages of a busy WordPress feed
+        try:
+            entries += read_feed(f"{url}?paged={number}")
+        except Exception:
+            break
     if not entries:
         status["error"] = "; ".join(dict.fromkeys(errors))[:240]
         return status, []
@@ -239,7 +246,9 @@ def same_story(a, b):
 
 
 def score(item, peers, weights):
-    tags = set(item["topics"])
+    tags = set(item["topics"]) - {"defence-tech"}
+    if not tags:
+        return 0  # equipment news stays below the monitor's own subjects
     value = weights.get(item["source"], 1) * 2
     if "ai-military" in tags:
         value += 4
@@ -262,7 +271,7 @@ def build_brief(start, items, weights):
     ranked = sorted(week, key=lambda i: (score(i, week, weights), i["date"]), reverse=True)
     leading, used = [], {}
     for item in ranked:
-        if item["group"] == "papers" or used.get(item["source"], 0) >= 2:
+        if item["group"] == "papers" or item["topics"] == ["defence-tech"] or used.get(item["source"], 0) >= 2:
             continue
         if any(same_story(item, chosen) for chosen in leading):
             continue
@@ -309,7 +318,11 @@ def main():
             merged[item["id"]] = item
     for item in merged.values():  # older items pick up topics added since they were collected
         item["topics"] = topics_for(sources[item["source"]], item["title"], item["summary"], topics)
-    items = sorted(merged.values(), key=lambda i: i["date"], reverse=True)
+    items, kept = [], {}
+    for item in sorted(merged.values(), key=lambda i: i["date"], reverse=True):
+        kept[item["source"]] = kept.get(item["source"], 0) + 1
+        if item["group"] != "news" or kept[item["source"]] <= KEEP_PER_NEWS_SOURCE:
+            items.append(item)
     save(DATA / "monitor.json", {"updated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "items": items})
 
     # Rebuild this week and last week. Older briefs stay as they were written.

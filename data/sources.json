@@ -274,7 +274,8 @@
     "https://breakingdefense.com/feed/"
    ],
    "weight": 1,
-   "focused": false
+   "focused": false,
+   "pages": 2
   },
   {
    "id": "38north",
@@ -294,6 +295,74 @@
    "home": "https://dig.watch/",
    "feeds": [
     "https://dig.watch/feed"
+   ],
+   "weight": 1,
+   "focused": false
+  },
+  {
+   "id": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "home": "https://defence-blog.com/",
+   "feeds": [
+    "https://defence-blog.com/feed/"
+   ],
+   "weight": 1,
+   "focused": false,
+   "pages": 3
+  },
+  {
+   "id": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "home": "https://thedefensepost.com/",
+   "feeds": [
+    "https://thedefensepost.com/feed/"
+   ],
+   "weight": 1,
+   "focused": false,
+   "pages": 3
+  },
+  {
+   "id": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "home": "https://www.realcleardefense.com/",
+   "feeds": [
+    "https://www.realcleardefense.com/index.xml"
+   ],
+   "weight": 1,
+   "focused": false
+  },
+  {
+   "id": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "home": "https://ukdefencejournal.org.uk/",
+   "feeds": [
+    "https://ukdefencejournal.org.uk/feed/"
+   ],
+   "weight": 1,
+   "focused": false
+  },
+  {
+   "id": "thinkdefence",
+   "name": "Think Defence",
+   "group": "news",
+   "home": "https://www.thinkdefence.co.uk/",
+   "feeds": [
+    "https://www.thinkdefence.co.uk/feed/"
+   ],
+   "weight": 1,
+   "focused": false
+  },
+  {
+   "id": "chinadefense",
+   "name": "China Defense Blog",
+   "group": "news",
+   "home": "https://china-defense.blogspot.com/",
+   "feeds": [
+    "https://china-defense.blogspot.com/feeds/posts/default"
    ],
    "weight": 1,
    "focused": false

@@ -44,7 +44,7 @@ async function picksFor(week) {
 
 async function briefView([week]) {
   const index = await load("briefs/index.json");
-  if (!index.length) return [empty("The first brief is on its way", "The monitor collects updates every morning.")];
+  if (!index.length) return [empty("The first brief is on its way", "The monitor collects updates three times a day.")];
   const id = index.some((b) => b.id === week) ? week : index[0].id;
   const [brief, names, events] = await Promise.all([load(`briefs/${id}.json`), topicNames(), upcoming(75)]);
   const picks = await picksFor(id);
@@ -138,7 +138,7 @@ async function eventsView(_, refresh) {
 async function sourcesView() {
   const [status, { direct }] = await Promise.all([load("source-status.json"), load("catalogue.json")]);
   const down = status.feeds.filter((f) => !f.ok);
-  return [h("p", { class: "lead" }, `Read automatically every morning. Last run ${day(status.checked, { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}.`),
+  return [h("p", { class: "lead" }, `Read automatically three times a day. Last run ${day(status.checked, { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}.`),
     down.length > 0 && h("p", { class: "note-warn" }, `Not read on the last run: ${down.map((f) => f.name).join(", ")}.`),
     h("div", { class: "toolgrid" }, Object.entries(GROUPS).map(([g, label]) => h("section", { class: "block" }, h("h2", {}, label), h("ul", {}, status.feeds.filter((f) => f.group === g).map((f) => h("li", {}, ext(f.home, f.name))))))),
     h("section", { class: "block shaded" }, h("h2", {}, "Check these yourself"), h("p", {}, "These sites do not offer a feed this monitor can read, so their updates are not included."), h("div", { class: "chips" }, direct.map((d) => ext(d.url, d.name, "chip"))))];

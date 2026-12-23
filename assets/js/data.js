@@ -1,5 +1,5 @@
 // Loads the monitor data. On github.io it asks for the newest copy in the repository first,
-// because the daily update does not always trigger a new page build.
+// because the scheduled update does not always trigger a new page build.
 const cache = new Map();
 const host = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);
 const repo = location.pathname.split("/")[1];

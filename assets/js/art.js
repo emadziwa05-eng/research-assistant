@@ -8,7 +8,7 @@ export const AREAS = {
   law: { label: "International law", image: "law", topics: ["ihl", "law"] },
   space: { label: "Space and missiles", image: "space", topics: ["space-missiles"] },
   emerging: { label: "Emerging technologies", image: "horizon", topics: ["neurotech", "quantum", "sti"] },
-  forces: { label: "Armed forces and arms", image: "forces", topics: ["conventional", "transfers", "dual-use"] },
+  forces: { label: "Armed forces and arms", image: "forces", topics: ["conventional", "transfers", "dual-use", "defence-tech"] },
   weapons: { label: "Nuclear, chemical and biological", image: "diplomacy", topics: ["nuclear", "cbw", "disarmament"] },
   peace: { label: "Peacebuilding and climate", image: "peace", topics: ["peacebuilding", "climate"] },
 };
