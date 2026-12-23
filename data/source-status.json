@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T20:17:19Z",
+ "checked": "2026-12-23T20:18:54Z",
  "feeds": [
   {
    "id": "sipri",
@@ -36,10 +36,8 @@
    "name": "UN Press",
    "group": "un",
    "home": "https://press.un.org/en",
-   "ok": true,
-   "feed": "https://press.un.org/en/rss.xml",
-   "found": 10,
-   "relevant": 1
+   "ok": false,
+   "error": "no items in feed"
   },
   {
    "id": "iaea",
@@ -450,14 +448,6 @@
    "feed": "https://www.gesda.global/feed/",
    "found": 10,
    "relevant": 10
-  },
-  {
-   "id": "uzh",
-   "name": "University of Zurich",
-   "group": "institute",
-   "home": "https://www.news.uzh.ch/en.html",
-   "ok": false,
-   "error": "timed out; home page: timed out"
   },
   {
    "id": "arxiv",
