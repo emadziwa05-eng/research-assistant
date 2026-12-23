@@ -1,0 +1,224 @@
+{
+ "id": "2026-W47",
+ "start": "2026-11-16",
+ "end": "2026-11-22",
+ "updated": "2026-12-23T19:08:03Z",
+ "total": 14,
+ "sources": 10,
+ "topics": {
+  "ai-governance": 5,
+  "cbw": 1,
+  "nuclear": 2,
+  "law": 5,
+  "ai-military": 3,
+  "cyber": 2,
+  "dual-use": 1,
+  "conventional": 1,
+  "disarmament": 1,
+  "transfers": 1
+ },
+ "leading": [
+  {
+   "id": "83323f88bd5aa487",
+   "title": "Report Launch Event: Outpacing the AI Cyber Threat",
+   "link": "https://vcdnp.org/outpacing-the-ai-cyber-threat/?utm_source=rss&utm_medium=rss&utm_campaign=outpacing-the-ai-cyber-threat",
+   "date": "2026-11-18T15:57:01Z",
+   "summary": "The VCDNP launched its new report, Outpacing the AI Cyber Threat, examining how the nuclear sector’s regulatory approach can adapt to rapidly evolving AI-enabled cyber threats.",
+   "source": "vcdnp",
+   "name": "Vienna Center for Disarmament and Non-Proliferation",
+   "group": "institute",
+   "topics": [
+    "ai-military",
+    "ai-governance",
+    "nuclear",
+    "cyber"
+   ]
+  },
+  {
+   "id": "486ec371701fa77c",
+   "title": "Open-source AI and its implications for international security",
+   "link": "https://unidir.org/open-source-ai-and-its-implications-for-international-security/",
+   "date": "2026-11-17T13:50:40Z",
+   "summary": "Open-source artificial intelligence (AI) remains an under-addressed aspect of the developments in the field. The risks associated with its proliferation among malicious non-State actors are growing rapidly, while discussions and measures to address them have yet to keep pace with innovation and…",
+   "source": "unidir",
+   "name": "UNIDIR",
+   "group": "un",
+   "topics": [
+    "ai-governance",
+    "dual-use"
+   ]
+  },
+  {
+   "id": "4de4a59c6b236e44",
+   "title": "[Op-ed] “AI is killing autonomously. Time for new rules”",
+   "link": "https://www.asser.nl/news/op-ed-ai-is-killing-autonomously-time-for-new-rules/",
+   "date": "2026-11-16T12:00:00Z",
+   "summary": "A swarm of autonomous drones killed at least two combatants near Bakhmut. Last July, a Russian drone steered by an Nvidia chip killed three civilians in Zaporizhzhia. These incidents in Ukraine illustrate the growing challenge of holding anyone accountable when AI-enabled weapons operate without…",
+   "source": "asser",
+   "name": "Asser Institute",
+   "group": "law",
+   "topics": [
+    "ai-military",
+    "ai-governance"
+   ]
+  },
+  {
+   "id": "f5b11f2e6bb72f37",
+   "title": "Charting a course for weapons and ammunition management in Cabo Verde",
+   "link": "https://unidir.org/charting-a-course-for-weapons-and-ammunition-management-in-cabo-verde/",
+   "date": "2026-11-17T12:53:37Z",
+   "summary": "From 20 to 23 October, the Government of Cabo Verde conducted a national weapons and ammunition management (WAM) baseline assessment in Praia, in partnership with UNIDIR and the Economic Community of West African States (ECOWAS). During the assessment, representatives of national institutions…",
+   "source": "unidir",
+   "name": "UNIDIR",
+   "group": "un",
+   "topics": [
+    "conventional",
+    "disarmament"
+   ]
+  },
+  {
+   "id": "4180cb40663fa036",
+   "title": "Beyond the blast radius: climate harm and IHL’s “widespread, long-term and severe” threshold for absolutely prohibited environmental damage",
+   "link": "https://blogs.icrc.org/law-and-policy/2026/11/19/beyond-the-blast-radius-climate-harm-and-ihls-widespread-long-term-and-severe-threshold-for-absolutely-prohibited-environmental-damage/",
+   "date": "2026-11-19T07:43:34Z",
+   "summary": "Armed conflict can aggravate climate change through consequences that lie beyond an attack’s immediate physical footprint. Yet international humanitarian law’s prohibition of methods or means of warfare expected to cause widespread, long-term and severe damage to the natural environment is too…",
+   "source": "icrc-blog",
+   "name": "ICRC Humanitarian Law and Policy",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "d81049bfdfbb9fe9",
+   "title": "[Interview] “The reality is that arms transfers are fuelling conflicts and civilian suffering”",
+   "link": "https://www.asser.nl/news/interview-the-reality-is-that-arms-transfers-are-fuelling-conflicts-and-civilian-suffering/",
+   "date": "2026-11-17T12:00:00Z",
+   "summary": "How do states ensure that conventional arms transfers do not contribute to war crimes? In her PhD research, visiting researcher Silvia Bortolato examines how governments assess the risks of arms exports, and whether existing legal frameworks provide sufficient safeguards. She discusses the…",
+   "source": "asser",
+   "name": "Asser Institute",
+   "group": "law",
+   "topics": [
+    "transfers",
+    "law"
+   ]
+  }
+ ],
+ "sections": {
+  "un": [
+   {
+    "id": "63910abdeb1e841c",
+    "title": "Gendered disinformation and the path from online narratives to offline harm",
+    "link": "https://unidir.org/gendered-disinformation-and-the-path-from-online-narratives-to-offline-harm/",
+    "date": "2026-11-16T15:12:28Z",
+    "summary": "Technology-facilitated gender-based violence (TFGBV) – including cyber harassment, image-based abuse, and gendered disinformation, misinformation and hate speech – has increased significantly over the past decade. Among the main targets of TFGBV are women politicians, activists, human rights…",
+    "source": "unidir",
+    "name": "UNIDIR",
+    "group": "un",
+    "topics": [
+     "cyber"
+    ]
+   }
+  ],
+  "institute": [
+   {
+    "id": "7bf190ee0de7a6a9",
+    "title": "Emerging Voices Network Senior Expert Masterclass: Disentangling the Nexus of Nuclear Weapons and Climate Change with Dr Kjølv Egeland",
+    "link": "https://basicint.org/emerging-voices-network-senior-expert-masterclass-disentangling-the-nexus-of-nuclear-weapons-and-climate-change-with-dr-kjolv-egeland/",
+    "date": "2026-11-19T15:26:23Z",
+    "summary": "On Monday 9 November, Dr Kjølv Egeland delivered an EVN Senior Masterclass titled ‘Disentangling the Nexus of Nuclear Weapons and Climate Change.'",
+    "source": "basic",
+    "name": "BASIC",
+    "group": "institute",
+    "topics": [
+     "nuclear"
+    ]
+   },
+   {
+    "id": "159607038c7c75d9",
+    "title": "Leading figures condemn Anthropic for reckless race to recursive self-improvement",
+    "link": "https://futureoflife.org/statement/leaders-condemn-anthropic-for-race-to-rsi/",
+    "date": "2026-11-18T21:04:15Z",
+    "summary": "Experts agree that the breakneck pursuit of recursive self-improvement (RSI) – AI that can build itself – will rapidly create […]",
+    "source": "fli",
+    "name": "Future of Life Institute",
+    "group": "institute",
+    "topics": [
+     "ai-governance"
+    ]
+   }
+  ],
+  "law": [
+   {
+    "id": "d172eb788c62b370",
+    "title": "The Weapon Passed Legal Review, Then the Software Changed",
+    "link": "https://lieber.westpoint.edu/weapon-passed-legal-review-then-software-changed/",
+    "date": "2026-11-16T17:41:35Z",
+    "summary": "",
+    "source": "lieber",
+    "name": "Articles of War, Lieber Institute",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "bcc5b692da8a47ce",
+    "title": "Best Final Paper Prizes Awarded to Three Graduates at 2026 Graduation Ceremony",
+    "link": "https://geneva-academy.ch/best-final-paper-prizes-awarded-to-three-graduates-at-2026-graduation-ceremony/",
+    "date": "2026-11-16T14:35:11Z",
+    "summary": "Students enrolled in our LLM – Master of Advanced Studies in International Humanitarian Law and Human Rights and Master of Advanced Studies in Transitional Justice, Human Rights and the Rule of Law programmes, as well as participants in the Executive Master – Master of Advanced Studies in…",
+    "source": "genevaacademy",
+    "name": "Geneva Academy",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "71d23f019745fb77",
+    "title": "Political implication may shape EU courts’ engagement with humanitarian law",
+    "link": "https://www.asser.nl/news/political-implication-may-shape-eu-courts-engagement-with-humanitarian-law/",
+    "date": "2026-11-16T12:00:00Z",
+    "summary": "The extent to which EU courts engage with international humanitarian law may depend on the political implications of their decisions, according to research presented by Asser Institute researcher Eva Kassoti at an international conference in Belgrade last month. Her paper examines the tension…",
+    "source": "asser",
+    "name": "Asser Institute",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   }
+  ],
+  "papers": [
+   {
+    "id": "741a6d99c959b26b",
+    "title": "Crisis Governance at the Joints. Mapping the Ethical and Societal Territory of Crisis Management Technologies: The Case of Human-Swarm Teaming",
+    "link": "https://arxiv.org/abs/2611.25202v1",
+    "date": "2026-11-18T21:25:32Z",
+    "summary": "Crisis and disaster governance increasingly relies on technologies that sense, classify and act faster than humans can. Drone swarms coordinated with human operators, known as human-swarm teaming, provide a productive case to review the field of crisis governance. They promise better situational…",
+    "source": "arxiv",
+    "name": "arXiv",
+    "group": "papers",
+    "topics": [
+     "ai-military"
+    ]
+   }
+  ],
+  "news": [
+   {
+    "id": "239222160e31e76f",
+    "title": "Why the Next Bioterrorists May Not Make the Same Mistakes as Aum Shinrikyo",
+    "link": "https://warontherocks.com/why-the-next-bioterrorists-may-not-make-the-same-mistakes-as-aum-shinrikyo/",
+    "date": "2026-11-20T08:30:48Z",
+    "summary": "In conversations with law enforcement and security professionals, one view has repeatedly emerged: Aum Shinrikyo’s failed biological weapons program in the early 1990s shows that the risk of bioterrorism is overstated, despite warnings about AI-assisted bioterrorism and calls for enhanced…",
+    "source": "wotr",
+    "name": "War on the Rocks",
+    "group": "news",
+    "topics": [
+     "ai-governance",
+     "cbw"
+    ]
+   }
+  ]
+ }
+}

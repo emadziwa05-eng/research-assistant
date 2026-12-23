@@ -1,0 +1,216 @@
+[
+ {
+  "id": "ai-military",
+  "label": "Military AI and autonomy",
+  "keywords": [
+   "autonomous weapon",
+   "autonomous weapons",
+   "LAWS",
+   "killer robot",
+   "killer robots",
+   "military AI",
+   "AI in the military",
+   "REAIM",
+   "lethal autonomous",
+   "autonomous weapon systems",
+   "human control",
+   "AI-enabled",
+   "drone swarm",
+   "drone swarms",
+   "AI targeting",
+   "uncrewed",
+   "military artificial intelligence",
+   "artificial intelligence in the military domain",
+   "algorithmic warfare",
+   "autonomy in weapon systems",
+   "military decision support"
+  ]
+ },
+ {
+  "id": "ai-governance",
+  "label": "AI governance",
+  "keywords": [
+   "artificial intelligence",
+   "AI",
+   "AI governance",
+   "AI Act",
+   "AI safety",
+   "machine learning",
+   "frontier AI",
+   "responsible AI",
+   "responsible innovation",
+   "generative AI",
+   "large language model",
+   "large language models"
+  ]
+ },
+ {
+  "id": "nuclear",
+  "label": "Nuclear weapons",
+  "keywords": [
+   "nuclear",
+   "NPT",
+   "CTBT",
+   "CTBTO",
+   "New START",
+   "TPNW",
+   "IAEA",
+   "fissile",
+   "warhead",
+   "warheads",
+   "ICBM",
+   "enrichment",
+   "plutonium",
+   "strategic stability"
+  ]
+ },
+ {
+  "id": "cbw",
+  "label": "Chemical and biological",
+  "keywords": [
+   "chemical weapon",
+   "chemical weapons",
+   "biological weapon",
+   "biological weapons",
+   "BWC",
+   "OPCW",
+   "CWC",
+   "nerve agent",
+   "toxin weapons",
+   "biosecurity",
+   "novichok",
+   "bioweapon",
+   "bioweapons"
+  ]
+ },
+ {
+  "id": "conventional",
+  "label": "Conventional arms",
+  "keywords": [
+   "small arms",
+   "light weapons",
+   "ammunition",
+   "Arms Trade Treaty",
+   "landmine",
+   "landmines",
+   "anti-personnel mine",
+   "anti-personnel mines",
+   "mine ban",
+   "cluster munition",
+   "cluster munitions",
+   "explosive weapons",
+   "explosive ordnance",
+   "CCW",
+   "conventional weapons",
+   "Ottawa Convention"
+  ]
+ },
+ {
+  "id": "transfers",
+  "label": "Arms transfers and spending",
+  "keywords": [
+   "arms transfer",
+   "arms transfers",
+   "arms export",
+   "arms exports",
+   "arms sales",
+   "arms sale",
+   "military expenditure",
+   "military spending",
+   "defence spending",
+   "defense spending",
+   "arms industry",
+   "arms embargo",
+   "arms producers",
+   "arms-producing"
+  ]
+ },
+ {
+  "id": "dual-use",
+  "label": "Dual-use and export control",
+  "keywords": [
+   "export control",
+   "export controls",
+   "dual-use",
+   "dual use",
+   "Wassenaar",
+   "MTCR",
+   "non-proliferation",
+   "nonproliferation",
+   "proliferation",
+   "technology transfer",
+   "Nuclear Suppliers Group",
+   "Australia Group"
+  ]
+ },
+ {
+  "id": "cyber",
+  "label": "Cyber and information",
+  "keywords": [
+   "cyber",
+   "cyberattack",
+   "cyberattacks",
+   "cybersecurity",
+   "cyber operations",
+   "ICT security",
+   "ransomware",
+   "malware",
+   "disinformation",
+   "information operations"
+  ]
+ },
+ {
+  "id": "space-missiles",
+  "label": "Space and missiles",
+  "keywords": [
+   "outer space",
+   "space security",
+   "anti-satellite",
+   "ASAT",
+   "missile",
+   "missiles",
+   "hypersonic",
+   "PAROS",
+   "missile defence",
+   "missile defense",
+   "space weapons"
+  ]
+ },
+ {
+  "id": "law",
+  "label": "International law",
+  "keywords": [
+   "international humanitarian law",
+   "IHL",
+   "law of armed conflict",
+   "laws of war",
+   "Geneva Convention",
+   "Geneva Conventions",
+   "International Criminal Court",
+   "International Court of Justice",
+   "Article 36",
+   "legal review",
+   "war crime",
+   "war crimes",
+   "use of force",
+   "international human rights law",
+   "state responsibility",
+   "jus ad bellum",
+   "jus in bello"
+  ]
+ },
+ {
+  "id": "disarmament",
+  "label": "Disarmament diplomacy",
+  "keywords": [
+   "disarmament",
+   "arms control",
+   "First Committee",
+   "Conference on Disarmament",
+   "UNIDIR",
+   "UNODA",
+   "arms race",
+   "confidence-building measures"
+  ]
+ }
+]

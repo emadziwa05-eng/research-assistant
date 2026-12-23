@@ -1,0 +1,434 @@
+{
+ "feeds": [
+  {
+   "id": "sipri",
+   "name": "SIPRI",
+   "group": "institute",
+   "home": "https://www.sipri.org/",
+   "feeds": [
+    "https://www.sipri.org/rss/combined.xml"
+   ],
+   "weight": 3,
+   "focused": true
+  },
+  {
+   "id": "unidir",
+   "name": "UNIDIR",
+   "group": "un",
+   "home": "https://unidir.org/",
+   "feeds": [
+    "https://unidir.org/feed/"
+   ],
+   "weight": 3,
+   "focused": true
+  },
+  {
+   "id": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "home": "https://news.un.org/en/news/topic/peace-and-security",
+   "feeds": [
+    "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "un-press",
+   "name": "UN Press",
+   "group": "un",
+   "home": "https://press.un.org/en",
+   "feeds": [
+    "https://press.un.org/en/rss.xml"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "iaea",
+   "name": "IAEA",
+   "group": "un",
+   "home": "https://www.iaea.org/",
+   "feeds": [
+    "https://www.iaea.org/feeds/topnews"
+   ],
+   "weight": 2,
+   "focused": false,
+   "require": "safeguard|verif|Iran|DPRK|Korea|Ukraine|Zaporizh|proliferation|nuclear security|weapon|disarmament"
+  },
+  {
+   "id": "opcw",
+   "name": "OPCW",
+   "group": "un",
+   "home": "https://www.opcw.org/",
+   "feeds": [
+    "https://www.opcw.org/rss.xml"
+   ],
+   "weight": 2,
+   "focused": true
+  },
+  {
+   "id": "icrc-blog",
+   "name": "ICRC Humanitarian Law and Policy",
+   "group": "law",
+   "home": "https://blogs.icrc.org/law-and-policy/",
+   "feeds": [
+    "https://blogs.icrc.org/law-and-policy/feed/"
+   ],
+   "weight": 3,
+   "focused": false
+  },
+  {
+   "id": "lieber",
+   "name": "Articles of War, Lieber Institute",
+   "group": "law",
+   "home": "https://lieber.westpoint.edu/articles-of-war/",
+   "feeds": [
+    "https://lieber.westpoint.edu/feed/"
+   ],
+   "weight": 2,
+   "focused": true
+  },
+  {
+   "id": "opinio",
+   "name": "Opinio Juris",
+   "group": "law",
+   "home": "https://opiniojuris.org/",
+   "feeds": [
+    "https://opiniojuris.org/feed/"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "justsecurity",
+   "name": "Just Security",
+   "group": "law",
+   "home": "https://www.justsecurity.org/",
+   "feeds": [
+    "https://www.justsecurity.org/feed/"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "lawfare",
+   "name": "Lawfare",
+   "group": "law",
+   "home": "https://www.lawfaremedia.org/",
+   "feeds": [
+    "https://www.lawfaremedia.org/feeds/articles"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "aca",
+   "name": "Arms Control Association",
+   "group": "institute",
+   "home": "https://www.armscontrol.org/",
+   "feeds": [
+    "https://www.armscontrol.org/rss.xml"
+   ],
+   "weight": 3,
+   "focused": true
+  },
+  {
+   "id": "cset",
+   "name": "CSET Georgetown",
+   "group": "institute",
+   "home": "https://cset.georgetown.edu/",
+   "feeds": [
+    "https://cset.georgetown.edu/feed/"
+   ],
+   "weight": 2,
+   "focused": true
+  },
+  {
+   "id": "eln",
+   "name": "European Leadership Network",
+   "group": "institute",
+   "home": "https://europeanleadershipnetwork.org/",
+   "feeds": [
+    "https://europeanleadershipnetwork.org/feed/"
+   ],
+   "weight": 2,
+   "focused": true
+  },
+  {
+   "id": "vcdnp",
+   "name": "Vienna Center for Disarmament and Non-Proliferation",
+   "group": "institute",
+   "home": "https://vcdnp.org/",
+   "feeds": [
+    "https://vcdnp.org/feed/"
+   ],
+   "weight": 2,
+   "focused": true
+  },
+  {
+   "id": "fas",
+   "name": "Federation of American Scientists",
+   "group": "institute",
+   "home": "https://fas.org/",
+   "feeds": [
+    "https://fas.org/feed/"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "chatham",
+   "name": "Chatham House",
+   "group": "institute",
+   "home": "https://www.chathamhouse.org/",
+   "feeds": [
+    "https://www.chathamhouse.org/path/whatsnew.xml"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "euiss",
+   "name": "EU Institute for Security Studies",
+   "group": "institute",
+   "home": "https://www.iss.europa.eu/",
+   "feeds": [
+    "https://www.iss.europa.eu/rss.xml"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "rand",
+   "name": "RAND",
+   "group": "institute",
+   "home": "https://www.rand.org/",
+   "feeds": [
+    "https://www.rand.org/pubs/new.xml"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "stimson",
+   "name": "Stimson Center",
+   "group": "institute",
+   "home": "https://www.stimson.org/",
+   "feeds": [
+    "https://www.stimson.org/feed/"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "sas",
+   "name": "Small Arms Survey",
+   "group": "institute",
+   "home": "https://www.smallarmssurvey.org/",
+   "feeds": [
+    "https://www.smallarmssurvey.org/rss.xml"
+   ],
+   "weight": 2,
+   "focused": true
+  },
+  {
+   "id": "wilpf",
+   "name": "Reaching Critical Will / WILPF",
+   "group": "institute",
+   "home": "https://reachingcriticalwill.org/",
+   "feeds": [
+    "https://www.wilpf.org/feed/"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "home": "https://warontherocks.com/",
+   "feeds": [
+    "https://warontherocks.com/feed/"
+   ],
+   "weight": 1,
+   "focused": false
+  },
+  {
+   "id": "defenseone",
+   "name": "Defense One",
+   "group": "news",
+   "home": "https://www.defenseone.com/",
+   "feeds": [
+    "https://www.defenseone.com/rss/all/"
+   ],
+   "weight": 1,
+   "focused": false
+  },
+  {
+   "id": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "home": "https://breakingdefense.com/",
+   "feeds": [
+    "https://breakingdefense.com/feed/"
+   ],
+   "weight": 1,
+   "focused": false
+  },
+  {
+   "id": "38north",
+   "name": "38 North",
+   "group": "news",
+   "home": "https://www.38north.org/",
+   "feeds": [
+    "https://www.38north.org/feed/"
+   ],
+   "weight": 1,
+   "focused": false
+  },
+  {
+   "id": "digwatch",
+   "name": "Digital Watch Observatory",
+   "group": "news",
+   "home": "https://dig.watch/",
+   "feeds": [
+    "https://dig.watch/feed"
+   ],
+   "weight": 1,
+   "focused": false
+  },
+  {
+   "id": "eunpdc",
+   "name": "EU Non-Proliferation and Disarmament Consortium",
+   "group": "institute",
+   "home": "https://www.nonproliferation.eu/",
+   "feeds": [
+    "https://www.nonproliferation.eu/feed/"
+   ],
+   "weight": 2,
+   "focused": true
+  },
+  {
+   "id": "prif",
+   "name": "PRIF Blog",
+   "group": "institute",
+   "home": "https://blog.prif.org/",
+   "feeds": [
+    "https://blog.prif.org/feed/"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "basic",
+   "name": "BASIC",
+   "group": "institute",
+   "home": "https://basicint.org/",
+   "feeds": [
+    "https://basicint.org/feed/"
+   ],
+   "weight": 2,
+   "focused": true
+  },
+  {
+   "id": "pugwash",
+   "name": "Pugwash Conferences",
+   "group": "institute",
+   "home": "https://pugwash.org/",
+   "feeds": [
+    "https://pugwash.org/feed/"
+   ],
+   "weight": 2,
+   "focused": true
+  },
+  {
+   "id": "fli",
+   "name": "Future of Life Institute",
+   "group": "institute",
+   "home": "https://futureoflife.org/",
+   "feeds": [
+    "https://futureoflife.org/feed/"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "controlarms",
+   "name": "Control Arms",
+   "group": "institute",
+   "home": "https://controlarms.org/",
+   "feeds": [
+    "https://controlarms.org/feed/"
+   ],
+   "weight": 1,
+   "focused": true
+  },
+  {
+   "id": "gcsp",
+   "name": "Geneva Centre for Security Policy",
+   "group": "institute",
+   "home": "https://www.gcsp.ch/",
+   "feeds": [
+    "https://www.gcsp.ch/rss.xml"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "asser",
+   "name": "Asser Institute",
+   "group": "law",
+   "home": "https://www.asser.nl/",
+   "feeds": [
+    "https://www.asser.nl/rss"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "genevaacademy",
+   "name": "Geneva Academy",
+   "group": "law",
+   "home": "https://www.geneva-academy.ch/",
+   "feeds": [
+    "https://www.geneva-academy.ch/rss"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "hrw",
+   "name": "Human Rights Watch",
+   "group": "law",
+   "home": "https://www.hrw.org/",
+   "feeds": [
+    "https://www.hrw.org/rss/news"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "icrc",
+   "name": "ICRC",
+   "group": "law",
+   "home": "https://www.icrc.org/en",
+   "feeds": [
+    "https://www.icrc.org/en/rss/news"
+   ],
+   "weight": 2,
+   "focused": false
+  },
+  {
+   "id": "arxiv",
+   "name": "arXiv",
+   "group": "papers",
+   "home": "https://arxiv.org/",
+   "feeds": [
+    "https://export.arxiv.org/api/query?search_query=%28abs%3A%22autonomous%20weapons%22%20OR%20abs%3A%22autonomous%20weapon%20systems%22%20OR%20abs%3A%22military%20AI%22%20OR%20abs%3A%22military%20artificial%20intelligence%22%20OR%20abs%3A%22nuclear%20command%22%20OR%20abs%3A%22AI%20arms%20race%22%29%20OR%20%28cat%3Acs.CY%20AND%20%28abs%3A%22AI%20governance%22%20OR%20abs%3A%22international%20security%22%20OR%20abs%3A%22dual-use%22%20OR%20abs%3A%22compute%20governance%22%29%29&sortBy=submittedDate&sortOrder=descending&max_results=60"
+   ],
+   "weight": 1,
+   "focused": false
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "2026-W52",
+ "start": "2026-12-21",
+ "end": "2026-12-27",
+ "updated": "2026-12-23T19:08:03Z",
+ "total": 16,
+ "sources": 10,
+ "topics": {
+  "ai-governance": 3,
+  "nuclear": 4,
+  "transfers": 2,
+  "space-missiles": 2,
+  "law": 2,
+  "cbw": 1,
+  "conventional": 4,
+  "dual-use": 2,
+  "disarmament": 3,
+  "ai-military": 1
+ },
+ "leading": [
+  {
+   "id": "888428e38ebba14d",
+   "title": "UNIDIR supports Angola’s Arms Trade Treaty ratification",
+   "link": "https://unidir.org/unidir-supports-angolas-arms-trade-treaty-ratification/",
+   "date": "2026-12-21T10:57:11Z",
+   "summary": "From 23 to 26 November 2026, UNIDIR and Angola’s National Arms Control and Disarmament Authority (ANCAD) held two workshops to support Angola’s ratification of the Arms Trade Treaty (ATT). Both workshops were supported by the ATT Voluntary Trust Fund. We are drawing on the support made available…",
+   "source": "unidir",
+   "name": "UNIDIR",
+   "group": "un",
+   "topics": [
+    "conventional",
+    "disarmament"
+   ]
+  },
+  {
+   "id": "0860f86dd61196a1",
+   "title": "The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?",
+   "link": "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/",
+   "date": "2026-12-21T09:00:07Z",
+   "summary": "Militaries have always had to piece together a picture of the battlefield from scattered sources. Drone swarms, hypersonic missiles, and a contested electromagnetic spectrum have made that much harder. Jim Rebesco (Striveworks), Brian Morrison (Lyntris), and Frank Bantell (Smack Technologies) join…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "ai-military",
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "3a7edf29d8bc232c",
+   "title": "States Parties reach consensus on recommendations to strengthen the Biological Weapons Convention",
+   "link": "https://unidir.org/states-parties-reach-consensus-on-recommendations-to-strengthen-the-biological-weapons-convention/",
+   "date": "2026-12-22T08:35:03Z",
+   "summary": "On 11 December, the Working Group on the Strengthening of the Biological Weapons Convention (BWC) adopted its final report by consensus. The report contains a package of recommendations, including draft decisions, to be submitted to States Parties for consideration and possible adoption at the…",
+   "source": "unidir",
+   "name": "UNIDIR",
+   "group": "un",
+   "topics": [
+    "cbw"
+   ]
+  },
+  {
+   "id": "3c997070b3a23cbf",
+   "title": "Engaging Students in Conversation about Attacks Against Nuclear Facilities and on Opportunities in Arms Control, Non-Proliferation and Disarmament",
+   "link": "https://vcdnp.org/engaging-students-in-conversation-about-attacks-against-nuclear-facilities-and-on-opportunities-in-arms-control-non-proliferation-and-disarmament/?utm_source=rss&utm_medium=rss&utm_campaign=engaging-students-in-conversation-about-attacks-against-nuclear-facilities-and-on-opportunities-in-arms-control-non-proliferation-and-disarmament",
+   "date": "2026-12-21T15:48:30Z",
+   "summary": "VCDNP's Noah Mayhew and Karolina Proprentner spoke to students at the University of Warsaw about attacks against nuclear facilities, the rules that prohibit them and how to get involved in the field through the EUNPDC.",
+   "source": "vcdnp",
+   "name": "Vienna Center for Disarmament and Non-Proliferation",
+   "group": "institute",
+   "topics": [
+    "nuclear",
+    "dual-use",
+    "disarmament"
+   ]
+  },
+  {
+   "id": "cb94b752741ffc06",
+   "title": "New European Anti-Personnel Landmines and Arms Control: Proliferation of an Old Danger",
+   "link": "https://blog.prif.org/2026/12/21/new-european-anti-personnel-landmines-and-arms-control-proliferation-of-an-old-danger/",
+   "date": "2026-12-21T12:30:29Z",
+   "summary": "The beginning of December 2026 saw the 23rd meeting of States Parties to the international Mine Ban Treaty, also known as the Ottawa Convention. The meeting in Geneva was the first since the unprecedented withdrawal of five member states in late 2025 and early 2026, and ended with a mix of…",
+   "source": "prif",
+   "name": "PRIF Blog",
+   "group": "institute",
+   "topics": [
+    "conventional",
+    "dual-use",
+    "disarmament"
+   ]
+  },
+  {
+   "id": "69a98bd243c7830d",
+   "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
+   "link": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
+   "date": "2026-12-23T08:30:41Z",
+   "summary": "What a year. In 2026, War on the Rocks members got exclusive, in-depth analysis as the biggest national security stories unfolded: the capture of Venezuelan President Nicolás Maduro, the wars in Iran and Ukraine, the evolving role of AI in war, nuclear risks, the shifting center of transnational…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "ai-governance",
+    "nuclear"
+   ]
+  }
+ ],
+ "sections": {
+  "un": [],
+  "institute": [
+   {
+    "id": "f1ffbe730391aa44",
+    "title": "Pugwash Workshop on the Effects of a Nuclear War: Bridging Science and Policy",
+    "link": "https://pugwash.org/2026/12/21/pugwash-workshop-on-the-effects-of-a-nuclear-war-bridging-science-and-policy/",
+    "date": "2026-12-21T10:25:23Z",
+    "summary": "On 14–15 December 2026, the Pugwash Conferences on Science and World Affairs convened a workshop on “Effects of a Nuclear War: Bridging Science and Policy” at the International Centre for Theoretical Physics (ICTP) in Trieste, Italy. The workshop brought together scientists, policymakers and…",
+    "source": "pugwash",
+    "name": "Pugwash Conferences",
+    "group": "institute",
+    "topics": [
+     "nuclear"
+    ]
+   },
+   {
+    "id": "9983009164225275",
+    "title": "First Review Conference of the Treaty on the Prohibition of Nuclear Weapons: Outcomes and Way Ahead",
+    "link": "https://vcdnp.org/first-review-conference-of-the-treaty-on-the-prohibition-of-nuclear-weapons-outcomes-and-way-ahead/?utm_source=rss&utm_medium=rss&utm_campaign=first-review-conference-of-the-treaty-on-the-prohibition-of-nuclear-weapons-outcomes-and-way-ahead",
+    "date": "2026-12-21T09:51:41Z",
+    "summary": "VCDNP webinar on 9 December 2026 discussed the outcomes of the First Review Conference of the TPNW along with challenges and priorities for the Treaty going forward.",
+    "source": "vcdnp",
+    "name": "Vienna Center for Disarmament and Non-Proliferation",
+    "group": "institute",
+    "topics": [
+     "nuclear"
+    ]
+   },
+   {
+    "id": "5500cc15469e6eb3",
+    "title": "Articles 6 and 7 of the Arms Trade Treaty: Law, Discretion, and Compliance",
+    "link": "https://controlarms.org/blog/articles-6-and-7-of-the-arms-trade-treaty-law-discretion-and-compliance/?utm_source=rss&utm_medium=rss&utm_campaign=articles-6-and-7-of-the-arms-trade-treaty-law-discretion-and-compliance",
+    "date": "2026-12-21T21:01:02Z",
+    "summary": "The report captures the key discussions and reflections from the side event, “Articles 6 and 7 of the Arms Trade Treaty: Law, Discretion, and Compliance,” hosted by Control Arms, The post Articles 6 and 7 of the Arms Trade Treaty: Law, Discretion, and Compliance first appeared on Control Arms .",
+    "source": "controlarms",
+    "name": "Control Arms",
+    "group": "institute",
+    "topics": [
+     "conventional"
+    ]
+   },
+   {
+    "id": "9d1f84cd7b7a7775",
+    "title": "Connecting Local Concerns with Global Action: The Role of the Arms Trade Treaty in Addressing Gender-Based Violence – Gender Consultations Report",
+    "link": "https://controlarms.org/blog/connecting-local-concerns-with-global-action-the-role-of-the-arms-trade-treaty-in-addressing-gender-based-violence-gender-consultations-report/?utm_source=rss&utm_medium=rss&utm_campaign=connecting-local-concerns-with-global-action-the-role-of-the-arms-trade-treaty-in-addressing-gender-based-violence-gender-consultations-report",
+    "date": "2026-12-21T21:00:04Z",
+    "summary": "The report presents the key outcomes and insights from a series of regional consultations on the Arms Trade Treaty (ATT) and gender, convened by Control Arms and the Permanent Mission of Latvia, with financial support from the ATT Voluntary Trust Fund. The post Connecting Local Concerns with Global…",
+    "source": "controlarms",
+    "name": "Control Arms",
+    "group": "institute",
+    "topics": [
+     "conventional"
+    ]
+   }
+  ],
+  "law": [
+   {
+    "id": "18293e18fd30ef76",
+    "title": "Collection: The Gambia v. Myanmar at the International Court of Justice",
+    "link": "https://www.justsecurity.org/166036/collection-gambia-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=collection-gambia-myanmar-icj",
+    "date": "2026-12-22T12:00:54Z",
+    "summary": "This collection brings together analysis of the landmark International Court of Justice judgment against Myanmar.",
+    "source": "justsecurity",
+    "name": "Just Security",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "7eed72ad404016d3",
+    "title": "Behind the Controller: What a Drone Course in Kyiv Taught Me About IHL – Part II",
+    "link": "https://lieber.westpoint.edu/behind-controller-what-drone-course-kyiv-taught-me-ihl-part-ii/",
+    "date": "2026-12-21T13:13:03Z",
+    "summary": "",
+    "source": "lieber",
+    "name": "Articles of War, Lieber Institute",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "efa3a3f3b193f76b",
+    "title": "How to Design Judicial Review of AI Shutdown Orders",
+    "link": "https://www.lawfaremedia.org/article/how-to-design-judicial-review-of-ai-shutdown-orders",
+    "date": "2026-12-23T16:19:10Z",
+    "summary": "Judicial review is what determines the balance between safety and executive power. It’s critical for AI statutes to get the details right.",
+    "source": "lawfare",
+    "name": "Lawfare",
+    "group": "law",
+    "topics": [
+     "ai-governance"
+    ]
+   },
+   {
+    "id": "06049828ee9bf9cd",
+    "title": "Congress Should Define and Limit the Government’s Power to Block Dangerous AI Models",
+    "link": "https://www.justsecurity.org/180261/congress-limit-government-power-dangerous-ai-models/?utm_source=rss&utm_medium=rss&utm_campaign=congress-limit-government-power-dangerous-ai-models",
+    "date": "2026-12-22T14:29:58Z",
+    "summary": "Congress should use emergency authority to enact narrow AI regulation while working toward agreement on a more comprehensive framework.",
+    "source": "justsecurity",
+    "name": "Just Security",
+    "group": "law",
+    "topics": [
+     "ai-governance"
+    ]
+   }
+  ],
+  "papers": [],
+  "news": [
+   {
+    "id": "420559207bf7f406",
+    "title": "State clears potential arms sales for Saudi Arabia, Canada, UK",
+    "link": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
+    "date": "2026-12-22T19:13:55Z",
+    "summary": "Riyadh was approved to buy a $12 billion missile warning satellite constellation, while Ottawa was cleared to buy helicopters, and missile launchers were greenlit for London’s naval vessels.",
+    "source": "breaking",
+    "name": "Breaking Defense",
+    "group": "news",
+    "topics": [
+     "transfers",
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "eced2ef7afe18f00",
+    "title": "China’s shadow looms over the Indo-Pacific as regional defense spending surges: 2026 in review",
+    "link": "https://breakingdefense.com/2026/12/chinas-shadow-looms-over-the-indo-pacific-as-regional-defense-spending-surges-2026-in-review/",
+    "date": "2026-12-22T17:00:00Z",
+    "summary": "The region had an otherwise relatively quiet year against the backdrop of conflict in the Middle East.",
+    "source": "breaking",
+    "name": "Breaking Defense",
+    "group": "news",
+    "topics": [
+     "transfers"
+    ]
+   }
+  ]
+ }
+}

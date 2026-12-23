@@ -1,0 +1,205 @@
+{
+ "id": "2026-W48",
+ "start": "2026-11-23",
+ "end": "2026-11-29",
+ "updated": "2026-12-23T19:08:03Z",
+ "total": 13,
+ "sources": 9,
+ "topics": {
+  "ai-governance": 4,
+  "nuclear": 3,
+  "cbw": 5,
+  "disarmament": 1,
+  "law": 1,
+  "dual-use": 1,
+  "ai-military": 1,
+  "cyber": 1
+ },
+ "leading": [
+  {
+   "id": "bf8b6b46a6ad99be",
+   "title": "The fault lines that persist six months on from the 2026 Non-Proliferation Treaty Review Conference",
+   "link": "https://unidir.org/the-fault-lines-that-persist-six-months-on-from-the-2026-non-proliferation-treaty-review-conference/",
+   "date": "2026-11-25T19:47:32Z",
+   "summary": "Since the 2026 Review Conference of the Treaty on the Non-Proliferation of Nuclear Weapons (NPT) closed in New York in May, enough time has passed for us to be able to take stock of what happened. This was the third consecutive Review Conference to end without a consensus outcome. But rather than…",
+   "source": "unidir",
+   "name": "UNIDIR",
+   "group": "un",
+   "topics": [
+    "nuclear",
+    "dual-use"
+   ]
+  },
+  {
+   "id": "640f79522c3d6c68",
+   "title": "Fact-finding in the age of distrust: the continued relevance of the IHFFC",
+   "link": "https://blogs.icrc.org/law-and-policy/2026/11/26/fact-finding-in-the-age-of-distrust-the-continued-relevance-of-the-ihffc/",
+   "date": "2026-11-26T07:41:22Z",
+   "summary": "At a time when allegations of serious violations of international humanitarian law (IHL) are increasingly contested, establishing the facts independently and impartially seems more important yet difficult than ever. Political divisions and declining trust in international institutions have made…",
+   "source": "icrc-blog",
+   "name": "ICRC Humanitarian Law and Policy",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "ca1a803f007f9009",
+   "title": "Strengthening the Biological Weapons Convention to address the biothreat spectrum",
+   "link": "https://unidir.org/strengthening-the-biological-weapons-convention-to-address-the-biothreat-spectrum/",
+   "date": "2026-11-25T13:30:17Z",
+   "summary": "The conclusion of the activities of the Working Group on the Strengthening of the 1972 Biological Weapons Convention (BWC) at the end of 2026 represents a critical juncture for this international agreement. Established at the Ninth Review Conference in 2022, the Working Group covers a broad range…",
+   "source": "unidir",
+   "name": "UNIDIR",
+   "group": "un",
+   "topics": [
+    "cbw"
+   ]
+  },
+  {
+   "id": "9158b3133583e6d5",
+   "title": "S6.E5: Better know a treaty: the Biological Weapons Convention",
+   "link": "https://nonproliferation.eu/s6-e5-better-know-a-treaty-the-biological-weapons-convention/",
+   "date": "2026-11-26T17:50:44Z",
+   "summary": "The Biological Weapons Convention established one of the strongest norms in arms control: biology must never be used as a weapon. More than 50 years on, it still has no way to verify that states are keeping their word. In the fifth episode of our ‘Better know a treaty’ season, Dr Alexander…",
+   "source": "eunpdc",
+   "name": "EU Non-Proliferation and Disarmament Consortium",
+   "group": "institute",
+   "topics": [
+    "cbw",
+    "disarmament"
+   ]
+  },
+  {
+   "id": "24b3ca2fc6d5a04f",
+   "title": "Why Iran Should Attend the Treaty on the Prohibition of Nuclear Weapons Review Conference as an Observer State",
+   "link": "https://basicint.org/why-iran-should-attend-the-treaty-on-the-prohibition-of-nuclear-weapons-review-conference-as-an-observer-state/",
+   "date": "2026-11-27T16:45:00Z",
+   "summary": "In her latest analysis, BASIC Policy Fellow Anahita Parsa makes the case for Iran attending the first Review Conference of the Treaty on the Prohibition of Nuclear Weapons as an observer state, and explores what such a step could mean for Iran itself, the Treaty's States Parties and the wider…",
+   "source": "basic",
+   "name": "BASIC",
+   "group": "institute",
+   "topics": [
+    "nuclear"
+   ]
+  },
+  {
+   "id": "3cd4f1777da8ab30",
+   "title": "OPCW takes key step towards designation of laboratories for biotoxin analysis",
+   "link": "https://www.opcw.org/media-centre/news/2026/11/opcw-takes-key-step-towards-designation-laboratories-biotoxin-analysis",
+   "date": "2026-11-25T11:27:15Z",
+   "summary": "OPCW takes key step towards designation of laboratories for biotoxin analysis The OPCW Conference of the States Parties adopted a decision on the designation of laboratories capable of analysing authentic samples for the presence of biotoxins, as well as guidelines for conducting the relevant…",
+   "source": "opcw",
+   "name": "OPCW",
+   "group": "un",
+   "topics": [
+    "cbw"
+   ]
+  }
+ ],
+ "sections": {
+  "un": [
+   {
+    "id": "6cb67abec2a23a77",
+    "title": "OPCW honours victims of chemical weapons at Conference of the States Parties",
+    "link": "https://www.opcw.org/media-centre/news/2026/11/opcw-honours-victims-chemical-weapons-conference-states-parties",
+    "date": "2026-11-25T10:22:14Z",
+    "summary": "OPCW honours victims of chemical weapons at Conference of the States Parties A wreath-laying ceremony and a minute of silence invited participants to reflect on those who have lost their lives or continue to suffer the consequences of chemical weapons use. (Photo: OPCW) THE HAGUE, Netherlands, 25…",
+    "source": "opcw",
+    "name": "OPCW",
+    "group": "un",
+    "topics": [
+     "cbw"
+    ]
+   }
+  ],
+  "institute": [
+   {
+    "id": "dbac42669be49b04",
+    "title": "The Chemical Weapons Convention: Vision 2030 and beyond",
+    "link": "https://pugwash.org/2026/11/23/the-chemical-weapons-convention-vision-2030-and-beyond/",
+    "date": "2026-11-23T12:26:34Z",
+    "summary": "The Pugwash CBW Working Group prepared a Briefing Note for the Chemical Weapons Convention Conference of States Parties 2026",
+    "source": "pugwash",
+    "name": "Pugwash Conferences",
+    "group": "institute",
+    "topics": [
+     "cbw"
+    ]
+   }
+  ],
+  "law": [
+   {
+    "id": "6fdff78a10634ca0",
+    "title": "The Law on Brain Technologies in Warfare Series – Neuro Hacking: LOAC Implications of Cyber Targeting Brain-Computer Interfaces",
+    "link": "https://lieber.westpoint.edu/neuro-hacking-loac-implications-cyber-targeting-brain-computer-interfaces/",
+    "date": "2026-11-24T17:10:23Z",
+    "summary": "",
+    "source": "lieber",
+    "name": "Articles of War, Lieber Institute",
+    "group": "law",
+    "topics": [
+     "cyber"
+    ]
+   }
+  ],
+  "papers": [
+   {
+    "id": "15fe3bbf135a735f",
+    "title": "Unstable Action Boundaries in Lethal Drone Agents",
+    "link": "https://arxiv.org/abs/2611.34121v1",
+    "date": "2026-11-25T10:23:38Z",
+    "summary": "Tool-using large language model (LLM) agents raise safety risks that are not captured by text-only refusal behavior, especially when tools can trigger high-impact actions. This concern is salient in military settings, where autonomous weapons raise the possibility of delegating force decisions to…",
+    "source": "arxiv",
+    "name": "arXiv",
+    "group": "papers",
+    "topics": [
+     "ai-military",
+     "ai-governance"
+    ]
+   },
+   {
+    "id": "5f7a9fde4e7fd84b",
+    "title": "Detection of dark compute via grid-side power monitoring",
+    "link": "https://arxiv.org/abs/2611.39777v1",
+    "date": "2026-11-29T15:42:50Z",
+    "summary": "Distributed training is a problem for AI compute governance. A single large datacenter is easy to identify via national technical means (NTM), e.g. satellites. However a distributed run can be spread across hundreds of small sites, which might allow covert training by private but well-funded…",
+    "source": "arxiv",
+    "name": "arXiv",
+    "group": "papers",
+    "topics": [
+     "ai-governance"
+    ]
+   },
+   {
+    "id": "9fddc15d2afbeb56",
+    "title": "Verifying Declared AI Workloads from GPU Supply Current",
+    "link": "https://arxiv.org/abs/2611.29982v1",
+    "date": "2026-11-23T03:47:21Z",
+    "summary": "Frontier AI governance agreements require compute verification techniques that allow an external observer to confirm that a hardware operator does not run prohibited workloads. Off-chip, analogue hardware signals, such as power draw, have been proposed as a potential information channel for compute…",
+    "source": "arxiv",
+    "name": "arXiv",
+    "group": "papers",
+    "topics": [
+     "ai-governance"
+    ]
+   }
+  ],
+  "news": [
+   {
+    "id": "7d31f172135610ec",
+    "title": "The Double Alignment Problem: Civil-Military Relations in the Age of Artificial Intelligence",
+    "link": "https://warontherocks.com/the-double-alignment-problem-civil-military-relations-in-the-age-of-artificial-intelligence/",
+    "date": "2026-11-23T08:30:35Z",
+    "summary": "Artificial intelligence poses the greatest challenge to American civil-military relations since the advent of the nuclear bomb. AI plays outside the political bounds that contain other challenges, however odious. It compounds the inherent problem of civil-military relations – aligning the state and…",
+    "source": "wotr",
+    "name": "War on the Rocks",
+    "group": "news",
+    "topics": [
+     "ai-governance",
+     "nuclear"
+    ]
+   }
+  ]
+ }
+}

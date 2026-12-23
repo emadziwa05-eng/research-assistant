@@ -1,0 +1,12 @@
+[
+  {"id":"cd-2027-1","title":"Conference on Disarmament, first part of the 2027 session","start":"2027-01-18","end":"2027-03-26","place":"Geneva","topics":["disarmament"],"link":"https://meetings.unoda.org/","check":true},
+  {"id":"msc-2027","title":"Munich Security Conference 2027","start":"2027-02-12","end":"2027-02-14","place":"Munich","topics":["disarmament"],"link":"https://securityconference.org/"},
+  {"id":"laws-2027-1","title":"CCW Group of Governmental Experts on LAWS, first 2027 session","start":"2027-03-01","end":"2027-03-05","place":"Geneva","topics":["ai-military","law"],"link":"https://indico.un.org/event/1025905/"},
+  {"id":"att-2027-wg","title":"Arms Trade Treaty CSP13, working group meetings","start":"2027-03-16","end":"2027-03-19","place":"Geneva","topics":["conventional","transfers"],"link":"https://thearmstradetreaty.org/"},
+  {"id":"reaim-2027","title":"Fourth summit on Responsible AI in the Military Domain (REAIM)","start":"2027-04-07","end":"2027-04-08","place":"Nairobi","topics":["ai-military"],"link":"https://www.mod.go.ke/news-releases/kenya-to-host-global-military-ai-summit-in-2027-a-first-for-africa/","check":true},
+  {"id":"ai-dialogue-2027","title":"UN Global Dialogue on AI Governance","start":"2027-05-03","end":"2027-05-04","place":"New York","topics":["ai-governance"],"link":"https://www.un.org/global-dialogue-ai-governance/en"},
+  {"id":"att-2027-prep","title":"Arms Trade Treaty CSP13, informal preparatory meeting","start":"2027-05-19","end":"2027-05-20","place":"Geneva","topics":["conventional","transfers"],"link":"https://thearmstradetreaty.org/"},
+  {"id":"att-2027-csp","title":"Arms Trade Treaty, Thirteenth Conference of States Parties","start":"2027-08-23","end":"2027-08-27","place":"Geneva","topics":["conventional","transfers"],"link":"https://thearmstradetreaty.org/","check":true},
+  {"id":"laws-2027-2","title":"CCW Group of Governmental Experts on LAWS, second 2027 session","start":"2027-08-30","end":"2027-09-03","place":"Geneva","topics":["ai-military","law"],"link":"https://indico.un.org/category/771/"},
+  {"id":"ccw-2027-mhcp","title":"CCW Meeting of High Contracting Parties","start":"2027-11-10","end":"2027-11-12","place":"Geneva","topics":["conventional","ai-military"],"link":"https://meetings.unoda.org/"}
+]

@@ -1,0 +1,443 @@
+{
+ "id": "2026-W50",
+ "start": "2026-12-07",
+ "end": "2026-12-13",
+ "updated": "2026-12-23T19:08:03Z",
+ "total": 31,
+ "sources": 14,
+ "topics": {
+  "ai-governance": 7,
+  "dual-use": 5,
+  "space-missiles": 4,
+  "disarmament": 5,
+  "cbw": 3,
+  "nuclear": 8,
+  "conventional": 1,
+  "law": 4,
+  "cyber": 1
+ },
+ "leading": [
+  {
+   "id": "578c243dc7543570",
+   "title": "Australia fears China tested missile for 'weapon of mass destruction': govt documents",
+   "link": "https://www.armscontrol.org/media-citations/afp/2026-12-11",
+   "date": "2026-12-11T15:32:46Z",
+   "summary": "Australia fears China tested missile for 'weapon of mass destruction': govt documents ryan@armscontrol.org Fri, 12/11/2026 - 10:32 News Link https://www.afp.com/en/australia-fears-china-tested-missile-weapon-mass-destruc… News Source AFP Cited Arms Control Association News Date Thursday, December…",
+   "source": "aca",
+   "name": "Arms Control Association",
+   "group": "institute",
+   "topics": [
+    "space-missiles",
+    "disarmament"
+   ]
+  },
+  {
+   "id": "b6bb77b77244dc70",
+   "title": "SIPRI and EUNPDC run online course on WMD non-proliferation and disarmament",
+   "link": "https://www.sipri.org/news/2026/sipri-and-eunpdc-run-online-course-wmd-non-proliferation-and-disarmament",
+   "date": "2026-12-08T10:09:00Z",
+   "summary": "On 30 November–3 December 2026, SIPRI and the EU Non-Proliferation and Disarmament Consortium hosted an intensive online course on weapons of mass destruction (WMD) non-proliferation and disarmament in an era of technological convergence.",
+   "source": "sipri",
+   "name": "SIPRI",
+   "group": "institute",
+   "topics": [
+    "dual-use",
+    "disarmament"
+   ]
+  },
+  {
+   "id": "3394fb2792b4f62d",
+   "title": "Is the world heading for a new nuclear arms race?",
+   "link": "https://www.chathamhouse.org/2026/12/world-heading-new-nuclear-arms-race-independent-thinking-podcast",
+   "date": "2026-12-11T12:31:35Z",
+   "summary": "Is the world heading for a new nuclear arms race? Audio sseth.drupal@c… 11 December 2026 On this week’s episode of Independent Thinking, our experts discuss the state of nuclear non-proliferation. Are we entering a new age of nuclear anxiety? Fears over the spread of nuclear weapons are at their…",
+   "source": "chatham",
+   "name": "Chatham House",
+   "group": "institute",
+   "topics": [
+    "nuclear",
+    "dual-use",
+    "disarmament"
+   ]
+  },
+  {
+   "id": "91a3f7668f052bdb",
+   "title": "2026 Arms Control Person(s) of the Year",
+   "link": "https://www.armscontrol.org/acpoy/2026",
+   "date": "2026-12-10T15:38:58Z",
+   "summary": "2026 Arms Control Person(s) of the Year ryan@armscontrol.org Thu, 12/10/2026 - 10:38",
+   "source": "aca",
+   "name": "Arms Control Association",
+   "group": "institute",
+   "topics": [
+    "disarmament"
+   ]
+  },
+  {
+   "id": "0baeff765701a72d",
+   "title": "What can be targeted in war? Clarifying the concept of military objective under IHL",
+   "link": "https://blogs.icrc.org/law-and-policy/2026/12/10/what-can-be-targeted-in-war-clarifying-the-concept-of-military-objective-under-ihl/",
+   "date": "2026-12-10T08:22:57Z",
+   "summary": "In armed conflicts across the globe, infrastructure and other civilian objects are routinely damaged and destroyed. Some are affected incidentally, but all too often they are targeted, based on expansive or bad faith interpretations of the definition of military objectives. As a result, civilians…",
+   "source": "icrc-blog",
+   "name": "ICRC Humanitarian Law and Policy",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "a1c4ae480e82678f",
+   "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+   "link": "https://cset.georgetown.edu/article/ai-chip-export-controls-added-to-defense-bill-with-days-before-possible-shutdown-lawmakers-whack-trump-equity-deals/",
+   "date": "2026-12-09T22:00:00Z",
+   "summary": "CSET’s Owen J. Daniels was featured in an article published by CNBC. The article examines congressional efforts to strengthen U.S. export controls on advanced AI chips, including proposed legislation aimed at restricting China’s access to American semiconductor technology.",
+   "source": "cset",
+   "name": "CSET Georgetown",
+   "group": "institute",
+   "topics": [
+    "ai-governance",
+    "dual-use"
+   ]
+  }
+ ],
+ "sections": {
+  "un": [
+   {
+    "id": "083480a9185ff0c9",
+    "title": "Belgium provides EUR 280,000 in voluntary funding to enhance OPCW’s work",
+    "link": "https://www.opcw.org/media-centre/news/2026/12/belgium-provides-eur-280000-voluntary-funding-enhance-opcws-work",
+    "date": "2026-12-11T13:26:52Z",
+    "summary": "Belgium provides EUR 280,000 in voluntary funding to enhance OPCW’s work H.E. Mr Wouter Detavernier, Permanent Representative of the Kingdom of Belgium to the OPCW, and OPCW Director-General Sabrina Dallafior. (Photo: OPCW) The Kingdom of Belgium has contributed EUR 280,000 to the Trust Fund for…",
+    "source": "opcw",
+    "name": "OPCW",
+    "group": "un",
+    "topics": [
+     "cbw"
+    ]
+   },
+   {
+    "id": "458ed99390b5fe09",
+    "title": "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
+    "link": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security",
+    "date": "2026-12-11T12:19:43Z",
+    "summary": "",
+    "source": "iaea",
+    "name": "IAEA",
+    "group": "un",
+    "topics": [
+     "nuclear"
+    ]
+   },
+   {
+    "id": "8dc0bb5ac3db6ae1",
+    "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
+    "link": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
+    "date": "2026-12-10T16:59:10Z",
+    "summary": "",
+    "source": "iaea",
+    "name": "IAEA",
+    "group": "un",
+    "topics": [
+     "nuclear"
+    ]
+   },
+   {
+    "id": "6374b9cbfa03ce15",
+    "title": "Ghana President John Dramani Mahama Visits the OPCW",
+    "link": "https://www.opcw.org/media-centre/news/2026/12/ghana-president-john-dramani-mahama-visits-opcw",
+    "date": "2026-12-07T10:41:27Z",
+    "summary": "Ghana President John Dramani Mahama Visits the OPCW OPCW Director-General Sabrina Dallafior received the President of the Republic of Ghana, H.E. Mr John Dramani Mahama, at the OPCW headquarters. (Photo: OPCW) THE HAGUE, Netherlands—08 December 2026—The Director-General of the OPCW, Sabrina…",
+    "source": "opcw",
+    "name": "OPCW",
+    "group": "un",
+    "topics": [
+     "cbw"
+    ]
+   }
+  ],
+  "institute": [
+   {
+    "id": "d7c1ac180f2ba4bf",
+    "title": "Statement on the Senate Effort to Disapprove of the Flawed U.S.-Saudi Nuclear Cooperation Agreement",
+    "link": "https://www.armscontrol.org/pressroom/2026-12/statement-senate-effort-disapprove-flawed-us-saudi-nuclear-cooperation-agreement",
+    "date": "2026-12-08T21:17:04Z",
+    "summary": "Statement on the Senate Effort to Disapprove of the Flawed U.S.-Saudi Nuclear Cooperation Agreement Libby Flatoff Tue, 12/08/2026 - 16:17",
+    "source": "aca",
+    "name": "Arms Control Association",
+    "group": "institute",
+    "topics": [
+     "nuclear"
+    ]
+   },
+   {
+    "id": "69088cc9ae96afb2",
+    "title": "Pugwash webinar: Reflections on the TPNW first Review Conference",
+    "link": "https://pugwash.org/2026/12/09/pugwash-webinar-reflections-on-the-tpnw-first-review-conference/",
+    "date": "2026-12-09T17:27:49Z",
+    "summary": "On 8 December 2026 Pugwash hosted a webinar to reflect on the outcomes, key challenges, and implications for advancing nuclear disarmament following the first Review Conference of the Treaty on the Prohibition of Nuclear Weapons (TPNW), which took place from 30 November to 4 December. The speakers…",
+    "source": "pugwash",
+    "name": "Pugwash Conferences",
+    "group": "institute",
+    "topics": [
+     "nuclear",
+     "disarmament"
+    ]
+   },
+   {
+    "id": "4b0f99c6f16f72e2",
+    "title": "Avoiding a Crisis: US and Chinese Views on Reducing Outer Space Risks",
+    "link": "https://www.stimson.org/2026/avoiding-a-crisis-us-and-chinese-views-on-reducing-outer-space-risks/",
+    "date": "2026-12-11T14:06:52Z",
+    "summary": "An assessment of U.S. and Chinese perspectives on pressing mutual threats in outer space, drawing on a recent dialogue in Shanghai.",
+    "source": "stimson",
+    "name": "Stimson Center",
+    "group": "institute",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "fa763aa0dae5a46e",
+    "title": "After the Outages: Rethinking Cyber Deterrence in an Era of Network Fragility",
+    "link": "https://www.stimson.org/2026/after-the-outages-rethinking-cyber-deterrence-in-an-era-of-network-fragility/",
+    "date": "2026-12-08T20:38:25Z",
+    "summary": "Allison Pytlak and James Siebens discuss the need for a more credible cyber deterrence strategy in an era of network fragility.",
+    "source": "stimson",
+    "name": "Stimson Center",
+    "group": "institute",
+    "topics": [
+     "cyber"
+    ]
+   },
+   {
+    "id": "9880dbd96969dc6f",
+    "title": "The Costs and Benefits of Explosive Nuclear Testing",
+    "link": "https://www.stimson.org/2026/the-costs-and-benefits-of-explosive-nuclear-testing/",
+    "date": "2026-12-08T15:25:03Z",
+    "summary": "President Trump’s call to potentially resume testing nuclear weapons threatens to recreate the worst tensions of the Cold War.",
+    "source": "stimson",
+    "name": "Stimson Center",
+    "group": "institute",
+    "topics": [
+     "nuclear"
+    ]
+   },
+   {
+    "id": "dc5b2f67034589a7",
+    "title": "Book reviews: Logic behind Tehran’s nuclear drive and the decade the West lost out",
+    "link": "https://www.chathamhouse.org/publications/the-world-today/2026-12/book-reviews-logic-behind-tehrans-nuclear-drive-and-decade",
+    "date": "2026-12-08T10:49:11Z",
+    "summary": "Book reviews: Logic behind Tehran’s nuclear drive and the decade the West lost out The World Today iallan.drupal 8 December 2026 A potted selection of reviews from our sister journal ‘International Affairs’, by its editorial coordinator Aroni Sarkar. Iran and the Bomb: The United States, Iran and…",
+    "source": "chatham",
+    "name": "Chatham House",
+    "group": "institute",
+    "topics": [
+     "nuclear"
+    ]
+   },
+   {
+    "id": "5cbb7f2e776e746a",
+    "title": "Briefing Note: Biological and Toxin Weapons Convention",
+    "link": "https://pugwash.org/2026/12/08/briefing-note-biological-and-toxin-weapon-weapons-convention/",
+    "date": "2026-12-08T08:22:19Z",
+    "summary": "In preparation for the Tenth Session of the Working Group on the Strengthening of the Biological and Toxin Weapons Convention (7–11 December 2026) and the 2026 Meeting of States Parties (14–16 December 2026), the Pugwash Chemical and Biological Weapons Working Group prepared a special Briefing…",
+    "source": "pugwash",
+    "name": "Pugwash Conferences",
+    "group": "institute",
+    "topics": [
+     "cbw"
+    ]
+   },
+   {
+    "id": "b5430e30fbe41972",
+    "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+    "link": "https://cset.georgetown.edu/article/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china/",
+    "date": "2026-12-13T22:00:00Z",
+    "summary": "CSET’s Jacob Feldgoise was featured in an article published by The Wall Street Journal. The article examines congressional efforts to prevent advanced Nvidia AI chips from being smuggled into China through new tracking technology.",
+    "source": "cset",
+    "name": "CSET Georgetown",
+    "group": "institute",
+    "topics": [
+     "ai-governance"
+    ]
+   },
+   {
+    "id": "8082aa5794bd95e4",
+    "title": "Nigeria’s 2027 election will test AI’s impact on democracy",
+    "link": "https://www.chathamhouse.org/2026/12/nigerias-2027-election-will-test-ais-impact-democracy",
+    "date": "2026-12-11T16:19:40Z",
+    "summary": "Nigeria’s 2027 election will test AI’s impact on democracy Expert comment thilton.drupal… 11 December 2026 AI and digital systems offer potential solutions to issues that undermined confidence in Nigeria’s last election process. But they also present a significant threat as democracies worldwide…",
+    "source": "chatham",
+    "name": "Chatham House",
+    "group": "institute",
+    "topics": [
+     "ai-governance"
+    ]
+   },
+   {
+    "id": "22f28e2c96876948",
+    "title": "Who Do Americans Trust to Verify We’re Human Online?",
+    "link": "https://cset.georgetown.edu/article/who-do-americans-trust-to-verify-were-human-online/",
+    "date": "2026-12-11T15:16:20Z",
+    "summary": "As AI makes bots, impersonation, and fraud easier to implement and harder to detect, calls for online verification mechanisms are growing. In a forthcoming CSET report, results from a national survey of U.S. adults reveal that Americans want to know who’s real online—without giving up their…",
+    "source": "cset",
+    "name": "CSET Georgetown",
+    "group": "institute",
+    "topics": [
+     "ai-governance"
+    ]
+   },
+   {
+    "id": "2d54943fe461d6b3",
+    "title": "AI is helping to discover new medicines. Is the patent system fit for purpose?",
+    "link": "https://www.chathamhouse.org/2026/12/ai-helping-discover-new-medicines-patent-system-fit-purpose",
+    "date": "2026-12-10T13:03:21Z",
+    "summary": "AI is helping to discover new medicines. Is the patent system fit for purpose? Expert comment thilton.drupal… 10 December 2026 AI is changing how new medicines are discovered, but the patent system still rests on the idea of a human inventor. Changes to the system may be needed. AI is rapidly…",
+    "source": "chatham",
+    "name": "Chatham House",
+    "group": "institute",
+    "topics": [
+     "ai-governance"
+    ]
+   },
+   {
+    "id": "9812ef00eaf2d08e",
+    "title": "Selling the Crown Jewels? AI, Chips, and US National Security",
+    "link": "https://www.stimson.org/2026/selling-the-crown-jewels-ai-chips-and-us-national-security/",
+    "date": "2026-12-07T19:10:05Z",
+    "summary": "The Net Assessment crew discusses the national security implications of the Nvidia and Jensen Huang saga.",
+    "source": "stimson",
+    "name": "Stimson Center",
+    "group": "institute",
+    "topics": [
+     "ai-governance"
+    ]
+   }
+  ],
+  "law": [
+   {
+    "id": "58183a2fde67ae6f",
+    "title": "Protection from sexual violence under the Fourth Geneva Convention: a gender perspective",
+    "link": "https://blogs.icrc.org/law-and-policy/2026/12/08/protection-from-sexual-violence-under-the-fourth-geneva-convention-a-gender-perspective/",
+    "date": "2026-12-08T09:12:25Z",
+    "summary": "Sexual violence remains prevalent in armed conflicts worldwide, with grave and devastating consequences for victims/survivors, their families, and communities. Sexual violence is linked to, and stems from, harmful social, traditional, and cultural perceptions of gender and the associated power…",
+    "source": "icrc-blog",
+    "name": "ICRC Humanitarian Law and Policy",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "0632ce07d6b74ab6",
+    "title": "Dual Use in Space Series – Putting it in Context: Ukraine and Dual Use Satellites",
+    "link": "https://lieber.westpoint.edu/putting-it-context-ukraine-dual-use-satellites/",
+    "date": "2026-12-11T19:35:00Z",
+    "summary": "",
+    "source": "lieber",
+    "name": "Articles of War, Lieber Institute",
+    "group": "law",
+    "topics": [
+     "dual-use"
+    ]
+   },
+   {
+    "id": "1c6263347dc6a911",
+    "title": "[New publication] Can the ICC deliver on the promise of reparations for victims?",
+    "link": "https://www.asser.nl/news/new-publication-can-the-icc-deliver-on-the-promise-of-reparations-for-victims/",
+    "date": "2026-12-10T12:00:00Z",
+    "summary": "The International Criminal Court (ICC) was established to prosecute those responsible for the world's worst crimes, while also promising to deliver meaningful reparations to the victims of those crimes. A new book by researcher Niki Siampakou, published by T.M.C. Asser Press, questions whether the…",
+    "source": "asser",
+    "name": "Asser Institute",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "246dae3a04bd995a",
+    "title": "[New publication] How do EU courts engage with the laws of war?",
+    "link": "https://www.asser.nl/news/new-publication-how-do-eu-courts-engage-with-the-laws-of-war/",
+    "date": "2026-12-10T12:00:00Z",
+    "summary": "Does the EU put its commitment to international humanitarian law (IHL) into practice? IHL sets rules for armed conflict and helps protect people affected by war. A new paper by Asser Institute researcher Eva Kassoti argues that EU political considerations may influence how EU courts engage with…",
+    "source": "asser",
+    "name": "Asser Institute",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "fb832b96bac13666",
+    "title": "Dual Use in Space Series – Introduction",
+    "link": "https://lieber.westpoint.edu/dual-use-space-series-introduction/",
+    "date": "2026-12-07T18:17:26Z",
+    "summary": "",
+    "source": "lieber",
+    "name": "Articles of War, Lieber Institute",
+    "group": "law",
+    "topics": [
+     "dual-use"
+    ]
+   }
+  ],
+  "papers": [
+   {
+    "id": "1c84fcf60036c2ec",
+    "title": "Agentic AI Red Teaming Framework in the Military Domain",
+    "link": "https://arxiv.org/abs/2612.13035v1",
+    "date": "2026-12-08T12:05:44Z",
+    "summary": "As Artificial Intelligence (AI) becomes increasingly embedded in military decision-making and operational systems, developments that take a rigorous and mission-oriented approach to adversarial assessment are necessary. To this end, this research introduces an Agentic AI Red Teaming Framework for…",
+    "source": "arxiv",
+    "name": "arXiv",
+    "group": "papers",
+    "topics": [
+     "ai-governance"
+    ]
+   }
+  ],
+  "news": [
+   {
+    "id": "421487ccfc0af488",
+    "title": "North Korea’s Conventional Weapons Modernization: Implications for Its Nuclear Posture",
+    "link": "https://www.38north.org/2026/12/north-koreas-conventional-weapons-modernization-implications-for-its-nuclear-posture/",
+    "date": "2026-12-10T19:19:47Z",
+    "summary": "North Korea currently adopts an asymmetric escalation nuclear posture to deter a conventional ...",
+    "source": "38north",
+    "name": "38 North",
+    "group": "news",
+    "topics": [
+     "nuclear",
+     "conventional"
+    ]
+   },
+   {
+    "id": "014e71169fcb4325",
+    "title": "Firepower, Signature, Endurance: Primary Factors in Naval Platform Design",
+    "link": "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design/",
+    "date": "2026-12-11T08:30:45Z",
+    "summary": "American command of the sea has degraded to its lowest point in 80 years. China has the world’s largest fleet, supported by anti-ship ballistic missiles that have fundamentally changed naval warfare. Third-rate continental forces are contesting American sea control regionally. The U.S. Navy’s…",
+    "source": "wotr",
+    "name": "War on the Rocks",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "a4b05df093f535e3",
+    "title": "The Arsenal of Democracy Needs the Credit Market",
+    "link": "https://warontherocks.com/cogs-of-war/the-arsenal-of-democracy-needs-the-credit-market/",
+    "date": "2026-12-08T09:00:42Z",
+    "summary": "In the first months of the Iran War, the United States used up at least half of its missile defense interceptors. To their credit, Congress and the Pentagon are taking this problem seriously. Last summer, the Pentagon awarded a seven-year contract worth up to $58.6 billion to rebuild Patriot stocks…",
+    "source": "wotr",
+    "name": "War on the Rocks",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   }
+  ]
+ }
+}

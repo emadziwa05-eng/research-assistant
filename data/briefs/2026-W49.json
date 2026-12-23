@@ -1,0 +1,273 @@
+{
+ "id": "2026-W49",
+ "start": "2026-11-30",
+ "end": "2026-12-06",
+ "updated": "2026-12-23T19:08:03Z",
+ "total": 18,
+ "sources": 13,
+ "topics": {
+  "ai-governance": 8,
+  "nuclear": 4,
+  "law": 3,
+  "cbw": 2,
+  "ai-military": 3,
+  "conventional": 1,
+  "cyber": 2,
+  "disarmament": 2
+ },
+ "leading": [
+  {
+   "id": "98aa546bd807333b",
+   "title": "Machines should not make life and death decisions: the urgent need to revisit a specific prohibition on anti-personnel autonomous weapons systems",
+   "link": "https://blogs.icrc.org/law-and-policy/2026/12/03/machines-should-not-make-life-and-death-decisions-the-urgent-need-to-revisit-a-specific-prohibition-on-anti-personnel-autonomous-weapons-systems/",
+   "date": "2026-12-03T07:02:11Z",
+   "summary": "Although debates on autonomous weapons systems initially centered on the ethical question of delegating life-and-death decisions to machines, this issue is no longer being meaningfully addressed within the framework of the Convention on Certain Conventional Weapons (CCW). To date, autonomous…",
+   "source": "icrc-blog",
+   "name": "ICRC Humanitarian Law and Policy",
+   "group": "law",
+   "topics": [
+    "ai-military",
+    "conventional"
+   ]
+  },
+  {
+   "id": "3a07b1d92885d9f0",
+   "title": "Emerging Technologies – Changing the Dynamics of Peace and Security? How Emerging Technologies Shape both Battlefields and Arms Control",
+   "link": "https://nonproliferation.eu/emerging-technologies-changing-the-dynamics-of-peace-and-security-how-emerging-technologies-shape-both-battlefields-and-arms-control/",
+   "date": "2026-11-30T14:13:17Z",
+   "summary": "Author Niklas Schörnig Senior Researcher in the Research Depart­ment Inter­national Security and Head of the Research Group Emerging Disruptive Technologies Summary Warfare is increasingly shaped by emerging technologies, with drones and military AI being the most visible. At present, public debate…",
+   "source": "eunpdc",
+   "name": "EU Non-Proliferation and Disarmament Consortium",
+   "group": "institute",
+   "topics": [
+    "ai-military",
+    "ai-governance",
+    "disarmament"
+   ]
+  },
+  {
+   "id": "c089937a296e600d",
+   "title": "UNIDIR and Malaysia join forces on AI and cybersecurity",
+   "link": "https://unidir.org/unidir-and-malaysia-join-forces-on-ai-and-cybersecurity/",
+   "date": "2026-11-30T12:11:34Z",
+   "summary": "From 24 to 26 November 2026, UNIDIR and Malaysia’s National Cyber Security Agency (NACSA), convened a joint workshop on AI and cybersecurity in Putrajaya. Organized by UNIDIR’s Centre of Excellence on AI, Peace and Security, the three-day capacity-building workshop brought together 32 participants…",
+   "source": "unidir",
+   "name": "UNIDIR",
+   "group": "un",
+   "topics": [
+    "ai-governance",
+    "cyber",
+    "disarmament"
+   ]
+  },
+  {
+   "id": "2eb50d448a714537",
+   "title": "Industry engagement in military AI policy and the risk of regulatory capture",
+   "link": "https://nonproliferation.eu/industry-engagement-in-military-ai-policy-and-the-risk-of-regulatory-capture/",
+   "date": "2026-11-30T14:22:12Z",
+   "summary": "Authors Dr Alexander Blanchard and Laura Bruun Senior Researchers at SIPRI. Summary Rapid advances in artificial intelligence (AI) are changing how states prepare for and conduct war. As a result, there are growing multilateral efforts to understand and establish governance frameworks for the…",
+   "source": "eunpdc",
+   "name": "EU Non-Proliferation and Disarmament Consortium",
+   "group": "institute",
+   "topics": [
+    "ai-military",
+    "ai-governance"
+   ]
+  },
+  {
+   "id": "652947f446f8a6ba",
+   "title": "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?",
+   "link": "https://www.armscontrol.org/media-citations/al-jazeera/2026-12-03",
+   "date": "2026-12-04T03:34:54Z",
+   "summary": "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia? Kelsey Davenport Thu, 12/03/2026 - 22:34 News Link https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block… News Source Al Jazeera Cited Kelsey Davenport News Date Wednesday, December 2, 2026 - 12:00",
+   "source": "aca",
+   "name": "Arms Control Association",
+   "group": "institute",
+   "topics": [
+    "nuclear"
+   ]
+  },
+  {
+   "id": "a34ec53ff1eda749",
+   "title": "Quantum poses the next big cybersecurity threat. Urgent preparation is needed",
+   "link": "https://www.chathamhouse.org/2026/12/quantum-poses-next-big-cybersecurity-threat-urgent-preparation-needed",
+   "date": "2026-12-02T11:48:03Z",
+   "summary": "Quantum poses the next big cybersecurity threat. Urgent preparation is needed Expert comment thilton.drupal… 2 December 2026 AI is already exposing vulnerabilities in critical digital infrastructure, with recent advances raising concerns about the security of widely used cryptographic systems. The…",
+   "source": "chatham",
+   "name": "Chatham House",
+   "group": "institute",
+   "topics": [
+    "ai-governance",
+    "cyber"
+   ]
+  }
+ ],
+ "sections": {
+  "un": [
+   {
+    "id": "52234dbddd1328ef",
+    "title": "Opening Statement by Director-General Sabrina Dallafior to the Thirty-First Session of the Conference of the States Parties",
+    "link": "https://www.opcw.org/media-centre/speeches-statements/2026/11/opening-statement-director-general-sabrina-dallafior",
+    "date": "2026-12-03T09:18:03Z",
+    "summary": "Opening Statement by Director-General Sabrina Dallafior to the Thirty-First Session of the Conference of the States Parties kviray Thu 03/12/2026 - 10:18 Opening Statement by OPCW Director-General Sabrina Dallafior Excellencies, distinguished delegates, good morning and welcome to the Thirty-First…",
+    "source": "opcw",
+    "name": "OPCW",
+    "group": "un",
+    "topics": [
+     "cbw"
+    ]
+   },
+   {
+    "id": "3c86483997c8b6e6",
+    "title": "OPCW launches guidelines to prevent misuse of chemicals across global supply chains",
+    "link": "https://www.opcw.org/media-centre/news/2026/12/opcw-launches-guidelines-prevent-misuse-chemicals-across-global-supply",
+    "date": "2026-12-01T09:21:56Z",
+    "summary": "OPCW launches guidelines to prevent misuse of chemicals across global supply chains THE HAGUE, Netherlands— 1 December 2026 —The Organisation for the Prohibition of Chemical Weapons (OPCW) launched the Indicative Guidelines on Know Your Customer (KYC) in the Chemical Supply Chain , providing…",
+    "source": "opcw",
+    "name": "OPCW",
+    "group": "un",
+    "topics": [
+     "cbw"
+    ]
+   }
+  ],
+  "institute": [
+   {
+    "id": "d23fb685a93d0c07",
+    "title": "Pugwash webinar: Nuclear Signalling and the Risk of Misreading",
+    "link": "https://pugwash.org/2026/12/01/pugwash-webinar-nuclear-signalling-and-the-risk-of-misreading/",
+    "date": "2026-12-01T17:51:08Z",
+    "summary": "Pugwash held the third webinar in its “Rethinking European Security” series on 25 November 2026. Participants discussed how Russia and members of the North Atlantic Treaty Organization (NATO) had interpreted each other’s nuclear signals since 2022. They spoke in a personal capacity under the…",
+    "source": "pugwash",
+    "name": "Pugwash Conferences",
+    "group": "institute",
+    "topics": [
+     "nuclear"
+    ]
+   },
+   {
+    "id": "d762ad4915af00fb",
+    "title": "Building Momentum Towards the 2027 A/CPPNM Review Conference",
+    "link": "https://vcdnp.org/2027-acppnm-review-conference/?utm_source=rss&utm_medium=rss&utm_campaign=2027-acppnm-review-conference",
+    "date": "2026-11-30T10:42:12Z",
+    "summary": "The VCDNP convened diplomatic representatives from States Parties over two days on 23 and 24 November to support preparations for the second Conference of the Parties to the Convention on the Physical Protection of Nuclear Material and its Amendment.",
+    "source": "vcdnp",
+    "name": "Vienna Center for Disarmament and Non-Proliferation",
+    "group": "institute",
+    "topics": [
+     "nuclear"
+    ]
+   },
+   {
+    "id": "4033fe6f37d52cc5",
+    "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+    "link": "https://cset.georgetown.edu/article/from-global-regulation-to-kill-switch-five-ways-the-world-could-rein-in-ai/",
+    "date": "2026-12-04T22:00:00Z",
+    "summary": "CSET research was featured in an article published by The Guardian examining growing concerns about artificial intelligence safety and calls for stronger regulation. The article highlights CSET’s analysis of AI safety measures and efforts to address the risks associated with increasingly advanced…",
+    "source": "cset",
+    "name": "CSET Georgetown",
+    "group": "institute",
+    "topics": [
+     "ai-governance"
+    ]
+   },
+   {
+    "id": "c26625dc19c03437",
+    "title": "How the UK should push for safer AI",
+    "link": "https://www.chathamhouse.org/2026/12/how-uk-should-push-safer-ai",
+    "date": "2026-12-04T14:16:49Z",
+    "summary": "How the UK should push for safer AI Expert comment thilton.drupal… 4 December 2026 The UK can use its G20 presidency to lead on securing global guardrails to prevent the loss of control over increasingly powerful AI. But it needs the US and China on board. This week, UK prime minister Andy Burnham…",
+    "source": "chatham",
+    "name": "Chatham House",
+    "group": "institute",
+    "topics": [
+     "ai-governance"
+    ]
+   },
+   {
+    "id": "eaf9b6e7b745b1ff",
+    "title": "AI’s environmental footprint is growing in developing and emerging economies. Without strong water governance the impacts will be hard to reverse",
+    "link": "https://www.chathamhouse.org/2026/12/ais-environmental-footprint-growing-developing-and-emerging-countries-without-strong-water",
+    "date": "2026-12-03T15:21:16Z",
+    "summary": "AI’s environmental footprint is growing in developing and emerging economies. Without strong water governance the impacts will be hard to reverse Expert comment LToremark 3 December 2026 Environmental governance is failing to keep pace with the speed of the data centre rollout. Governments urgently…",
+    "source": "chatham",
+    "name": "Chatham House",
+    "group": "institute",
+    "topics": [
+     "ai-governance"
+    ]
+   }
+  ],
+  "law": [
+   {
+    "id": "6dd03848f4d4f875",
+    "title": "Online information sessions: December 2026 and January 2027",
+    "link": "https://geneva-academy.ch/online-information-sessions-december-2026-and-january-2027/",
+    "date": "2026-12-03T16:49:17Z",
+    "summary": "Missed our information session on 30 November? The Geneva Academy of International Humanitarian Law and Human Rights is hosting three additional online information sessions between 14 December 2026 and 25 January 2027 for anyone considering applying to one of our LLM – Master of Advanced Studies…",
+    "source": "genevaacademy",
+    "name": "Geneva Academy",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "5dac6b2177bb93be",
+    "title": "GC IV Commentary Series – Article 47: Impact on the Protection of International Human Rights Law Obligations in Occupied Territory",
+    "link": "https://lieber.westpoint.edu/article-47-impact-protection-international-human-rights-law-obligations-occupied-territory/",
+    "date": "2026-12-02T19:42:42Z",
+    "summary": "",
+    "source": "lieber",
+    "name": "Articles of War, Lieber Institute",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "e91256871ae3fb6c",
+    "title": "The ICJ Gambia v. Myanmar Judgment on IHL and Genocide",
+    "link": "https://lieber.westpoint.edu/icj-gambia-v-myanmar-judgment-ihl-genocide/",
+    "date": "2026-11-30T17:45:41Z",
+    "summary": "",
+    "source": "lieber",
+    "name": "Articles of War, Lieber Institute",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   }
+  ],
+  "papers": [
+   {
+    "id": "acc5cb51cb8607db",
+    "title": "A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt",
+    "link": "https://arxiv.org/abs/2612.05667v2",
+    "date": "2026-12-03T13:19:29Z",
+    "summary": "Generative AI chatbot services increasingly answer user prompts by retrieving and synthesising web content, intensifying tensions over the bots that scour the open web. In the absence of other low-barrier technical solutions, the Robots Exclusion Protocol (REP) remains the primary way for web…",
+    "source": "arxiv",
+    "name": "arXiv",
+    "group": "papers",
+    "topics": [
+     "ai-governance"
+    ]
+   }
+  ],
+  "news": [
+   {
+    "id": "50a73e7a353a50bb",
+    "title": "Quick Take: Kim Jong Un Doubles Down on North Korea’s Nuclear Status Ahead of China Trip",
+    "link": "https://www.38north.org/2026/12/quick-take-kim-jong-un-doubles-down-on-north-koreas-nuclear-status-ahead-of-china-trip/",
+    "date": "2026-12-01T15:31:24Z",
+    "summary": "Ahead of Kim Jong Un’s state visit to China, some have interpreted his remarks during his ...",
+    "source": "38north",
+    "name": "38 North",
+    "group": "news",
+    "topics": [
+     "nuclear"
+    ]
+   }
+  ]
+ }
+}

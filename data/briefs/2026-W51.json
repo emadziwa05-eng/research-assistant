@@ -1,0 +1,612 @@
+{
+ "id": "2026-W51",
+ "start": "2026-12-14",
+ "end": "2026-12-20",
+ "updated": "2026-12-23T19:08:03Z",
+ "total": 49,
+ "sources": 22,
+ "topics": {
+  "dual-use": 9,
+  "law": 8,
+  "ai-governance": 17,
+  "conventional": 2,
+  "nuclear": 8,
+  "cbw": 7,
+  "disarmament": 8,
+  "ai-military": 2,
+  "cyber": 2,
+  "space-missiles": 5
+ },
+ "leading": [
+  {
+   "id": "ab95cd20a0f98f92",
+   "title": "[New publication] A new toolkit for assessing military AI: From legal principles to practical implementation",
+   "link": "https://www.asser.nl/news/new-publication-a-new-toolkit-for-assessing-military-ai-from-legal-principles-to-practical-implementation/",
+   "date": "2026-12-15T12:00:00Z",
+   "summary": "How can international humanitarian law (IHL) requirements be translated into concrete technical and operational criteria for assessing the lawful use of military artificial intelligence (AI) systems by defence and industry? A new report and accompanying toolkit by researchers Jonathan Kwik and…",
+   "source": "asser",
+   "name": "Asser Institute",
+   "group": "law",
+   "topics": [
+    "ai-military",
+    "ai-governance",
+    "law"
+   ]
+  },
+  {
+   "id": "ae02446a5ca29650",
+   "title": "3D-Printed Ammunition: Technical Feasibility and EU Policy Challenges",
+   "link": "https://www.sipri.org/publications/2026/eu-non-proliferation-and-disarmament-papers/3d-printed-ammunition-technical-feasibility-and-eu-policy-challenges",
+   "date": "2026-12-18T10:15:37Z",
+   "summary": "",
+   "source": "sipri",
+   "name": "SIPRI",
+   "group": "institute",
+   "topics": [
+    "conventional"
+   ]
+  },
+  {
+   "id": "e240f03850d10d16",
+   "title": "[Save the date] Military AI and the push for regulation: Course returns in 2027",
+   "link": "https://www.asser.nl/news/save-the-date-military-ai-and-the-push-for-regulation-course-returns-in-2027/",
+   "date": "2026-12-17T12:00:00Z",
+   "summary": "Artificial intelligence (AI) is increasingly shaping military operations, from intelligence gathering to targeting decisions. Its growing integration into military practices raises complex legal and governance questions, including how to ensure compliance with international law, maintain effective…",
+   "source": "asser",
+   "name": "Asser Institute",
+   "group": "law",
+   "topics": [
+    "ai-military",
+    "ai-governance"
+   ]
+  },
+  {
+   "id": "1ab63b7e51b142f7",
+   "title": "Protecting the space-based services societies rely on",
+   "link": "https://unidir.org/protecting-the-space-based-services-societies-rely-on/",
+   "date": "2026-12-16T10:56:31Z",
+   "summary": "On 24 November, UNIDIR and the Permanent Missions of Switzerland and Singapore to the UN in Geneva organized a side event on protecting vital services from cyber and electromagnetic threats to space systems. Held during the open-ended working group on the prevention of an arms race in outer space…",
+   "source": "unidir",
+   "name": "UNIDIR",
+   "group": "un",
+   "topics": [
+    "cyber",
+    "space-missiles",
+    "disarmament"
+   ]
+  },
+  {
+   "id": "7f66ef108e0f99b7",
+   "title": "Exploring the Potential for Artificial Intelligence to Strengthen Strategic Stability",
+   "link": "https://www.sipri.org/publications/2026/sipri-background-papers/exploring-potential-artificial-intelligence-strengthen-strategic-stability",
+   "date": "2026-12-15T10:45:00Z",
+   "summary": "Summary The integration of artificial intelligence (AI) into military applications has become an irreversible trend. States are increasingly exploring the use of AI across areas that may have substantial implications for strategic stability. The key question is therefore no longer whether AI will…",
+   "source": "sipri",
+   "name": "SIPRI",
+   "group": "institute",
+   "topics": [
+    "ai-governance",
+    "nuclear"
+   ]
+  },
+  {
+   "id": "dffd4f8754e93319",
+   "title": "Commissioned Papers – AI & Cybersecurity",
+   "link": "https://vcdnp.org/ai-cybersecurity/?utm_source=rss&utm_medium=rss&utm_campaign=ai-cybersecurity",
+   "date": "2026-12-17T09:52:28Z",
+   "summary": "The VCDNP has published a new paper on the regulatory and cybersecurity challenges AI poses for the civil nuclear sector, and collaborated on a second, published by Ennuvo.",
+   "source": "vcdnp",
+   "name": "Vienna Center for Disarmament and Non-Proliferation",
+   "group": "institute",
+   "topics": [
+    "ai-governance",
+    "nuclear",
+    "cyber"
+   ]
+  }
+ ],
+ "sections": {
+  "un": [
+   {
+    "id": "ce656fed9dc55fa8",
+    "title": "Regional tabletop exercise on space security tests crisis coordination",
+    "link": "https://unidir.org/regional-tabletop-exercise-on-space-security-tests-crisis-coordination/",
+    "date": "2026-12-15T15:12:12Z",
+    "summary": "On 4 December, UNIDIR and the Ministry of Foreign Affairs of the Republic of Korea jointly hosted a regional tabletop exercise on space security in Seoul. The exercise brought together 20 participants from government, academia, think tanks and industry to explore how States and commercial operators…",
+    "source": "unidir",
+    "name": "UNIDIR",
+    "group": "un",
+    "topics": [
+     "space-missiles",
+     "disarmament"
+    ]
+   },
+   {
+    "id": "b252e46cb7b47629",
+    "title": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
+    "link": "http://www.iaea.org/newscenter/pressreleases/update-380-iaea-director-general-statement-on-situation-in-ukraine",
+    "date": "2026-12-18T09:57:15Z",
+    "summary": "",
+    "source": "iaea",
+    "name": "IAEA",
+    "group": "un",
+    "topics": [
+     "nuclear"
+    ]
+   },
+   {
+    "id": "4b2e8496dd5d416c",
+    "title": "Countries advance efforts to uphold chemical weapons ban at annual national authorities meeting",
+    "link": "https://www.opcw.org/media-centre/news/2026/11/countries-advance-efforts-uphold-chemical-weapons-ban-annual-national",
+    "date": "2026-12-17T14:38:47Z",
+    "summary": "Countries advance efforts to uphold chemical weapons ban at annual national authorities meeting Participants pose for a group photo during the 28th Annual Meeting of National Authorities (AMNA) at OPCW Headquarters in The Hague. (Photo: OPCW) THE HAGUE, Netherlands— 20 November 2026 — More than 200…",
+    "source": "opcw",
+    "name": "OPCW",
+    "group": "un",
+    "topics": [
+     "cbw"
+    ]
+   },
+   {
+    "id": "c389e8236e5509cd",
+    "title": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council",
+    "link": "https://www.opcw.org/media-centre/speeches-statements/2026/12/statement-director-general-opcw-sabrina-dallafior-united-0",
+    "date": "2026-12-15T12:50:03Z",
+    "summary": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council ppuhm Tue 15/12/2026 - 13:50 As delivered New York–14 December 2026 Mr. President, Distinguished Members of the Security Council, Thank you for the opportunity to update the Council on the work…",
+    "source": "opcw",
+    "name": "OPCW",
+    "group": "un",
+    "topics": [
+     "cbw"
+    ]
+   },
+   {
+    "id": "0290af4c42815389",
+    "title": "Director-General Sabrina Dallafior updates UN Security Council on OPCW’s work in the Syrian Arab Republic",
+    "link": "https://www.opcw.org/media-centre/news/2026/12/director-general-sabrina-dallafior-updates-un-security-council-opcws-work",
+    "date": "2026-12-15T12:17:51Z",
+    "summary": "Director-General Sabrina Dallafior updates UN Security Council on OPCW’s work in the Syrian Arab Republic Sabrina Dallafior, Director-General of the Organisation for the Prohibition of Chemical Weapons (OPCW), briefs the Security Council meeting on the situation in the Middle East (Syria). (UN…",
+    "source": "opcw",
+    "name": "OPCW",
+    "group": "un",
+    "topics": [
+     "cbw"
+    ]
+   },
+   {
+    "id": "1ec99f9ba3577257",
+    "title": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council",
+    "link": "https://www.opcw.org/media-centre/news/2026/12/statement-director-general-opcw-sabrina-dallafior-united-nations-security",
+    "date": "2026-12-15T12:09:32Z",
+    "summary": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council New York–14 December 2026 Mr. President, Distinguished Members of the Security Council, Thank you for the opportunity to update the Council on the work of the Organisation for the Prohibition of…",
+    "source": "opcw",
+    "name": "OPCW",
+    "group": "un",
+    "topics": [
+     "cbw"
+    ]
+   },
+   {
+    "id": "d608b111d244c053",
+    "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+    "date": "2026-12-14T12:00:00Z",
+    "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.",
+    "source": "un-news",
+    "name": "UN News: Peace and Security",
+    "group": "un",
+    "topics": [
+     "cbw"
+    ]
+   },
+   {
+    "id": "c23feaa5169de6b7",
+    "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+    "date": "2026-12-16T12:00:00Z",
+    "summary": "War is being normalised and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
+    "source": "un-news",
+    "name": "UN News: Peace and Security",
+    "group": "un",
+    "topics": [
+     "ai-governance"
+    ]
+   }
+  ],
+  "institute": [
+   {
+    "id": "3206a26f74d43d7f",
+    "title": "3D-Printed Ammunition: Technical Feasibility and EU Policy Challenges",
+    "link": "https://nonproliferation.eu/3d-printed-ammunition-technical-feasibility-and-eu-policy-challenges/",
+    "date": "2026-12-16T14:32:39Z",
+    "summary": "Summary The rapid evolution of additive manufacturing beyond hobbyist communities is intensifying debates over its dual-use nature, particularly given major advances in the ability to produce 3D-printed weapons. While the development of 3D-printed ammunition remains at an early stage, recent…",
+    "source": "eunpdc",
+    "name": "EU Non-Proliferation and Disarmament Consortium",
+    "group": "institute",
+    "topics": [
+     "conventional",
+     "dual-use"
+    ]
+   },
+   {
+    "id": "f50812f1c5feced0",
+    "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
+    "link": "https://cset.georgetown.edu/article/chinas-military-sought-banned-nvidia-chips-for-shadowy-air-base-records-show/",
+    "date": "2026-12-18T18:26:00Z",
+    "summary": "CSET’s Sam Bresnick was featured in an article published by The Washington Post. The article examines China’s military efforts to acquire restricted Nvidia AI chips despite U.S. export controls. It highlights how the Chinese military is seeking advanced semiconductor technology to support its…",
+    "source": "cset",
+    "name": "CSET Georgetown",
+    "group": "institute",
+    "topics": [
+     "ai-governance",
+     "dual-use"
+    ]
+   },
+   {
+    "id": "505b72c70de24dd9",
+    "title": "2026 Arms Control Person of the Year",
+    "link": "https://www.armscontrol.org/node/15620",
+    "date": "2026-12-16T21:15:33Z",
+    "summary": "2026 Arms Control Person of the Year Vote Now ryan@armscontrol.org Wed, 12/16/2026 - 16:15 Slide Image Slide URL link https://www.armscontrol.org/acpoy/2026",
+    "source": "aca",
+    "name": "Arms Control Association",
+    "group": "institute",
+    "topics": [
+     "disarmament"
+    ]
+   },
+   {
+    "id": "45e63c188601bfd5",
+    "title": "2026 Arms Control Person(s) of the Year Nominees Announced",
+    "link": "https://www.armscontrol.org/pressroom/2026-12/2026-arms-control-persons-year-nominees-announced",
+    "date": "2026-12-16T20:48:16Z",
+    "summary": "2026 Arms Control Person(s) of the Year Nominees Announced ryan@armscontrol.org Wed, 12/16/2026 - 15:48",
+    "source": "aca",
+    "name": "Arms Control Association",
+    "group": "institute",
+    "topics": [
+     "disarmament"
+    ]
+   },
+   {
+    "id": "b9eba2d1e422f0d5",
+    "title": "Stepping back from the nuclear brink: The case for non-offensive defence in NATO",
+    "link": "https://www.sipri.org/commentary/essay/2026/stepping-back-nuclear-brink-case-non-offensive-defence-nato",
+    "date": "2026-12-16T14:45:34Z",
+    "summary": "Revising NATO's defensive strategy in Europe could reduce nuclear risks.",
+    "source": "sipri",
+    "name": "SIPRI",
+    "group": "institute",
+    "topics": [
+     "nuclear"
+    ]
+   },
+   {
+    "id": "a69a006db23ac739",
+    "title": "Ambiguity Dilemma and Ballistic Missile Proliferation: A Layered Framework for Mitigating Governance Blind Spots",
+    "link": "https://basicint.org/ambiguity-dilemma-and-ballistic-missile-proliferation-a-layered-framework-for-mitigating-governance-blind-spots/",
+    "date": "2026-12-14T09:59:01Z",
+    "summary": "In the latest publication in our Non-Proliferation and Disarmament Briefs (NPD Briefs) series, guest contributor Safia Mansoor examines why space launches and ballistic missile launches are becoming harder to tell apart, and proposes a layered framework to close the governance gaps.",
+    "source": "basic",
+    "name": "BASIC",
+    "group": "institute",
+    "topics": [
+     "dual-use",
+     "space-missiles",
+     "disarmament"
+    ]
+   },
+   {
+    "id": "54b472d4c4289bf7",
+    "title": "Bridge over troubled water? Finding common ground on nuclear deterrence and disarmament",
+    "link": "https://nonproliferation.eu/bridge-over-troubled-water-finding-common-ground-on-nuclear-deterrence-and-disarmament/",
+    "date": "2026-12-17T13:16:26Z",
+    "summary": "Commentary | 8 December 2026 Authors Davis Ellison, Ethan Mansfield and Tim Sweijs. Executive summary A recent study by Stephen Herzog, Luis Rodriguez, and Lauren Sukin on global public attitudes towards nuclear deterrence and disarmament is unsettling for readers from all political quarters. In an…",
+    "source": "eunpdc",
+    "name": "EU Non-Proliferation and Disarmament Consortium",
+    "group": "institute",
+    "topics": [
+     "nuclear",
+     "disarmament"
+    ]
+   },
+   {
+    "id": "d2f605388894047e",
+    "title": "Europe’s Nuclear IQ: Stable deterrence requires effective arms control",
+    "link": "https://nonproliferation.eu/europes-nuclear-iq-stable-deterrence-requires-effective-arms-control/",
+    "date": "2026-12-17T13:10:02Z",
+    "summary": "November 2026 Authors Davis Ellison, Ethan Mansfield and Tim Sweijs. Executive summary Deterrence and arms control go hand in hand. Put differently, it is not just about the buildup of military forces in support of a powerful deterrence posture, but also about coordination with the adversary and…",
+    "source": "eunpdc",
+    "name": "EU Non-Proliferation and Disarmament Consortium",
+    "group": "institute",
+    "topics": [
+     "nuclear",
+     "disarmament"
+    ]
+   },
+   {
+    "id": "70a88c4441626042",
+    "title": "Missile Proliferation and Non-State Actors",
+    "link": "https://vcdnp.org/missile-proliferation-and-non-state-actors/?utm_source=rss&utm_medium=rss&utm_campaign=missile-proliferation-and-non-state-actors",
+    "date": "2026-12-15T14:32:52Z",
+    "summary": "The VCDNP hosted a panel and roundtable discussion on Missile Proliferation and Non-State Actors organized jointly with the Permanent Missions of Jordan and Saudi Arabia.",
+    "source": "vcdnp",
+    "name": "Vienna Center for Disarmament and Non-Proliferation",
+    "group": "institute",
+    "topics": [
+     "dual-use",
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "92f5f830ee53bfcf",
+    "title": "S6.E6: Better know a treaty: the Anti-Ballistic Missile Treaty",
+    "link": "https://nonproliferation.eu/s6-e6-better-know-a-treaty-the-anti-ballistic-missile-treaty/",
+    "date": "2026-12-15T09:27:22Z",
+    "summary": "For three decades, the Anti-Ballistic Missile Treaty kept the United States and the Soviet Union from defending their territory against nuclear attack. With New START expired, Golden Dome under way, and the ABM Treaty defunct since 2002, the treaty’s central logic is about to be tested again…",
+    "source": "eunpdc",
+    "name": "EU Non-Proliferation and Disarmament Consortium",
+    "group": "institute",
+    "topics": [
+     "nuclear",
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "c902905d546285dc",
+    "title": "New Fact Sheet on Weapons Proliferation in Ukraine",
+    "link": "https://www.smallarmssurvey.org/highlight/new-fact-sheet-weapons-proliferation-ukraine",
+    "date": "2026-12-17T17:40:30Z",
+    "summary": "New Fact Sheet on Weapons Proliferation in Ukraine Katie Lazaro 17 December, 2026",
+    "source": "sas",
+    "name": "Small Arms Survey",
+    "group": "institute",
+    "topics": [
+     "dual-use"
+    ]
+   },
+   {
+    "id": "a4f83b6083320069",
+    "title": "Biosecurity starts with prevention",
+    "link": "https://nonproliferation.eu/biosecurity-starts-with-prevention/",
+    "date": "2026-12-17T13:24:22Z",
+    "summary": "Expert commentary | 10 December 2026 Authors Michael Froneberg. Overview 10th December 2026 Biosecurity starts with prevention As advances in biotechnology create new opportunities and security risks, how should governments rethink their approach to biosecurity? Prevention is rarely given political…",
+    "source": "eunpdc",
+    "name": "EU Non-Proliferation and Disarmament Consortium",
+    "group": "institute",
+    "topics": [
+     "cbw"
+    ]
+   }
+  ],
+  "law": [
+   {
+    "id": "7167daec0cec27ba",
+    "title": "Dual Use in Space Series – The KA-SAT Hack Under International Humanitarian Law",
+    "link": "https://lieber.westpoint.edu/ka-sat-hack-under-international-humanitarian-law/",
+    "date": "2026-12-18T19:47:04Z",
+    "summary": "",
+    "source": "lieber",
+    "name": "Articles of War, Lieber Institute",
+    "group": "law",
+    "topics": [
+     "dual-use",
+     "law"
+    ]
+   },
+   {
+    "id": "a702f7df2c07068a",
+    "title": "ICC Unseals Venezuela Arrest Warrants",
+    "link": "https://www.hrw.org/news/2026/12/18/icc-unseals-venezuela-arrest-warrants",
+    "date": "2026-12-18T15:45:22Z",
+    "summary": "Click to expand Image The International Criminal Court (ICC) is seen in The Hague, Netherlands, November 7, 2019. © 2019 AP Photo/Peter Dejong, File (New York) – International Criminal Court judges on December 17, 2026 unsealed two arrest warrants arising out of the court’s investigation in…",
+    "source": "hrw",
+    "name": "Human Rights Watch",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "ba15d9f57b139b88",
+    "title": "Dual Use in Space Series – Duality in the Space Domain and the International Law Applicable to Targeting",
+    "link": "https://lieber.westpoint.edu/duality-space-domain-international-law-applicable-targeting/",
+    "date": "2026-12-18T15:41:18Z",
+    "summary": "",
+    "source": "lieber",
+    "name": "Articles of War, Lieber Institute",
+    "group": "law",
+    "topics": [
+     "dual-use"
+    ]
+   },
+   {
+    "id": "990a62240068a0fd",
+    "title": "Japan Should Uphold, Not Undermine, ICC’s Independence",
+    "link": "https://www.hrw.org/news/2026/12/18/japan-should-uphold-not-undermine-iccs-independence",
+    "date": "2026-12-18T14:40:33Z",
+    "summary": "Click to expand Image The headquarters of the International Criminal Court in The Hague, Netherlands, March 11, 2024. © 2024 The Yomiuri Shimbun via AP Photo Member countries of the International Criminal Court (ICC) gathered in The Hague in early December for their annual meeting, the Assembly of…",
+    "source": "hrw",
+    "name": "Human Rights Watch",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "b9fb3127723595fe",
+    "title": "From pledges to practice: diplomatic event in Beijing reaffirms commitment to IHL",
+    "link": "https://www.icrc.org/en/article/pledges-practice-diplomatic-event-reaffirms-commitment-ihl",
+    "date": "2026-12-18T09:00:00Z",
+    "summary": "",
+    "source": "icrc",
+    "name": "ICRC",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "a7c7361e566c538f",
+    "title": "GC IV Commentary Series – State Responsibility and Attribution",
+    "link": "https://lieber.westpoint.edu/state-responsibility-attribution/",
+    "date": "2026-12-16T20:34:49Z",
+    "summary": "",
+    "source": "lieber",
+    "name": "Articles of War, Lieber Institute",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "d038aae89a8a02dd",
+    "title": "[New interview] From toothpaste to research security: why dual-use rules matter to all of us",
+    "link": "https://www.asser.nl/news/new-interview-from-toothpaste-to-research-security-why-dual-use-rules-matter-to-all-of-us/",
+    "date": "2026-12-16T12:00:00Z",
+    "summary": "In a recent interview with the University of Amsterdam (UvA), academic director Machiko Kanetake explores how technologies developed for everyday civilian use can also serve military purposes, and why growing security controls could undermine universities’ research autonomy and innovation.",
+    "source": "asser",
+    "name": "Asser Institute",
+    "group": "law",
+    "topics": [
+     "dual-use"
+    ]
+   },
+   {
+    "id": "eebfd0e648160c10",
+    "title": "Behind the Controller: What a Drone Course in Kyiv Taught Me About IHL – Part I",
+    "link": "https://lieber.westpoint.edu/behind-controller-what-drone-course-kyiv-taught-me-about-ihl-part-i/",
+    "date": "2026-12-15T20:44:27Z",
+    "summary": "",
+    "source": "lieber",
+    "name": "Articles of War, Lieber Institute",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "22fcd524d6776d7c",
+    "title": "Professor Philip Alston inaugurates the Annual Human Rights Day Lecture series",
+    "link": "https://geneva-academy.ch/professor-philip-alston-inaugurates-the-annual-human-rights-day-lecture-series/",
+    "date": "2026-12-15T16:01:54Z",
+    "summary": "On 10 December 2026, Human Rights Day, the Geneva Academy of International Humanitarian Law and Human Rights hosted its first Annual Human Rights Day Lecture at the Geneva Graduate Institute. Professor Philip Alston of New York University delivered the lecture, entitled ‘Awakening the Human Rights…",
+    "source": "genevaacademy",
+    "name": "Geneva Academy",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "f5896b2caacb9ecb",
+    "title": "Dual Use in Space Series – Reconciling the Dual Roles of Military Astronauts: “Envoys of Mankind” and Combatants",
+    "link": "https://lieber.westpoint.edu/reconciling-dual-roles-military-astronauts-envoys-mankind-combatants/",
+    "date": "2026-12-14T20:45:41Z",
+    "summary": "",
+    "source": "lieber",
+    "name": "Articles of War, Lieber Institute",
+    "group": "law",
+    "topics": [
+     "dual-use"
+    ]
+   }
+  ],
+  "papers": [
+   {
+    "id": "dfe0782be5269592",
+    "title": "Closing the AI Trust Gap: An End-to-End Framework for Human-Centred Evaluation and Assurance",
+    "link": "https://arxiv.org/abs/2612.30974v1",
+    "date": "2026-12-18T15:28:30Z",
+    "summary": "Responsible artificial intelligence (AI) has established extensive practices for risk management, model evaluation, and organizational governance. Yet these practices do not necessarily establish whether deployed AI systems realize their intended benefits or produce trustworthy outcomes for the…",
+    "source": "arxiv",
+    "name": "arXiv",
+    "group": "papers",
+    "topics": [
+     "ai-governance"
+    ]
+   },
+   {
+    "id": "00cc4adcf12cc8a2",
+    "title": "The Politics of Verification in Frontier AI Governance",
+    "link": "https://arxiv.org/abs/2612.24531v2",
+    "date": "2026-12-15T14:14:13Z",
+    "summary": "Verification is a key question in frontier AI governance: what technologies and mechanisms can be applied to check compliance with regulations or agreements on AI development and use? Recent research has focused primarily on technical aspects of this question. In this paper, we introduce a…",
+    "source": "arxiv",
+    "name": "arXiv",
+    "group": "papers",
+    "topics": [
+     "ai-governance"
+    ]
+   },
+   {
+    "id": "42be414068510b80",
+    "title": "Beyond Usefulness: A Child-Rights and AI-Governance Audit of AIEdTech Tools for Teachers",
+    "link": "https://arxiv.org/abs/2612.24037v1",
+    "date": "2026-12-15T08:57:38Z",
+    "summary": "This paper translates child-rights and AI-governance requirements into an operationalized audit framework for teacher-facing and teacher-mediated Generative AI integrated into Educational Technology (AIEdTech) for K-12 education. It demonstrates its analytical value through application of the…",
+    "source": "arxiv",
+    "name": "arXiv",
+    "group": "papers",
+    "topics": [
+     "ai-governance"
+    ]
+   },
+   {
+    "id": "9f37ea83ac835d32",
+    "title": "Possibilities and Challenges for Artificial Intelligence in Military Applications",
+    "link": "https://arxiv.org/abs/2612.21976v1",
+    "date": "2026-12-14T11:00:11Z",
+    "summary": "Recent developments in artificial intelligence (AI) have resulted in a breakthrough for many classical AI-applications, such as computer vision, natural language processing, robotics, and data mining. Therefore, there are many efforts to exploit these developments for military applications, such as…",
+    "source": "arxiv",
+    "name": "arXiv",
+    "group": "papers",
+    "topics": [
+     "ai-governance"
+    ]
+   },
+   {
+    "id": "c1f111c95e4392da",
+    "title": "SCOPE: LLM-Driven Scenario Simulation for AI Impact Assessment",
+    "link": "https://arxiv.org/abs/2612.21973v1",
+    "date": "2026-12-14T10:58:20Z",
+    "summary": "AI Impact Assessment (AIIA) has become central to trustworthy AI governance, yet remains difficult to operationalize at scale. We introduce SCOPE, an LLM-assisted framework for scenario-based AIIA that integrates document reasoning, taxonomy-grounded event generation, simulation, and criteria-based…",
+    "source": "arxiv",
+    "name": "arXiv",
+    "group": "papers",
+    "topics": [
+     "ai-governance"
+    ]
+   }
+  ],
+  "news": [
+   {
+    "id": "7158c90f36ba9273",
+    "title": "PACOM, state of Hawaii using AI to detect potential biothreats",
+    "link": "https://www.defenseone.com/threats/2026/12/pacom-state-hawaii-using-ai-detect-potential-biothreats/417779/",
+    "date": "2026-12-14T21:40:22Z",
+    "summary": "“The intelligence record is really quite clear” on China’s pursuit of bioweapons, Adm. Paparo said.",
+    "source": "defenseone",
+    "name": "Defense One",
+    "group": "news",
+    "topics": [
+     "ai-governance",
+     "cbw"
+    ]
+   },
+   {
+    "id": "da46297aabf274ff",
+    "title": "The estimated cost of the Sentinel ICBM program has doubled",
+    "link": "https://www.defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851/",
+    "date": "2026-12-17T02:47:23Z",
+    "summary": "“We made some assumptions,” the program chief said. “Many of those assumptions did not ring true.”",
+    "source": "defenseone",
+    "name": "Defense One",
+    "group": "news",
+    "topics": [
+     "nuclear"
+    ]
+   }
+  ]
+ }
+}
