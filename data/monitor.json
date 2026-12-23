@@ -1,6 +1,112 @@
 {
- "updated": "2026-12-23T20:18:54Z",
+ "updated": "2026-12-23T21:05:52Z",
  "items": [
+  {
+   "id": "a9ceb8b1761e2721",
+   "title": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
+   "link": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+   "date": "2026-12-23T20:42:43Z",
+   "summary": "For the first time, SpaceX addressed issues surrounding alleged slowing of satellite capabilities in Ukraine in October.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "762c00f090b445ee",
+   "title": "A major weapons buildup and a blue wave: 2026 in review",
+   "link": "https://breakingdefense.com/2026/12/a-major-weapons-buildup-and-a-blue-wave-2026-in-review/",
+   "date": "2026-12-23T20:00:00Z",
+   "summary": "A look at some of the biggest stories in 2026 from the defense industry to the halls of Congress.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "1dba7dc474f33906",
+   "title": "Italy retires radar-hunting Tornado ECR after nearly 29 years",
+   "link": "https://defence-blog.com/italy-retires-radar-hunting-tornado-ecr-after-nearly-29-years/",
+   "date": "2026-12-23T18:55:01Z",
+   "summary": "Italy has retired the Tornado ECR, a jet built to hunt enemy air defense radars, after nearly 29 years of service that included combat missions over Kosovo and Libya, the Italian Air Force said. The last two operational aircraft took off from Ghedi Air Base in northern Italy on Dec. 16 and flew to…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "444d02aa30f8f742",
+   "title": "Polish fighter jets intercept Russian Su-24MR spy plane",
+   "link": "https://defence-blog.com/polish-fighter-jets-intercept-russian-su-24mr-spy-plane/",
+   "date": "2026-12-23T18:50:15Z",
+   "summary": "Polish fighter jets intercepted a Russian Su-24MR reconnaissance plane over the Baltic Sea on Wednesday afternoon after it flew without its transponder and posed a danger to civilian air traffic, Poland’s defense minister said. A pair of fighters on alert duty from the air base at Malbork met the…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c5d0dd207d481a8b",
+   "title": "Finnish Hornet shoots down drone that crossed from Russia",
+   "link": "https://defence-blog.com/finnish-hornet-shoots-down-drone-that-crossed-from-russia/",
+   "date": "2026-12-23T18:40:31Z",
+   "summary": "A Finnish F/A-18 Hornet fighter shot down an unidentified object with a radar-guided missile on Wednesday after it crossed the border from the direction of Russia and flew over Finland for about 35 minutes, the country’s air force said. The Finnish Defence Forces said the object was most likely a…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "04c1fa383b1e814a",
+   "title": "SpaceX explains why it slowed Starlink in Ukraine",
+   "link": "https://defence-blog.com/spacex-explains-why-it-slowed-starlink-in-ukraine/",
+   "date": "2026-12-23T18:34:26Z",
+   "summary": "SpaceX said Wednesday that it was the one that slowed Starlink connections across Ukraine in October, capping them at 129 km/h (80 mph) after learning that lines paid for by the U.S. Air Force might be guiding combat drones. The company gave its account in a statement on its website, more than two…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ae43ce3993049bf5",
+   "title": "Russia launches armored assault hours before Christmas truce",
+   "link": "https://defence-blog.com/russia-launches-armored-assault-hours-before-christmas-truce/",
+   "date": "2026-12-23T18:30:37Z",
+   "summary": "Russia launched a large armored assault toward the southern Ukrainian city of Zaporizhzhia on Wednesday, only hours before a Christmas ceasefire was due to begin, and a Ukrainian soldier said about 30 tanks took part. The figure comes from Asan Isenadzhiev, a military medic who survived the siege…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "472530e35076b1ba",
+   "title": "Russia reports two mystery Ukrainian missiles in a single day",
+   "link": "https://defence-blog.com/russia-reports-two-mystery-ukrainian-missiles-in-a-single-day/",
+   "date": "2026-12-23T18:24:15Z",
+   "summary": "Russian officials say air defenses shot down two Ukrainian missiles on Wednesday at opposite ends of the country, one over Lake Ladoga near St. Petersburg and another outside the southern city of Maykop, both farther from Ukrainian-held territory than the range Kyiv gives for its current ballistic…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
   {
    "id": "7cac017246e830c6",
    "title": "Update 381 – IAEA Director General Statement on Situation in Ukraine",
@@ -12,6 +118,32 @@
    "group": "un",
    "topics": [
     "nuclear"
+   ]
+  },
+  {
+   "id": "8690c785c621c548",
+   "title": "New counter-drone handbook lays out lessons—and unsolved problems",
+   "link": "https://www.defenseone.com/threats/2026/12/new-counter-drone-handbook-lays-out-lessonsand-unsolved-problems/417977/",
+   "date": "2026-12-23T18:19:09Z",
+   "summary": "JIATF 401’s guide is meant to give practical advice for fighting off small drones.",
+   "source": "defenseone",
+   "name": "Defense One",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "43f4d93b9caf46b3",
+   "title": "Crewless ship starts ninety-day US Army cargo mission",
+   "link": "https://ukdefencejournal.org.uk/crewless-ship-starts-ninety-day-us-army-cargo-mission/",
+   "date": "2026-12-23T18:00:18Z",
+   "summary": "Saronic's crewless Marauder has started a 90-day mission carrying US Army cargo from Charleston to the Caribbean and Central America, the command's first use of an autonomous ship. The post Crewless ship starts ninety-day US Army cargo mission first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
    ]
   },
   {
@@ -28,6 +160,47 @@
    ]
   },
   {
+   "id": "bce73570a98a29c0",
+   "title": "A NATO ‘victory’ blueprint and the death of FCAS: 2026 in review",
+   "link": "https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review/",
+   "date": "2026-12-23T17:00:00Z",
+   "summary": "Ultimately, an industrial dispute between Airbus and Dassault over leadership and workshare issues relating to the New Generation Fighter, the centerpiece of FCAS, led to cancellation of the multibillion euro combat aircraft.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "468b963d7ba90e95",
+   "title": "Ukraine Says Russia Launched 76 Missiles, Over 240 Drones in Pre-Christmas Barrage",
+   "link": "https://thedefensepost.com/2026/12/23/ukraine-russia-missile-barrage/",
+   "date": "2026-12-23T16:22:56Z",
+   "summary": "Ukraine's president has said Russia fired 36 ballistic missiles, 40 cruise and air-launched missiles, and more than 240 attack drones at Ukraine on the eve of a Christmas ceasefire.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "peacebuilding",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "464f90d3868af58a",
+   "title": "Poland Orders 46 Homegrown Air Defense Radars in $2 Billion Deal",
+   "link": "https://thedefensepost.com/2026/12/23/poland-air-defense-radars/",
+   "date": "2026-12-23T16:22:15Z",
+   "summary": "Poland has ordered 46 domestically developed Sajna fire-control radars for about $2 billion (8.3 billion zlotys), giving its short-range Narew air defense batteries their main sensor.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
    "id": "efa3a3f3b193f76b",
    "title": "How to Design Judicial Review of AI Shutdown Orders",
    "link": "https://www.lawfaremedia.org/article/how-to-design-judicial-review-of-ai-shutdown-orders",
@@ -38,6 +211,179 @@
    "group": "law",
    "topics": [
     "ai-governance"
+   ]
+  },
+  {
+   "id": "97c154952688727b",
+   "title": "Patria 8×8 Armored Vehicles Enter Serial Production in Slovakia",
+   "link": "https://thedefensepost.com/2026/12/23/patria-armored-vehicles-slovakia/",
+   "date": "2026-12-23T16:15:42Z",
+   "summary": "Finland's Patria and its Slovak partner CSM Industry have launched full serial production of AMV XP 8x8 armored vehicles in Slovakia after passing a production audit.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "82a274e065b7864a",
+   "title": "US Navy’s Virginia-Class Submarines Running Three Years Late, GAO Says",
+   "link": "https://thedefensepost.com/2026/12/23/virginia-class-submarines-late-gao/",
+   "date": "2026-12-23T16:15:17Z",
+   "summary": "Delivery dates for the US Navy’s latest Virginia-class attack submarines have slipped by an average of three years, a congressional watchdog has found.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "6522ec0b39431943",
+   "title": "Ministers were told China sought satellite killers in 2002",
+   "link": "https://ukdefencejournal.org.uk/ministers-were-told-china-sought-satellite-killers-in-2002/",
+   "date": "2026-12-23T16:00:10Z",
+   "summary": "A 2002 paper for ministers judged China could develop ground-based anti-satellite weapons within five years. Beijing tested one in 2007. The post Ministers were told China sought satellite killers in 2002 first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "bf8cbfba66552dc6",
+   "title": "Hyper-velocity shells weighed for British air defence",
+   "link": "https://ukdefencejournal.org.uk/hyper-velocity-shells-weighed-for-british-air-defence/",
+   "date": "2026-12-23T14:00:13Z",
+   "summary": "The MoD says hyper-velocity projectiles could help counter some aerial threats, but cost per shot, maturity and integration must be weighed for ground-based air defence. The post Hyper-velocity shells weighed for British air defence first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c46a2b15443f0322",
+   "title": "Operationalizing Zero-Trust at the Tactical Edge",
+   "link": "https://www.realcleardefense.com/cyber-warfare/links/operationalizing-zero-trust-at-the-tactical-edge-2026-12-23",
+   "date": "2026-12-23T13:32:10Z",
+   "summary": "P. Perry, Military Embedded Sys. U.S. Department of War (DoW) Chief Information Officer (CIO) Kirsten Davies recently underscored a central challenge facing military modernization: New...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "cda5a85abd82d6f2",
+   "title": "China Warns of Countermeasures if U.S. Proceeds With AI Export Controls",
+   "link": "https://www.realcleardefense.com/china/links/china-warns-of-countermeasures-if-us-proceeds-with-ai-export-controls-2026-12-23",
+   "date": "2026-12-23T13:32:09Z",
+   "summary": "AP China warned of possible countermeasures to protect its companies and interests against “frantic” U.S. restrictions on artificial intelligence after Congress on Monday passed a bill that...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "ai-governance",
+    "dual-use"
+   ]
+  },
+  {
+   "id": "82d6b731655402b0",
+   "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+   "link": "https://www.realcleardefense.com/military-technology/links/us-chips-powered-iranian-drones-that-attacked-american-forces-2026-12-23",
+   "date": "2026-12-23T13:32:09Z",
+   "summary": "NY Times Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "a66b2e49b657a95b",
+   "title": "North Korea’s Emerging Coast Guard",
+   "link": "https://www.realcleardefense.com/north-korea/links/north-koreas-emerging-coast-guard-2026-12-23",
+   "date": "2026-12-23T13:32:09Z",
+   "summary": "Wanwoo Nam, RealClearDefense North Korea may be opening a new front in Northeast Asian maritime security without deploying another warship or launching another missile.",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d246dc104b67c1f1",
+   "title": "DARPA To Map Out U.S. Military’s Multi-Tiered Supply Chain With AI",
+   "link": "https://www.realcleardefense.com/supply-chain/links/darpa-to-map-out-us-militarys-multi-tiered-supply-chain-with-ai-2026-12-23",
+   "date": "2026-12-23T13:31:09Z",
+   "summary": "DefScoop The Pentagon’s innovation arm will deploy Altana’s Network Intelligence platform under a new deal worth $5 million.",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "ai-governance",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "398bb8705caef196",
+   "title": "Typhon Missile System: The U.S. Army’s Mid-Range Launcher Explained",
+   "link": "https://www.realcleardefense.com/us-army/links/typhon-missile-system-the-us-armys-mid-range-launcher-explained-2026-12-23",
+   "date": "2026-12-23T13:31:09Z",
+   "summary": "DefPost Typhon is the U.S. Army's ground-based launcher for the Navy's SM-6 and Tomahawk missiles, built by Lockheed Martin and fielded under the name Mid-Range Capability.",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "edeecfebcdcbec4e",
+   "title": "U.S. Army Avenger Air Defense Unit Destroys Multiple Enemy Drones in ME",
+   "link": "https://www.realcleardefense.com/us-army/links/us-army-avenger-air-defense-unit-destroys-multiple-enemy-drones-in-me-2026-12-23",
+   "date": "2026-12-23T13:31:09Z",
+   "summary": "GDN The U.S. Army has confirmed that its Avenger-equipped 1st Battalion, 57th Air Defense Artillery Regiment, destroyed multiple enemy drones during a deployment to the Middle East",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "158fe128c1a9507f",
+   "title": "Raytheon’s SPY-6 Radar on Track for IOC in Fall 2027",
+   "link": "https://www.realcleardefense.com/us-navy/links/raytheons-spy-6-radar-on-track-for-ioc-in-fall-2027-2026-12-23",
+   "date": "2026-12-23T13:31:09Z",
+   "summary": "Yoshihiro Inaba, Naval News Raytheon has revealed to Naval News that the U.S. Navy’s AN/SPY-6(V)1 radar has completed more than 80 percent of planned operational testing aboard USS Jack H. Lucas...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "f0f06e9739d73388",
+   "title": "Four allies order Patriot GEM-T missiles through NATO",
+   "link": "https://ukdefencejournal.org.uk/four-allies-order-patriot-gem-t-missiles-through-nato/",
+   "date": "2026-12-23T13:00:34Z",
+   "summary": "NATO's procurement agency has awarded COMLOG €2.42bn for Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sweden, built at Schrobenhausen. The post Four allies order Patriot GEM-T missiles through NATO first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
    ]
   },
   {
@@ -56,6 +402,204 @@
    ]
   },
   {
+   "id": "85cb74e5f9f5f2a6",
+   "title": "Zelensky Thanks Trump for Air Defense Decision, Expects New US Missiles Shortly",
+   "link": "https://thedefensepost.com/2026/12/23/zelensky-trump-air-defense/",
+   "date": "2026-12-23T10:52:24Z",
+   "summary": "Ukraine expects another delivery of US air defense interceptors soon, its president said after a phone call with the US president, days after accusing Washington of halting anti-ballistic missile supplies.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "3be15e07e9e3203e",
+   "title": "Lithuania Targets Oil Windfall Profits to Boost Military Funding",
+   "link": "https://thedefensepost.com/2026/12/23/lithuania-oil-profits-military-funding/",
+   "date": "2026-12-23T10:46:31Z",
+   "summary": "Lithuania turns to oil profits to finance its military as it accelerates defense spending amid concerns over Russian aggression.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "transfers"
+   ]
+  },
+  {
+   "id": "d1aee98bc6dc10b9",
+   "title": "NATO Selects Swedish Acoustic Drone Detection Startup Monava for 2027 Program",
+   "link": "https://thedefensepost.com/2026/12/23/swedish-acoustic-drone-detection/",
+   "date": "2026-12-23T10:35:41Z",
+   "summary": "Swedish defense startup Monava, whose acoustic drone-detection technology is already deployed in Ukraine, has been selected for the 2027 cohort of NATO's Defence Innovation Accelerator for the North Atlantic.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "sti",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "7e63f66adc848214",
+   "title": "Japan Bets on Drones as Navy Faces 15% Fleet Reduction",
+   "link": "https://thedefensepost.com/2026/12/23/japan-bets-on-drones-navy/",
+   "date": "2026-12-23T10:21:11Z",
+   "summary": "Japan plans to reduce its frontline warship fleet by 15 percent over the next decade despite committing record funding to its military.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "01a22826724f7d86",
+   "title": "Inside East Shield, Poland’s Border Fortification Program",
+   "link": "https://thedefensepost.com/2026/12/23/east-shield-poland-guide/",
+   "date": "2026-12-23T10:17:51Z",
+   "summary": "East Shield is Poland's multiyear program to fortify its borders with Russia and Belarus with anti-tank barriers, ditches, bunkers, storage depots, surveillance, and counter-drone systems.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "a3209398c5521562",
+   "title": "UK Becomes First to Fully Dismantle a Submarine Reactor Compartment",
+   "link": "https://thedefensepost.com/2026/12/23/uk-submarine-reactor-dismantle/",
+   "date": "2026-12-23T10:16:01Z",
+   "summary": "The UK has finished structurally dismantling the retired nuclear attack submarine Swiftsure, making it the first Royal Navy nuclear submarine prepared for recycling.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "nuclear",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "483421402741f667",
+   "title": "US Marines Train on Semi-Submersible Supply Drone in Okinawa",
+   "link": "https://thedefensepost.com/2026/12/23/us-marines-semi-submersible-drone/",
+   "date": "2026-12-23T10:15:00Z",
+   "summary": "US Marines in Okinawa have trained to run an uncrewed, semi-submersible supply boat built to carry cargo to troops scattered across Pacific island chains while keeping a low radar signature.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "8e715969b8ef2068",
+   "title": "South Korea Begins $191M Radar Production to Watch Air Defense Zone",
+   "link": "https://thedefensepost.com/2026/12/23/south-korea-radar-production/",
+   "date": "2026-12-23T10:14:24Z",
+   "summary": "South Korea has started series production of homegrown long-range radars to track aircraft across its air defense identification zone around the clock, under a 255.9-billion-won ($191-million) contract with LIG D&A.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "517a74e9e233543d",
+   "title": "Iraq tests new anti-drone weapon system",
+   "link": "https://defence-blog.com/iraq-tests-new-anti-drone-weapon-system/",
+   "date": "2026-12-23T09:42:43Z",
+   "summary": "Iraq says it has successfully tested a system that can find drones, track them and shoot them down, as the country tries to protect its skies and its oil exports from a growing number of attacks. The Military Industrialization Authority, the government body that oversees Iraq’s defense production…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d4c558bcbc441348",
+   "title": "Sweden Joins Germany to Develop and Buy Taurus Neo Cruise Missile",
+   "link": "https://thedefensepost.com/2026/12/23/sweden-taurus-neo-missile/",
+   "date": "2026-12-23T09:27:18Z",
+   "summary": "Sweden has signed a memorandum of understanding with Germany to develop and buy the Taurus Neo, the next generation of the Taurus long-range cruise missile.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "c0d272a8a3da5bbb",
+   "title": "U.S. buys $81M of Canadian-developed lotion against nerve gas",
+   "link": "https://defence-blog.com/u-s-buys-81m-of-canadian-developed-lotion-against-nerve-gas/",
+   "date": "2026-12-23T09:08:41Z",
+   "summary": "The U.S. military is buying another year’s supply of a skin lotion designed to remove or neutralize chemical weapons such as VX, sarin and mustard gas, under an order estimated at $81.2 million. The Defense Logistics Agency announced on Tuesday that it had extended a contract with Canadian…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "cbw"
+   ]
+  },
+  {
+   "id": "f5805faaa0f62689",
+   "title": "U.S. and allies spend $192.8M to retrofit F-35 fighter jets",
+   "link": "https://defence-blog.com/u-s-and-allies-spend-192-8m-to-retrofit-f-35-fighter-jets/",
+   "date": "2026-12-23T09:05:48Z",
+   "summary": "Lockheed Martin has received a $192.8 million U.S. contract to upgrade F-35 fighter jets already in service and make their airframes last longer, and foreign customers are paying more than half of the bill. The award, announced this week by the U.S. Department of War, covers “aircraft modification…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "9cb52622987d021e",
+   "title": "U.S. soldiers to test 15 electronic warfare systems in Europe",
+   "link": "https://defence-blog.com/u-s-soldiers-to-test-15-electronic-warfare-systems-in-europe/",
+   "date": "2026-12-23T08:51:26Z",
+   "summary": "The U.S. Army has picked 15 companies to bring new electronic warfare tools to Europe, where soldiers will try them out in a live exercise early next year and up to five winners will each receive $150,000. The finalists were announced on Tuesday by the U.S. Army’s Global Tactical Edge Acquisition…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "95c3fb9b7cacc8ca",
+   "title": "10 companies to compete for U.S. order of 60,000 attack drones",
+   "link": "https://defence-blog.com/10-companies-to-compete-for-u-s-order-of-60000-attack-drones/",
+   "date": "2026-12-23T08:40:24Z",
+   "summary": "Ten companies will compete at a military base in Virginia next year for a U.S. order of about 60,000 small attack drones, with four of them entering both parts of the contest, according to the U.S. Department of War’s Drone Dominance Program. The list of competitors for the program’s third round…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c4f146ce262b0ed8",
+   "title": "Mission Master UGV clears safety test for U.S. Army program",
+   "link": "https://defence-blog.com/mission-master-ugv-clears-safety-test-for-u-s-army-program/",
+   "date": "2026-12-23T08:32:32Z",
+   "summary": "American Rheinmetall says its Mission Master SP, an unmanned ground vehicle built to carry supplies to frontline troops and bring wounded soldiers back, has completed a “successful safety evaluation” in a U.S. Army competition. The company announced the result on social media on Tuesday, saying the…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
    "id": "69a98bd243c7830d",
    "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
    "link": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
@@ -67,6 +611,19 @@
    "topics": [
     "ai-governance",
     "nuclear"
+   ]
+  },
+  {
+   "id": "cac607dbe647b516",
+   "title": "The changing landscape of military space",
+   "link": "https://breakingdefense.com/2026/12/the-changing-landscape-of-military-space/",
+   "date": "2026-12-22T19:24:18Z",
+   "summary": "As space becomes increasingly contested, this eBook examines the capabilities, strategies and priorities shaping the future of military operations in orbit.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
    ]
   },
   {
@@ -84,6 +641,20 @@
    ]
   },
   {
+   "id": "b25131ffcff73c1f",
+   "title": "Can the US leash Elon Musk before SpaceX eats the Pentagon?",
+   "link": "https://www.defenseone.com/policy/2026/12/elon-musk-spacex-pentagon/417954/",
+   "date": "2026-12-22T18:59:01Z",
+   "summary": "The rocket/satellite/AI company aims to become the hub of American drone warfare, even as lawmakers try to rein it in.",
+   "source": "defenseone",
+   "name": "Defense One",
+   "group": "news",
+   "topics": [
+    "ai-governance",
+    "defence-tech"
+   ]
+  },
+  {
    "id": "eced2ef7afe18f00",
    "title": "China’s shadow looms over the Indo-Pacific as regional defense spending surges: 2026 in review",
    "link": "https://breakingdefense.com/2026/12/chinas-shadow-looms-over-the-indo-pacific-as-regional-defense-spending-surges-2026-in-review/",
@@ -97,6 +668,32 @@
    ]
   },
   {
+   "id": "b3933401b61fdd3a",
+   "title": "Pentagon seeks more suppliers for armor on C-130 Hercules aircraft",
+   "link": "https://defence-blog.com/pentagon-seeks-more-suppliers-for-armor-on-c-130-hercules-aircraft/",
+   "date": "2026-12-22T15:49:59Z",
+   "summary": "The U.S. military is looking for more companies that can supply armor for the C-130 Hercules, asking industry on Tuesday who else could make a panel that protects the transport plane from small arms fire and fragments. The Defense Logistics Agency, which buys spare parts for all the services…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "conventional"
+   ]
+  },
+  {
+   "id": "b11388972e15c407",
+   "title": "U.S. Navy destroyer USS Mustin returns to Japan after 252-day patrol",
+   "link": "https://defence-blog.com/u-s-navy-destroyer-uss-mustin-returns-to-japan-after-252-day-patrol/",
+   "date": "2026-12-22T15:42:40Z",
+   "summary": "The U.S. Navy destroyer USS Mustin (DDG 89) returned to its base in Yokosuka, Japan, on Tuesday after a 252-day patrol that covered more than 40,000 nautical miles (74,000 km, or 46,000 miles), a distance equal to nearly two trips around the world. The ship left on April 14, only three weeks after…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
    "id": "2e89d02e56362a92",
    "title": "SIPRI co-hosts event on EU–UN cooperation in civilian crisis management",
    "link": "https://www.sipri.org/news/2026/sipri-co-hosts-event-eu-un-cooperation-civilian-crisis-management",
@@ -106,6 +703,45 @@
    "name": "SIPRI",
    "group": "institute",
    "topics": []
+  },
+  {
+   "id": "951b626a30e795f8",
+   "title": "British jet-electric drone is going to Ukraine for testing",
+   "link": "https://defence-blog.com/british-jet-electric-drone-is-going-to-ukraine-for-testing/",
+   "date": "2026-12-22T15:29:18Z",
+   "summary": "A British drone designed to lift up to 400 kg (882 pounds), enough to carry wounded soldiers or heavy supplies, will be tested in Ukraine and adapted for front-line use under a new agreement between its maker and a Ukrainian drone company. Hybrid Drones Limited and Gurzuf Defence announced the deal…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "dee20145fe7cccbe",
+   "title": "Germany to get 75 more Leopard 2 A8 tanks with Trophy defense",
+   "link": "https://defence-blog.com/germany-to-get-75-more-leopard-2-a8-tanks-with-trophy-defense/",
+   "date": "2026-12-22T15:20:44Z",
+   "summary": "Germany has ordered 75 more Leopard 2 A8 tanks in a deal worth about €2 billion ($2.1 billion), bringing its total order for the newest version of the country’s main battle tank to 198. The German military’s procurement office placed the order on Tuesday with KNDS Deutschland, the Munich-based…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "5a08a019d8d5d161",
+   "title": "Ukrainian Humvee-sized Protector UGV gets a rocket launcher",
+   "link": "https://defence-blog.com/ukrainian-humvee-sized-protector-ugv-gets-a-rocket-launcher/",
+   "date": "2026-12-22T15:09:07Z",
+   "summary": "Ukrainian Armor has fitted its Protector unmanned ground vehicle, a Humvee-sized platform built to haul supplies to the front, with a rocket launcher that has automatic aiming, the company announced Tuesday. The manufacturer said it worked with the launcher’s developer to mount the Sivalka VM7 on…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
   },
   {
    "id": "97434e530c96d1a6",
@@ -195,6 +831,33 @@
    ]
   },
   {
+   "id": "9583ac402f3fe7e0",
+   "title": "Rheinmetall wins Swiss order for 32 truck-mounted Skyrangers",
+   "link": "https://defence-blog.com/rheinmetall-wins-swiss-order-for-32-truck-mounted-skyrangers/",
+   "date": "2026-12-22T10:51:27Z",
+   "summary": "Switzerland has ordered 32 truck-mounted Skyranger 35 anti-aircraft guns to protect power plants, airfields and military supply centers from drones and cruise missiles, the country’s defense procurement agency announced Tuesday. The agency, armasuisse, said it signed the contract with Rheinmetall…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "5e172f9932da0f33",
+   "title": "Ukraine confirms first successful FP-7 ballistic missile strike",
+   "link": "https://defence-blog.com/ukraine-confirms-first-successful-fp-7-ballistic-missile-strike/",
+   "date": "2026-12-22T10:43:40Z",
+   "summary": "Ukraine has struck a Russian military target with its own FP-7 ballistic missile, President Volodymyr Zelenskyy said Tuesday, calling it the first fully effective hit by a ballistic missile built in the country. Zelenskyy released video of the strike and thanked the missile’s developers, its…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
    "id": "bddf8dc919338d66",
    "title": "Leaving Is Not Enough: Sustaining Exit from Boko Haram (ACCORD, South Africa)",
    "link": "https://unidir.org/leaving-is-not-enough-sustaining-exit-from-boko-haram-accord-south-africa/",
@@ -204,6 +867,32 @@
    "name": "UNIDIR",
    "group": "un",
    "topics": []
+  },
+  {
+   "id": "0fca15163df4e44c",
+   "title": "Lithuania seeks 936 Patria 6x6s to replace aging M113 carriers",
+   "link": "https://defence-blog.com/lithuania-seeks-936-patria-6x6s-to-replace-aging-m113-carriers/",
+   "date": "2026-12-22T08:44:54Z",
+   "summary": "Lithuania has joined the Finnish-led program behind the Patria 6×6 armored vehicle, becoming part of a nine-nation group as it prepares to buy 936 of the six-wheeled troop carriers, Finnish and Lithuanian defense officials announced Tuesday. Finland’s Ministry of Defense said in a statement that…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ef045393b35b7b31",
+   "title": "Egypt orders four NASAMS fire units in $692 million Raytheon deal",
+   "link": "https://defence-blog.com/egypt-orders-four-nasams-fire-units-in-692-million-raytheon-deal/",
+   "date": "2026-12-22T08:35:45Z",
+   "summary": "Raytheon has won a $692.4 million contract to build four National Advanced Surface-to-Air Missile System fire units for Egypt, moving the North African country’s planned NASAMS purchase from congressional approval to production, according to a U.S. Department of War contract announcement on Dec…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
   },
   {
    "id": "3a7edf29d8bc232c",
@@ -258,6 +947,20 @@
    ]
   },
   {
+   "id": "a243805a0421009e",
+   "title": "Saildrone and six other firms to collect ocean data for NOAA",
+   "link": "https://defence-blog.com/saildrone-and-six-other-firms-to-collect-ocean-data-for-noaa/",
+   "date": "2026-12-21T20:27:40Z",
+   "summary": "The National Oceanic and Atmospheric Administration has picked seven companies, among them Saildrone, XOCEAN and Jaia Robotics, to provide uncrewed maritime systems and the data they collect under a new support services contract run by its Uncrewed Systems Operations Center, according to award…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "sti",
+    "defence-tech"
+   ]
+  },
+  {
    "id": "82df0b9efdc3b7e8",
    "title": "2026 at a Glance – Law of War Transformation and Articles of War Technology Policy",
    "link": "https://lieber.westpoint.edu/2026-glance-law-war-transformation-articles-war-technology-policy/",
@@ -268,6 +971,19 @@
    "group": "law",
    "topics": [
     "ihl"
+   ]
+  },
+  {
+   "id": "908afd3426c59686",
+   "title": "Sabotage, drones and Europe’s changing defense posture: 2026 in review",
+   "link": "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review/",
+   "date": "2026-12-21T17:00:00Z",
+   "summary": "The Beastie Boys, an American hip-hop group, likely didn’t realize their 1994 song “Sabotage” would become one of Europe’s defining themes 32 years later.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
    ]
   },
   {
@@ -294,6 +1010,19 @@
     "nuclear",
     "dual-use",
     "disarmament"
+   ]
+  },
+  {
+   "id": "1f22c8e8d96302b8",
+   "title": "American Rheinmetall, Turkish firm Desan offer competing frigate shipyard plans",
+   "link": "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership/",
+   "date": "2026-12-21T15:38:03Z",
+   "summary": "Rheinmetall unveiled the design for the frigate in August for a “procurement project” in North America.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
    ]
   },
   {
@@ -389,6 +1118,19 @@
    ]
   },
   {
+   "id": "26962a894e611951",
+   "title": "In Middle East, a year of strategic alliances, conflicts and drones: 2026 in review",
+   "link": "https://breakingdefense.com/2026/12/a-year-of-strategic-alliances-conflicts-and-drones-2026-in-review/",
+   "date": "2026-12-21T10:00:00Z",
+   "summary": "Despite the fighting, the Middle East also saw two strategic alliances formed: the Mecca Pact and the Badr memorandum.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
    "id": "9983009164225275",
    "title": "First Review Conference of the Treaty on the Prohibition of Nuclear Weapons: Outcomes and Way Ahead",
    "link": "https://vcdnp.org/first-review-conference-of-the-treaty-on-the-prohibition-of-nuclear-weapons-outcomes-and-way-ahead/?utm_source=rss&utm_medium=rss&utm_campaign=first-review-conference-of-the-treaty-on-the-prohibition-of-nuclear-weapons-outcomes-and-way-ahead",
@@ -412,7 +1154,34 @@
    "group": "news",
    "topics": [
     "ai-military",
-    "space-missiles"
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d2e588475d3b2593",
+   "title": "China's Giant New AOR Goes to Sea: Because Aircraft Carriers Don't Run on Ambition Alone",
+   "link": "https://china-defense.blogspot.com/2026/12/chinas-giant-new-aor-goes-to-sea.html",
+   "date": "2026-12-20T22:31:28Z",
+   "summary": "a { text-decoration: none; color: #464feb; }tr th, tr td { border: 1px solid #e6e6e6; }tr th { background-color: #f5f5f5; }Photo of the Day: The PLAN's Next-Generation Replenishment Ship Begins Sea Trials a { text-decoration: none; color: #464feb; }tr th, tr td { border: 1px solid #e6e6e6; }tr th {…",
+   "source": "chinadefense",
+   "name": "China Defense Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d5ea772029f7930e",
+   "title": "Different Armies, Different Traditions: When Growing Vegetables Is More Than Just Growing Vegetables",
+   "link": "https://china-defense.blogspot.com/2026/12/different-armies-different-traditions.html",
+   "date": "2026-12-20T02:07:48Z",
+   "summary": "a { text-decoration: none; color: #464feb; }tr th, tr td { border: 1px solid #e6e6e6; }tr th { background-color: #f5f5f5; }A recent PLA Daily report featured China's 16th peacekeeping engineering contingent deployed to Wau, South Sudan, where troops have established vegetable gardens and cultivated…",
+   "source": "chinadefense",
+   "name": "China Defense Blog",
+   "group": "news",
+   "topics": [
+    "peacebuilding"
    ]
   },
   {
@@ -445,6 +1214,33 @@
    ]
   },
   {
+   "id": "89269f9f0dff62dd",
+   "title": "GM Defense to make Tomahawk missile parts in new deal with Raytheon",
+   "link": "https://breakingdefense.com/2026/12/gm-defense-to-make-tomahawk-missile-parts-in-new-deal-with-raytheon/",
+   "date": "2026-12-18T16:35:00Z",
+   "summary": "GM Defense will produce “precision-engineered components essential to Tomahawk’s long-range strike capabilities,” Raytheon’s parent company RTX stated in a news release.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "b4db683a0655a64b",
+   "title": "Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns",
+   "link": "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns/",
+   "date": "2026-12-18T15:51:34Z",
+   "summary": "“The Israeli ATMOS was the only tender that met the military capability requirements for a Finnish Navy coastal artillery system,” Defense Minister Antti Häkkänen said.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
    "id": "a702f7df2c07068a",
    "title": "ICC Unseals Venezuela Arrest Warrants",
    "link": "https://www.hrw.org/news/2026/12/18/icc-unseals-venezuela-arrest-warrants",
@@ -469,6 +1265,19 @@
    "topics": [
     "dual-use",
     "law"
+   ]
+  },
+  {
+   "id": "34eb8008ad2ed859",
+   "title": "To build drones for the front lines, you have to go to the front lines",
+   "link": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines/",
+   "date": "2026-12-18T15:39:00Z",
+   "summary": "[Sponsored] “The Ukrainians were laughing at us and saying, ‘You guys are waiting for GPS and it doesn’t exist here.’”",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
    ]
   },
   {
@@ -508,6 +1317,19 @@
    "group": "law",
    "topics": [
     "law"
+   ]
+  },
+  {
+   "id": "8520ced371c2f017",
+   "title": "From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review",
+   "link": "https://breakingdefense.com/2026/12/from-colombias-cocaine-dulling-gasoline-experiment-to-itar-free-weapons-2026-in-review/",
+   "date": "2026-12-18T14:00:00Z",
+   "summary": "US defense and foreign policy officials had a busy year while also dealing with some more under-the-radar topics, like new weapons testing along the border with Mexico and questions about the drone demand signal.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
    ]
   },
   {
@@ -608,7 +1430,35 @@
    "name": "War on the Rocks",
    "group": "news",
    "topics": [
-    "sti"
+    "sti",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "43b5ae7fa743f939",
+   "title": "Powering America’s drone dominance starts with domestic battery manufacturing",
+   "link": "https://breakingdefense.com/2026/12/powering-americas-drone-dominance-starts-with-domestic-battery-manufacturing/",
+   "date": "2026-12-17T20:16:26Z",
+   "summary": "[Sponsored] Building reliable supply chains is critical to meeting increasing demand for battery capacity.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "4ede493164ba8f77",
+   "title": "Europe selects MBDA-led consortium to advance hypersonic interceptor program",
+   "link": "https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program/",
+   "date": "2026-12-17T20:08:31Z",
+   "summary": "The HYDIS offer centres on Aquila, a hypersonic interceptor that MBDA will manufacture, which the company says is also able to stop ballistic missiles reaching 3,500 kilometers.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
    ]
   },
   {
@@ -876,6 +1726,20 @@
    ]
   },
   {
+   "id": "20307bad33f72138",
+   "title": "The Last of the Type 054A FFGs Goes to Sea: Fifty Hulls and Twenty Years Later",
+   "link": "https://china-defense.blogspot.com/2026/12/the-last-of-type-054a-ffgs-goes-to-sea.html",
+   "date": "2026-12-17T05:45:29Z",
+   "summary": "a { text-decoration: none; color: #464feb; }tr th, tr td { border: 1px solid #e6e6e6; }tr th { background-color: #f5f5f5; }The photo below shows the latest Type 054A guided-missile frigate, pennant number 518, reportedly undergoing sea trials following construction at Huangpu Wenchong Shipyard. If…",
+   "source": "chinadefense",
+   "name": "China Defense Blog",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
    "id": "da46297aabf274ff",
    "title": "The estimated cost of the Sentinel ICBM program has doubled",
    "link": "https://www.defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851/",
@@ -1137,6 +2001,19 @@
    "topics": [
     "quantum",
     "ai-governance"
+   ]
+  },
+  {
+   "id": "4cd1ff0845fd4707",
+   "title": "General Atomics bets $600M to restart Reaper fleet production",
+   "link": "https://www.defenseone.com/business/2026/12/general-atomics-bets-600-million-its-own-money-restart-reaper-fleet-production/417816/",
+   "date": "2026-12-16T03:58:03Z",
+   "summary": "The Air Force is speeding up the search for a more expendable long-range drone to replace the Reaper, a competition that GA is also in.",
+   "source": "defenseone",
+   "name": "Defense One",
+   "group": "news",
+   "topics": [
+    "defence-tech"
    ]
   },
   {
@@ -1633,7 +2510,8 @@
    "name": "War on the Rocks",
    "group": "news",
    "topics": [
-    "sti"
+    "sti",
+    "defence-tech"
    ]
   },
   {
@@ -1647,6 +2525,19 @@
    "group": "law",
    "topics": [
     "ihl"
+   ]
+  },
+  {
+   "id": "87a642f15029b659",
+   "title": "Just Photo: China's Civilian Drone Carrier Explore 01 中船探索01",
+   "link": "https://china-defense.blogspot.com/2026/12/just-photo-chinas-civilian-drone.html",
+   "date": "2026-12-14T04:22:21Z",
+   "summary": "a { text-decoration: none; color: #464feb; }tr th, tr td { border: 1px solid #e6e6e6; }tr th { background-color: #f5f5f5; Built by China State Shipbuilding Corporation (CSSC), Explore 01 中船探索01 is an unusual-looking ship that seems to have sailed straight out of a science fiction concept sketch…",
+   "source": "chinadefense",
+   "name": "China Defense Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
    ]
   },
   {
@@ -1858,6 +2749,19 @@
    ]
   },
   {
+   "id": "1734714d46993371",
+   "title": "A Conversation with President Edgars Rinkēvičs of Latvia",
+   "link": "https://warontherocks.com/a-conversation-with-president-edgars-rinkevics-of-latvia/",
+   "date": "2026-12-10T19:10:53Z",
+   "summary": "Just before Thanksgiving, Ryan sat down in New York with Latvian President Edgars Rinkēvičs, whose country was holding its one-month presidency of the United Nations Security Council. Rinkēvičs discusses Latvia’s bets on drones and electronic warfare, and the hard choices a small nation faces when…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
    "id": "8dc0bb5ac3db6ae1",
    "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
    "link": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
@@ -2026,6 +2930,19 @@
    "topics": []
   },
   {
+   "id": "b00f6ee31567d9ee",
+   "title": "Rethinking European Collective Defense, Without Relying as Much on America",
+   "link": "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america/",
+   "date": "2026-12-09T08:30:52Z",
+   "summary": "With increasing threats, sabotage, and disruptions traceable to Russia, Europeans increasingly wonder if they are living in peace anymore. Whether it is drones entering allied airspace or carrying explosives into the Leipzig airport of Leipzig in Germany, the threat has become increasingly…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
    "id": "d7c1ac180f2ba4bf",
    "title": "Statement on the Senate Effort to Disapprove of the Flawed U.S.-Saudi Nuclear Cooperation Agreement",
    "link": "https://www.armscontrol.org/pressroom/2026-12/statement-senate-effort-disapprove-flawed-us-saudi-nuclear-cooperation-agreement",
@@ -2049,6 +2966,19 @@
    "group": "institute",
    "topics": [
     "cyber"
+   ]
+  },
+  {
+   "id": "55213b3cb85ed124",
+   "title": "Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal",
+   "link": "https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal/",
+   "date": "2026-12-08T19:45:51Z",
+   "summary": "In 2025, Henry Ziemer wrote “The Future of Criminal Drone Use in Latin America,” where he argued the dangers of criminal groups in Latin America innovating their drone tactics so quickly. A year later, we asked him to revisit his arguments.Image: MidjourneyIn 2025, you highlighted how Latin…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "defence-tech"
    ]
   },
   {
@@ -2162,7 +3092,8 @@
    "name": "War on the Rocks",
    "group": "news",
    "topics": [
-    "space-missiles"
+    "space-missiles",
+    "defence-tech"
    ]
   },
   {
@@ -2176,6 +3107,19 @@
    "group": "institute",
    "topics": [
     "cbw"
+   ]
+  },
+  {
+   "id": "7be920a904e36d86",
+   "title": "Capitalism with Chinese Characteristics of the Day: Selling What's Hot and Hawking Shahed-Like Drones",
+   "link": "https://china-defense.blogspot.com/2026/12/capitalism-with-chinese-characteristics_01232970615.html",
+   "date": "2026-12-08T04:22:20Z",
+   "summary": "a { text-decoration: none; color: #464feb; }tr th, tr td { border: 1px solid #e6e6e6; }tr th { background-color: #f5f5f5; Weapon systems are a bit like Hollywood. There are enduring household names that stick around for decades, and then there are the hot new stars that show up out of nowhere…",
+   "source": "chinadefense",
+   "name": "China Defense Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
    ]
   },
   {
@@ -2268,6 +3212,19 @@
    ]
   },
   {
+   "id": "db8b3f06b70c5f80",
+   "title": "The Promise and Peril of Underwater Autonomy",
+   "link": "https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy/",
+   "date": "2026-12-07T09:00:30Z",
+   "summary": "As the Navy rethinks the balance between crewed and unmanned platforms, a new crop of startups is building vehicles that must operate in the ocean’s depths with no GPS and minimal communications. Rep. Jack Bergman and Nelson Mills of Vatn Systems stop by the studio to discuss the missions unmanned…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
    "id": "f202bf77c3d2beaf",
    "title": "Pugwash workshops on Challenges in the Middle East",
    "link": "https://pugwash.org/2026/12/07/pugwash-workshops-on-challenges-in-the-middle-east/",
@@ -2277,6 +3234,33 @@
    "name": "Pugwash Conferences",
    "group": "institute",
    "topics": []
+  },
+  {
+   "id": "62c2d5f6fc5ec59f",
+   "title": "The PLA's New Underwater Bus for Frogmen?",
+   "link": "https://china-defense.blogspot.com/2026/12/the-plas-new-underwater-bus-for-frogmen.html",
+   "date": "2026-12-07T03:24:02Z",
+   "summary": "a { text-decoration: none; color: #464feb; }tr th, tr td { border: 1px solid #e6e6e6; }tr th { background-color: #f5f5f5; }Much of the attention at this year's Zhuhai Airshow has understandably gone to the shiny new toys. Drones are everywhere, and many of the more exotic systems have already been…",
+   "source": "chinadefense",
+   "name": "China Defense Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "40f613b832645e08",
+   "title": "The Week in Defence: Homeland Defence, Ajax and Norway’s Helicopters – 28 Nov – 4 Dec 2026",
+   "link": "https://www.thinkdefence.co.uk/2026/12/week-in-defence-2026-w49/",
+   "date": "2026-12-05T09:00:00Z",
+   "summary": "Homeland defence, the DWP cyber attack, the Ajax review and Norway’s AW101 order: the week in defence, 28 Nov – 4 Dec 2026.",
+   "source": "thinkdefence",
+   "name": "Think Defence",
+   "group": "news",
+   "topics": [
+    "cyber",
+    "defence-tech"
+   ]
   },
   {
    "id": "4033fe6f37d52cc5",
@@ -2511,6 +3495,19 @@
    "group": "un",
    "topics": [
     "cbw"
+   ]
+  },
+  {
+   "id": "feb58061df254154",
+   "title": "Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously.",
+   "link": "https://warontherocks.com/cogs-of-war/most-of-you-are-wrong-bureaucracy-will-win-us-the-next-drone-war-seriously/",
+   "date": "2026-12-03T09:00:29Z",
+   "summary": "When people think about the state of U.S. military drones, they tend to zero-in on closing the manufacturing gap. And when people think about the obstacle to closing that gap, it’s not uncommon to point to regulations, bureaucracy, and the supply chain.At its heart, bureaucracy is a set of rules…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "defence-tech"
    ]
   },
   {
@@ -2798,7 +3795,8 @@
    "name": "War on the Rocks",
    "group": "news",
    "topics": [
-    "sti"
+    "sti",
+    "defence-tech"
    ]
   },
   {
@@ -2812,6 +3810,19 @@
    "group": "papers",
    "topics": [
     "ai-governance"
+   ]
+  },
+  {
+   "id": "cd2697f36cfebb83",
+   "title": "The Week in Defence: Kharkiv, the NAO and an £8bn Submarine Deal – 21–27 Nov 2026",
+   "link": "https://www.thinkdefence.co.uk/2026/11/week-in-defence-2026-w48/",
+   "date": "2026-11-28T09:00:00Z",
+   "summary": "Streeting in Kharkiv, the NAO’s warning on delivery, an £8bn submarine deal and threats in space: the week in defence, 21–27 Nov 2026.",
+   "source": "thinkdefence",
+   "name": "Think Defence",
+   "group": "news",
+   "topics": [
+    "defence-tech"
    ]
   },
   {
@@ -2997,6 +4008,19 @@
    ]
   },
   {
+   "id": "149d5985e0f4587d",
+   "title": "FFG-527 Luoyang to Bangladesh? And What It Might Tell Us About the PLAN's Future Fleet",
+   "link": "https://china-defense.blogspot.com/2026/11/ffg-527-luoyang-to-bangladesh-and-what.html",
+   "date": "2026-11-25T01:57:21Z",
+   "summary": "a { text-decoration: none; color: #464feb; }tr th, tr td { border: 1px solid #e6e6e6; }tr th { background-color: #f5f5f5; }Another day, another naval OSINT rabbit hole. A photograph surfaced on the Chinese internet showing what appears to be the recently retired Type 053H3 frigate FFG-527 Luoyang…",
+   "source": "chinadefense",
+   "name": "China Defense Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
    "id": "6fdff78a10634ca0",
    "title": "The Law on Brain Technologies in Warfare Series – Neuro Hacking: LOAC Implications of Cyber Targeting Brain-Computer Interfaces",
    "link": "https://lieber.westpoint.edu/neuro-hacking-loac-implications-cyber-targeting-brain-computer-interfaces/",
@@ -3021,6 +4045,19 @@
    "name": "IPI Global Observatory",
    "group": "institute",
    "topics": []
+  },
+  {
+   "id": "5f182ea5cce79e64",
+   "title": "Battlefield Power Is Running Short",
+   "link": "https://warontherocks.com/cogs-of-war/battlefield-power-is-running-short/",
+   "date": "2026-11-24T09:00:06Z",
+   "summary": "Drones, counter-drone systems, electronic warfare, and edge computing all run on power. Soldiers need more of it, in more places, farther from their supply lines than ever before. How will the Army get it to them? Alex Miller (U.S. Army), Ben Kesling (Chariot Defense), Julie Bush (Valinor…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
   },
   {
    "id": "ff179c3a1d7d2dee",
@@ -3085,6 +4122,34 @@
    ]
   },
   {
+   "id": "d6f3869e652902eb",
+   "title": "Construction photo: PLAN's Type004 Aircraft Carrier. Nov 2026",
+   "link": "https://china-defense.blogspot.com/2026/11/construction-photo-plans-type004.html",
+   "date": "2026-11-22T03:16:21Z",
+   "summary": "",
+   "source": "chinadefense",
+   "name": "China Defense Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "f91a679381d1c191",
+   "title": "The Week in Defence: Air Defence, Drones and a Seat at the Table – 14–20 Nov 2026",
+   "link": "https://www.thinkdefence.co.uk/2026/11/week-in-defence-2026-w47/",
+   "date": "2026-11-21T09:00:00Z",
+   "summary": "UK air defence missiles and long-range drones for Ukraine, Europe at the table, shipyard questions and cyber in the open: the week in defence, 14–20 Nov 2026.",
+   "source": "thinkdefence",
+   "name": "Think Defence",
+   "group": "news",
+   "topics": [
+    "cyber",
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
    "id": "d7b8dca51c768fa1",
    "title": "Coding War: The Lieber Code as a Prototype of Modern Technological Governance",
    "link": "https://lieber.westpoint.edu/coding-war-lieber-code-prototype-modern-technological-governance/",
@@ -3094,6 +4159,20 @@
    "name": "Articles of War, Lieber Institute",
    "group": "law",
    "topics": []
+  },
+  {
+   "id": "a74049b45ae04f4f",
+   "title": "What Ukraine Hath Wrought: Lessons for War, If We’re Listening",
+   "link": "https://warontherocks.com/what-ukraine-hath-wrought-lessons-for-war-if-were-listening/",
+   "date": "2026-11-20T17:18:04Z",
+   "summary": "Four years into Russia’s war against Ukraine, what should the U.S. military have learned by now? Michael Kofman (Carnegie Endowment), Dara Massicot (Carnegie Endowment), and Amos Fox (Arizona State University) join Ryan to discuss. The easy answer is drones and AI, but our guests argue the harder…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "ai-governance",
+    "defence-tech"
+   ]
   },
   {
    "id": "5f0c29e37477ed52",
@@ -3514,6 +4593,19 @@
    ]
   },
   {
+   "id": "6413075be2bcb13b",
+   "title": "The Week in Defence: The High North and the Hybrid Navy – 7–13 Nov 2026",
+   "link": "https://www.thinkdefence.co.uk/2026/11/week-in-defence-2026-w46/",
+   "date": "2026-11-14T09:00:00Z",
+   "summary": "Oslo puts the High North and the hybrid navy centre stage, Abu Dhabi talks resume, and Iran-linked plots test home security. 7 to 13 Nov 2026.",
+   "source": "thinkdefence",
+   "name": "Think Defence",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
    "id": "dfabf468639f006f",
    "title": "Pugwash webinar: Relaunching Arms Control, Risk Reduction and Confidence-Building in Europe",
    "link": "https://pugwash.org/2026/11/14/pugwash-webinar-relaunching-arms-control-risk-reduction-and-confidence-building-in-europe/",
@@ -3770,6 +4862,19 @@
    ]
   },
   {
+   "id": "a59ee914553d367b",
+   "title": "The Week in Defence: Ukraine Peace Force and the Undersea Front – 31 Oct – 6 Nov 2026",
+   "link": "https://www.thinkdefence.co.uk/2026/11/week-in-defence-2026-w45/",
+   "date": "2026-11-07T09:00:00Z",
+   "summary": "The UK prepares to co-lead Exercise Koalicja, submarine readiness faces scrutiny, and hybrid threats test home resilience. 31 Oct to 6 Nov 2026.",
+   "source": "thinkdefence",
+   "name": "Think Defence",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
    "id": "69c56b17ebefa42b",
    "title": "GC IV Commentary Series – Article 47 of the Fourth Geneva Convention of 1949: A Possible Blind Spot",
    "link": "https://lieber.westpoint.edu/article-47-fourth-geneva-convention-1949-possible-blind-spot/",
@@ -3995,6 +5100,19 @@
    "group": "papers",
    "topics": [
     "ai-military"
+   ]
+  },
+  {
+   "id": "16a8973764e700de",
+   "title": "The Week in Defence: Budget Week and the Investment Plan Gap – 24–30 Oct 2026",
+   "link": "https://www.thinkdefence.co.uk/2026/10/test-news-post/",
+   "date": "2026-10-31T19:54:10Z",
+   "summary": "Budget week: a £4.7bn gap in the Defence Investment Plan patched, the 3% date pushed to the spending review, Boxer Batch 3 dropped and closer ties with Poland.",
+   "source": "thinkdefence",
+   "name": "Think Defence",
+   "group": "news",
+   "topics": [
+    "defence-tech"
    ]
   },
   {
@@ -4524,6 +5642,97 @@
    "name": "Articles of War, Lieber Institute",
    "group": "law",
    "topics": []
+  },
+  {
+   "id": "49e32b77c0196e6c",
+   "title": "Old TOW Launchers Get New Teeth With Spike Missile Adapter",
+   "link": "https://www.realcleardefense.com/land-warfare/links/old-tow-launchers-get-new-teeth-with-spike-missile-adapter-2026-10-14",
+   "date": "2026-10-15T19:27:10Z",
+   "summary": "Staff, TWZ The system allows old TOW missile launchers to fire the massively more capable Spike LR2 without major modifications. The system allows old TOW missile launchers to fire the massively...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "a7dcdc65dad6e40c",
+   "title": "Why the Navy's X-47B Drone Was Never Fielded",
+   "link": "https://www.realcleardefense.com/air-warfare/links/why-the-navys-x-47b-drone-was-never-fielded-2026-10-14",
+   "date": "2026-10-15T19:27:09Z",
+   "summary": "Logan Pierce, DefenseFeeds",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "8873332ae114449c",
+   "title": "U.S. Defense Startups Flock to Taiwan to Build China-Free Drones",
+   "link": "https://www.realcleardefense.com/china/links/us-defense-startups-flock-to-taiwan-to-build-china-free-drones-2026-10-14",
+   "date": "2026-10-15T19:27:08Z",
+   "summary": "J. Wang, WSJ",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "375ab1c25ebdf882",
+   "title": "Russia Puts MANPADS Crews on Cherry Pickers to Defend Moscow",
+   "link": "https://www.realcleardefense.com/air-warfare/links/russia-puts-manpads-crews-on-cherry-pickers-to-defend-moscow-2026-10-14",
+   "date": "2026-10-15T19:27:05Z",
+   "summary": "Staff, U24",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "f90436de6063af57",
+   "title": "Ukraine Trains With Underwater Drones for Black Sea Mine-Clearing",
+   "link": "https://www.realcleardefense.com/naval-warfare/links/ukraine-trains-with-underwater-drones-for-black-sea-mine-clearing-2026-10-13",
+   "date": "2026-10-15T19:26:32Z",
+   "summary": "Staff, U24",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "e7d9d276da2253b5",
+   "title": "PAC-3 Edge Will Be Most Capable Patriot Interceptor Ever",
+   "link": "https://www.realcleardefense.com/air-warfare/links/pac-3-edge-will-be-most-capable-patriot-interceptor-ever-2026-10-13",
+   "date": "2026-10-15T19:26:31Z",
+   "summary": "Thomas Newdick, TWZ",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "34f192680404cbcc",
+   "title": "Drone Carrying M250 Machine Gun Completes Firing Test",
+   "link": "https://www.realcleardefense.com/air-warfare/links/drone-carrying-m250-machine-gun-completes-firing-test-2026-10-13",
+   "date": "2026-10-15T19:26:30Z",
+   "summary": "H. Seck, Defense News",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
   },
   {
    "id": "fdf9b27f8a39d934",

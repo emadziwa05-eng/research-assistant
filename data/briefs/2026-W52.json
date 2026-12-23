@@ -2,23 +2,24 @@
  "id": "2026-W52",
  "start": "2026-12-21",
  "end": "2026-12-27",
- "updated": "2026-12-23T20:18:54Z",
- "total": 26,
- "sources": 17,
+ "updated": "2026-12-23T21:05:52Z",
+ "total": 82,
+ "sources": 22,
  "topics": {
-  "nuclear": 6,
-  "peacebuilding": 3,
-  "ai-governance": 3,
+  "defence-tech": 47,
+  "space-missiles": 14,
+  "peacebuilding": 5,
+  "nuclear": 7,
+  "ai-governance": 6,
+  "dual-use": 3,
   "disarmament": 4,
-  "sti": 1,
-  "transfers": 2,
-  "space-missiles": 2,
+  "sti": 3,
+  "transfers": 3,
+  "cbw": 2,
+  "conventional": 5,
   "law": 4,
-  "cbw": 1,
   "neurotech": 1,
-  "conventional": 4,
   "ihl": 2,
-  "dual-use": 2,
   "ai-military": 1
  },
  "leading": [
@@ -47,7 +48,8 @@
    "group": "news",
    "topics": [
     "ai-military",
-    "space-missiles"
+    "space-missiles",
+    "defence-tech"
    ]
   },
   {
@@ -340,6 +342,20 @@
   "papers": [],
   "news": [
    {
+    "id": "cda5a85abd82d6f2",
+    "title": "China Warns of Countermeasures if U.S. Proceeds With AI Export Controls",
+    "link": "https://www.realcleardefense.com/china/links/china-warns-of-countermeasures-if-us-proceeds-with-ai-export-controls-2026-12-23",
+    "date": "2026-12-23T13:32:09Z",
+    "summary": "AP China warned of possible countermeasures to protect its companies and interests against “frantic” U.S. restrictions on artificial intelligence after Congress on Monday passed a bill that...",
+    "source": "realcleardefense",
+    "name": "RealClearDefense",
+    "group": "news",
+    "topics": [
+     "ai-governance",
+     "dual-use"
+    ]
+   },
+   {
     "id": "69a98bd243c7830d",
     "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
     "link": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
@@ -351,6 +367,21 @@
     "topics": [
      "ai-governance",
      "nuclear"
+    ]
+   },
+   {
+    "id": "468b963d7ba90e95",
+    "title": "Ukraine Says Russia Launched 76 Missiles, Over 240 Drones in Pre-Christmas Barrage",
+    "link": "https://thedefensepost.com/2026/12/23/ukraine-russia-missile-barrage/",
+    "date": "2026-12-23T16:22:56Z",
+    "summary": "Ukraine's president has said Russia fired 36 ballistic missiles, 40 cruise and air-launched missiles, and more than 240 attack drones at Ukraine on the eve of a Christmas ceasefire.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "peacebuilding",
+     "defence-tech"
     ]
    },
    {
@@ -368,16 +399,112 @@
     ]
    },
    {
-    "id": "eced2ef7afe18f00",
-    "title": "China’s shadow looms over the Indo-Pacific as regional defense spending surges: 2026 in review",
-    "link": "https://breakingdefense.com/2026/12/chinas-shadow-looms-over-the-indo-pacific-as-regional-defense-spending-surges-2026-in-review/",
-    "date": "2026-12-22T17:00:00Z",
-    "summary": "The region had an otherwise relatively quiet year against the backdrop of conflict in the Middle East.",
-    "source": "breaking",
-    "name": "Breaking Defense",
+    "id": "c5d0dd207d481a8b",
+    "title": "Finnish Hornet shoots down drone that crossed from Russia",
+    "link": "https://defence-blog.com/finnish-hornet-shoots-down-drone-that-crossed-from-russia/",
+    "date": "2026-12-23T18:40:31Z",
+    "summary": "A Finnish F/A-18 Hornet fighter shot down an unidentified object with a radar-guided missile on Wednesday after it crossed the border from the direction of Russia and flew over Finland for about 35 minutes, the country’s air force said. The Finnish Defence Forces said the object was most likely a…",
+    "source": "defenceblog",
+    "name": "Defence Blog",
     "group": "news",
     "topics": [
-     "transfers"
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "ae43ce3993049bf5",
+    "title": "Russia launches armored assault hours before Christmas truce",
+    "link": "https://defence-blog.com/russia-launches-armored-assault-hours-before-christmas-truce/",
+    "date": "2026-12-23T18:30:37Z",
+    "summary": "Russia launched a large armored assault toward the southern Ukrainian city of Zaporizhzhia on Wednesday, only hours before a Christmas ceasefire was due to begin, and a Ukrainian soldier said about 30 tanks took part. The figure comes from Asan Isenadzhiev, a military medic who survived the siege…",
+    "source": "defenceblog",
+    "name": "Defence Blog",
+    "group": "news",
+    "topics": [
+     "peacebuilding"
+    ]
+   },
+   {
+    "id": "472530e35076b1ba",
+    "title": "Russia reports two mystery Ukrainian missiles in a single day",
+    "link": "https://defence-blog.com/russia-reports-two-mystery-ukrainian-missiles-in-a-single-day/",
+    "date": "2026-12-23T18:24:15Z",
+    "summary": "Russian officials say air defenses shot down two Ukrainian missiles on Wednesday at opposite ends of the country, one over Lake Ladoga near St. Petersburg and another outside the southern city of Maykop, both farther from Ukrainian-held territory than the range Kyiv gives for its current ballistic…",
+    "source": "defenceblog",
+    "name": "Defence Blog",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "6522ec0b39431943",
+    "title": "Ministers were told China sought satellite killers in 2002",
+    "link": "https://ukdefencejournal.org.uk/ministers-were-told-china-sought-satellite-killers-in-2002/",
+    "date": "2026-12-23T16:00:10Z",
+    "summary": "A 2002 paper for ministers judged China could develop ground-based anti-satellite weapons within five years. Beijing tested one in 2007. The post Ministers were told China sought satellite killers in 2002 first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "a66b2e49b657a95b",
+    "title": "North Korea’s Emerging Coast Guard",
+    "link": "https://www.realcleardefense.com/north-korea/links/north-koreas-emerging-coast-guard-2026-12-23",
+    "date": "2026-12-23T13:32:09Z",
+    "summary": "Wanwoo Nam, RealClearDefense North Korea may be opening a new front in Northeast Asian maritime security without deploying another warship or launching another missile.",
+    "source": "realcleardefense",
+    "name": "RealClearDefense",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "398bb8705caef196",
+    "title": "Typhon Missile System: The U.S. Army’s Mid-Range Launcher Explained",
+    "link": "https://www.realcleardefense.com/us-army/links/typhon-missile-system-the-us-armys-mid-range-launcher-explained-2026-12-23",
+    "date": "2026-12-23T13:31:09Z",
+    "summary": "DefPost Typhon is the U.S. Army's ground-based launcher for the Navy's SM-6 and Tomahawk missiles, built by Lockheed Martin and fielded under the name Mid-Range Capability.",
+    "source": "realcleardefense",
+    "name": "RealClearDefense",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "f0f06e9739d73388",
+    "title": "Four allies order Patriot GEM-T missiles through NATO",
+    "link": "https://ukdefencejournal.org.uk/four-allies-order-patriot-gem-t-missiles-through-nato/",
+    "date": "2026-12-23T13:00:34Z",
+    "summary": "NATO's procurement agency has awarded COMLOG €2.42bn for Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sweden, built at Schrobenhausen. The post Four allies order Patriot GEM-T missiles through NATO first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "85cb74e5f9f5f2a6",
+    "title": "Zelensky Thanks Trump for Air Defense Decision, Expects New US Missiles Shortly",
+    "link": "https://thedefensepost.com/2026/12/23/zelensky-trump-air-defense/",
+    "date": "2026-12-23T10:52:24Z",
+    "summary": "Ukraine expects another delivery of US air defense interceptors soon, its president said after a phone call with the US president, days after accusing Washington of halting anti-ballistic missile supplies.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
     ]
    }
   ]

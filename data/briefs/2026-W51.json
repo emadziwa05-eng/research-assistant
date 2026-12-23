@@ -2,16 +2,18 @@
  "id": "2026-W51",
  "start": "2026-12-14",
  "end": "2026-12-20",
- "updated": "2026-12-23T20:18:54Z",
- "total": 84,
- "sources": 31,
+ "updated": "2026-12-23T21:05:52Z",
+ "total": 95,
+ "sources": 33,
  "topics": {
+  "defence-tech": 12,
+  "peacebuilding": 15,
   "dual-use": 9,
   "ihl": 6,
   "ai-governance": 21,
   "sti": 11,
+  "space-missiles": 8,
   "law": 13,
-  "peacebuilding": 14,
   "conventional": 2,
   "nuclear": 8,
   "cbw": 7,
@@ -19,7 +21,6 @@
   "ai-military": 3,
   "cyber": 4,
   "climate": 1,
-  "space-missiles": 5,
   "quantum": 2,
   "neurotech": 1
  },
@@ -713,6 +714,33 @@
     ]
    },
    {
+    "id": "d5ea772029f7930e",
+    "title": "Different Armies, Different Traditions: When Growing Vegetables Is More Than Just Growing Vegetables",
+    "link": "https://china-defense.blogspot.com/2026/12/different-armies-different-traditions.html",
+    "date": "2026-12-20T02:07:48Z",
+    "summary": "a { text-decoration: none; color: #464feb; }tr th, tr td { border: 1px solid #e6e6e6; }tr th { background-color: #f5f5f5; }A recent PLA Daily report featured China's 16th peacekeeping engineering contingent deployed to Wau, South Sudan, where troops have established vegetable gardens and cultivated…",
+    "source": "chinadefense",
+    "name": "China Defense Blog",
+    "group": "news",
+    "topics": [
+     "peacebuilding"
+    ]
+   },
+   {
+    "id": "89269f9f0dff62dd",
+    "title": "GM Defense to make Tomahawk missile parts in new deal with Raytheon",
+    "link": "https://breakingdefense.com/2026/12/gm-defense-to-make-tomahawk-missile-parts-in-new-deal-with-raytheon/",
+    "date": "2026-12-18T16:35:00Z",
+    "summary": "GM Defense will produce “precision-engineered components essential to Tomahawk’s long-range strike capabilities,” Raytheon’s parent company RTX stated in a news release.",
+    "source": "breaking",
+    "name": "Breaking Defense",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
     "id": "d1b4fac6a7ed32b7",
     "title": "North Korea’s Emerging Drone-Enabled Way of War",
     "link": "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/",
@@ -722,7 +750,36 @@
     "name": "War on the Rocks",
     "group": "news",
     "topics": [
-     "sti"
+     "sti",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "4ede493164ba8f77",
+    "title": "Europe selects MBDA-led consortium to advance hypersonic interceptor program",
+    "link": "https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program/",
+    "date": "2026-12-17T20:08:31Z",
+    "summary": "The HYDIS offer centres on Aquila, a hypersonic interceptor that MBDA will manufacture, which the company says is also able to stop ballistic missiles reaching 3,500 kilometers.",
+    "source": "breaking",
+    "name": "Breaking Defense",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "20307bad33f72138",
+    "title": "The Last of the Type 054A FFGs Goes to Sea: Fifty Hulls and Twenty Years Later",
+    "link": "https://china-defense.blogspot.com/2026/12/the-last-of-type-054a-ffgs-goes-to-sea.html",
+    "date": "2026-12-17T05:45:29Z",
+    "summary": "a { text-decoration: none; color: #464feb; }tr th, tr td { border: 1px solid #e6e6e6; }tr th { background-color: #f5f5f5; }The photo below shows the latest Type 054A guided-missile frigate, pennant number 518, reportedly undergoing sea trials following construction at Huangpu Wenchong Shipyard. If…",
+    "source": "chinadefense",
+    "name": "China Defense Blog",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
     ]
    },
    {
@@ -762,7 +819,47 @@
     "name": "War on the Rocks",
     "group": "news",
     "topics": [
-     "sti"
+     "sti",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "d2e588475d3b2593",
+    "title": "China's Giant New AOR Goes to Sea: Because Aircraft Carriers Don't Run on Ambition Alone",
+    "link": "https://china-defense.blogspot.com/2026/12/chinas-giant-new-aor-goes-to-sea.html",
+    "date": "2026-12-20T22:31:28Z",
+    "summary": "a { text-decoration: none; color: #464feb; }tr th, tr td { border: 1px solid #e6e6e6; }tr th { background-color: #f5f5f5; }Photo of the Day: The PLAN's Next-Generation Replenishment Ship Begins Sea Trials a { text-decoration: none; color: #464feb; }tr th, tr td { border: 1px solid #e6e6e6; }tr th {…",
+    "source": "chinadefense",
+    "name": "China Defense Blog",
+    "group": "news",
+    "topics": [
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "b4db683a0655a64b",
+    "title": "Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns",
+    "link": "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns/",
+    "date": "2026-12-18T15:51:34Z",
+    "summary": "“The Israeli ATMOS was the only tender that met the military capability requirements for a Finnish Navy coastal artillery system,” Defense Minister Antti Häkkänen said.",
+    "source": "breaking",
+    "name": "Breaking Defense",
+    "group": "news",
+    "topics": [
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "34eb8008ad2ed859",
+    "title": "To build drones for the front lines, you have to go to the front lines",
+    "link": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines/",
+    "date": "2026-12-18T15:39:00Z",
+    "summary": "[Sponsored] “The Ukrainians were laughing at us and saying, ‘You guys are waiting for GPS and it doesn’t exist here.’”",
+    "source": "breaking",
+    "name": "Breaking Defense",
+    "group": "news",
+    "topics": [
+     "defence-tech"
     ]
    }
   ]

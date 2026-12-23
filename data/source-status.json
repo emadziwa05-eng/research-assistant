@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T20:18:54Z",
+ "checked": "2026-12-23T21:05:52Z",
  "feeds": [
   {
    "id": "sipri",
@@ -227,7 +227,7 @@
    "ok": true,
    "feed": "https://warontherocks.com/feed/",
    "found": 100,
-   "relevant": 9
+   "relevant": 16
   },
   {
    "id": "defenseone",
@@ -237,7 +237,7 @@
    "ok": true,
    "feed": "https://www.defenseone.com/rss/all/",
    "found": 23,
-   "relevant": 3
+   "relevant": 6
   },
   {
    "id": "breaking",
@@ -246,8 +246,8 @@
    "home": "https://breakingdefense.com/",
    "ok": true,
    "feed": "https://breakingdefense.com/feed/",
-   "found": 15,
-   "relevant": 2
+   "found": 30,
+   "relevant": 15
   },
   {
    "id": "38north",
@@ -268,6 +268,66 @@
    "feed": "https://dig.watch/feed",
    "found": 10,
    "relevant": 0
+  },
+  {
+   "id": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "home": "https://defence-blog.com/",
+   "ok": true,
+   "feed": "https://defence-blog.com/feed/",
+   "found": 30,
+   "relevant": 22
+  },
+  {
+   "id": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "home": "https://thedefensepost.com/",
+   "ok": true,
+   "feed": "https://thedefensepost.com/feed/",
+   "found": 30,
+   "relevant": 13
+  },
+  {
+   "id": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "home": "https://www.realcleardefense.com/",
+   "ok": true,
+   "feed": "https://www.realcleardefense.com/index.xml",
+   "found": 32,
+   "relevant": 15
+  },
+  {
+   "id": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "home": "https://ukdefencejournal.org.uk/",
+   "ok": true,
+   "feed": "https://ukdefencejournal.org.uk/feed/",
+   "found": 10,
+   "relevant": 4
+  },
+  {
+   "id": "thinkdefence",
+   "name": "Think Defence",
+   "group": "news",
+   "home": "https://www.thinkdefence.co.uk/",
+   "ok": true,
+   "feed": "https://www.thinkdefence.co.uk/feed/",
+   "found": 25,
+   "relevant": 6
+  },
+  {
+   "id": "chinadefense",
+   "name": "China Defense Blog",
+   "group": "news",
+   "home": "https://china-defense.blogspot.com/",
+   "ok": true,
+   "feed": "https://china-defense.blogspot.com/feeds/posts/default",
+   "found": 25,
+   "relevant": 8
   },
   {
    "id": "eunpdc",
