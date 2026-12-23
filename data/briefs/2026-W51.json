@@ -2,25 +2,26 @@
  "id": "2026-W51",
  "start": "2026-12-14",
  "end": "2026-12-20",
- "updated": "2026-12-23T20:10:43Z",
- "total": 76,
- "sources": 26,
+ "updated": "2026-12-23T20:17:19Z",
+ "total": 84,
+ "sources": 31,
  "topics": {
   "dual-use": 9,
   "ihl": 6,
-  "ai-governance": 18,
-  "sti": 10,
+  "ai-governance": 21,
+  "sti": 11,
   "law": 13,
-  "peacebuilding": 11,
+  "peacebuilding": 14,
   "conventional": 2,
   "nuclear": 8,
   "cbw": 7,
-  "disarmament": 8,
-  "ai-military": 2,
-  "cyber": 2,
+  "disarmament": 9,
+  "ai-military": 3,
+  "cyber": 4,
   "climate": 1,
   "space-missiles": 5,
-  "quantum": 1
+  "quantum": 2,
+  "neurotech": 1
  },
  "leading": [
   {
@@ -51,6 +52,21 @@
     "ai-military",
     "ai-governance",
     "ihl"
+   ]
+  },
+  {
+   "id": "3533976e2f5486cc",
+   "title": "Before it leaves the lab: science anticipation and the future of disarmament",
+   "link": "https://www.gesda.global/before-it-leaves-the-lab-science-anticipation-and-the-future-of-disarmament/",
+   "date": "2026-12-15T14:12:44Z",
+   "summary": "To keep pace with autonomous weapons and the technologies that will follow them, disarmament diplomacy must build scientific anticipation into its machinery, writes Federica Du Pasquier, Senior Advisor, Governance and Conflict Prevention, GESDA. Last month in Geneva, states failed, for now, to…",
+   "source": "gesda",
+   "name": "GESDA",
+   "group": "institute",
+   "topics": [
+    "ai-military",
+    "peacebuilding",
+    "disarmament"
    ]
   },
   {
@@ -94,21 +110,6 @@
    "topics": [
     "ai-governance",
     "nuclear"
-   ]
-  },
-  {
-   "id": "f50812f1c5feced0",
-   "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
-   "link": "https://cset.georgetown.edu/article/chinas-military-sought-banned-nvidia-chips-for-shadowy-air-base-records-show/",
-   "date": "2026-12-18T18:26:00Z",
-   "summary": "CSET’s Sam Bresnick was featured in an article published by The Washington Post. The article examines China’s military efforts to acquire restricted Nvidia AI chips despite U.S. export controls. It highlights how the Chinese military is seeking advanced semiconductor technology to support its…",
-   "source": "cset",
-   "name": "CSET Georgetown",
-   "group": "institute",
-   "topics": [
-    "ai-governance",
-    "dual-use",
-    "sti"
    ]
   }
  ],
@@ -289,6 +290,21 @@
     ]
    },
    {
+    "id": "f50812f1c5feced0",
+    "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
+    "link": "https://cset.georgetown.edu/article/chinas-military-sought-banned-nvidia-chips-for-shadowy-air-base-records-show/",
+    "date": "2026-12-18T18:26:00Z",
+    "summary": "CSET’s Sam Bresnick was featured in an article published by The Washington Post. The article examines China’s military efforts to acquire restricted Nvidia AI chips despite U.S. export controls. It highlights how the Chinese military is seeking advanced semiconductor technology to support its…",
+    "source": "cset",
+    "name": "CSET Georgetown",
+    "group": "institute",
+    "topics": [
+     "ai-governance",
+     "dual-use",
+     "sti"
+    ]
+   },
+   {
     "id": "dffd4f8754e93319",
     "title": "Commissioned Papers – AI & Cybersecurity",
     "link": "https://vcdnp.org/ai-cybersecurity/?utm_source=rss&utm_medium=rss&utm_campaign=ai-cybersecurity",
@@ -300,6 +316,20 @@
     "topics": [
      "ai-governance",
      "nuclear",
+     "cyber"
+    ]
+   },
+   {
+    "id": "9349a942a141e449",
+    "title": "Deepfakes and synthetic worlds – non-fiction book on the relationship between humans and AI now also available in English",
+    "link": "https://www.ifsh.de/en/news-detail/deepfakes-and-synthetic-worlds-non-fiction-book-on-the-relationship-between-humans-and-ai-now-also-available-in-english",
+    "date": "2026-12-17T12:00:00Z",
+    "summary": "Hamburg, 17th December 2026. The digital world knows no boundaries. At the same time, people are finding it increasingly difficult to distinguish the real from the well-generated. Dr Mateusz Łabuz , an expert in cyber security at the Institute for Peace Research and Security Policy at the…",
+    "source": "ifsh",
+    "name": "IFSH Hamburg",
+    "group": "institute",
+    "topics": [
+     "ai-governance",
      "cyber"
     ]
    },
@@ -340,6 +370,20 @@
     "group": "institute",
     "topics": [
      "nuclear"
+    ]
+   },
+   {
+    "id": "5d840fbf466e1452",
+    "title": "Volkswagen Foundation funds project on AI and public opinion-forming",
+    "link": "https://www.ifsh.de/en/news-detail/volkswagen-foundation-funds-project-on-ai-and-public-opinion-forming",
+    "date": "2026-12-16T12:00:00Z",
+    "summary": "How can the democratic public be protected from AI attacks? From January 2027, the Volkswagen Foundation will be funding a new research project addressing this question with approximately 450,000 euros. The funding goes to Dr Mateusz Łabuz , a senior researcher and expert in cyber security at the…",
+    "source": "ifsh",
+    "name": "IFSH Hamburg",
+    "group": "institute",
+    "topics": [
+     "ai-governance",
+     "cyber"
     ]
    },
    {
@@ -395,48 +439,6 @@
     "topics": [
      "cbw",
      "sti"
-    ]
-   },
-   {
-    "id": "54b472d4c4289bf7",
-    "title": "Bridge over troubled water? Finding common ground on nuclear deterrence and disarmament",
-    "link": "https://nonproliferation.eu/bridge-over-troubled-water-finding-common-ground-on-nuclear-deterrence-and-disarmament/",
-    "date": "2026-12-17T13:16:26Z",
-    "summary": "Commentary | 8 December 2026 Authors Davis Ellison, Ethan Mansfield and Tim Sweijs. Executive summary A recent study by Stephen Herzog, Luis Rodriguez, and Lauren Sukin on global public attitudes towards nuclear deterrence and disarmament is unsettling for readers from all political quarters. In an…",
-    "source": "eunpdc",
-    "name": "EU Non-Proliferation and Disarmament Consortium",
-    "group": "institute",
-    "topics": [
-     "nuclear",
-     "disarmament"
-    ]
-   },
-   {
-    "id": "d2f605388894047e",
-    "title": "Europe’s Nuclear IQ: Stable deterrence requires effective arms control",
-    "link": "https://nonproliferation.eu/europes-nuclear-iq-stable-deterrence-requires-effective-arms-control/",
-    "date": "2026-12-17T13:10:02Z",
-    "summary": "November 2026 Authors Davis Ellison, Ethan Mansfield and Tim Sweijs. Executive summary Deterrence and arms control go hand in hand. Put differently, it is not just about the buildup of military forces in support of a powerful deterrence posture, but also about coordination with the adversary and…",
-    "source": "eunpdc",
-    "name": "EU Non-Proliferation and Disarmament Consortium",
-    "group": "institute",
-    "topics": [
-     "nuclear",
-     "disarmament"
-    ]
-   },
-   {
-    "id": "70a88c4441626042",
-    "title": "Missile Proliferation and Non-State Actors",
-    "link": "https://vcdnp.org/missile-proliferation-and-non-state-actors/?utm_source=rss&utm_medium=rss&utm_campaign=missile-proliferation-and-non-state-actors",
-    "date": "2026-12-15T14:32:52Z",
-    "summary": "The VCDNP hosted a panel and roundtable discussion on Missile Proliferation and Non-State Actors organized jointly with the Permanent Missions of Jordan and Saudi Arabia.",
-    "source": "vcdnp",
-    "name": "Vienna Center for Disarmament and Non-Proliferation",
-    "group": "institute",
-    "topics": [
-     "dual-use",
-     "space-missiles"
     ]
    }
   ],
@@ -601,6 +603,33 @@
    }
   ],
   "papers": [
+   {
+    "id": "5bca331271053113",
+    "title": "Pre-Q-Day Watch: A Daily Web Tracker for the Post-Quantum Transition After Early AI-Driven Cryptographic Warnings",
+    "link": "https://arxiv.org/abs/2612.25886v1",
+    "date": "2026-12-16T04:46:26Z",
+    "summary": "Websites protect their visitors with two uses of classical public-key cryptography (e.g., RSA or discrete-logarithm-based schemes). For confidentiality, a key exchange feeds into the symmetric-key encryption that hides the traffic, and for authentication, certificate authority (CA) signatures…",
+    "source": "arxiv-emerging",
+    "name": "arXiv: emerging technology",
+    "group": "papers",
+    "topics": [
+     "quantum",
+     "ai-governance"
+    ]
+   },
+   {
+    "id": "1c6ae7b1c4e90fd3",
+    "title": "An information budget for neural decoding",
+    "link": "https://arxiv.org/abs/2612.25541v1",
+    "date": "2026-12-15T21:58:41Z",
+    "summary": "Decoding accuracy is used as evidence for neural representations, as the objective of brain-computer interfaces, and as the premise of neural-data regulation, yet it confounds how much information a recording contains with how well a decoder extracts it. We present a decoding information budget…",
+    "source": "arxiv-emerging",
+    "name": "arXiv: emerging technology",
+    "group": "papers",
+    "topics": [
+     "neurotech"
+    ]
+   },
    {
     "id": "9f37ea83ac835d32",
     "title": "Possibilities and Challenges for Artificial Intelligence in Military Applications",

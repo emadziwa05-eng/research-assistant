@@ -2,12 +2,15 @@
  "id": "2026-W52",
  "start": "2026-12-21",
  "end": "2026-12-27",
- "updated": "2026-12-23T20:10:43Z",
- "total": 24,
- "sources": 15,
+ "updated": "2026-12-23T20:17:19Z",
+ "total": 26,
+ "sources": 17,
  "topics": {
-  "nuclear": 5,
+  "nuclear": 6,
+  "peacebuilding": 3,
   "ai-governance": 3,
+  "disarmament": 4,
+  "sti": 1,
   "transfers": 2,
   "space-missiles": 2,
   "law": 4,
@@ -16,8 +19,6 @@
   "conventional": 4,
   "ihl": 2,
   "dual-use": 2,
-  "disarmament": 3,
-  "peacebuilding": 2,
   "ai-military": 1
  },
  "leading": [
@@ -47,6 +48,21 @@
    "topics": [
     "ai-military",
     "space-missiles"
+   ]
+  },
+  {
+   "id": "1f5d3d3685e4de86",
+   "title": "Oral History Interview with Ivo Daalder on Nuclear Risk Reduction under the Obama Administration",
+   "link": "https://www.ifsh.de/en/news-detail/oral-history-interview-with-ivo-daalder-on-nuclear-risk-reduction-under-the-obama-administration",
+   "date": "2026-12-23T12:00:00Z",
+   "summary": "How were efforts to advance nuclear risk reduction shaped from within the first Obama administration? In an oral history interview, Franziska Stärk , researcher in the Arms Control and New Technologies research area at IFSH, speaks with Ambassador Ivo Daalder, former U.S. Ambassador to NATO, about…",
+   "source": "ifsh",
+   "name": "IFSH Hamburg",
+   "group": "institute",
+   "topics": [
+    "nuclear",
+    "disarmament",
+    "sti"
    ]
   },
   {
@@ -91,23 +107,36 @@
     "dual-use",
     "disarmament"
    ]
-  },
-  {
-   "id": "7cac017246e830c6",
-   "title": "Update 381 – IAEA Director General Statement on Situation in Ukraine",
-   "link": "http://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
-   "date": "2026-12-23T18:23:57Z",
-   "summary": "",
-   "source": "iaea",
-   "name": "IAEA",
-   "group": "un",
-   "topics": [
-    "nuclear"
-   ]
   }
  ],
  "sections": {
   "un": [
+   {
+    "id": "7cac017246e830c6",
+    "title": "Update 381 – IAEA Director General Statement on Situation in Ukraine",
+    "link": "http://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
+    "date": "2026-12-23T18:23:57Z",
+    "summary": "",
+    "source": "iaea",
+    "name": "IAEA",
+    "group": "un",
+    "topics": [
+     "nuclear"
+    ]
+   },
+   {
+    "id": "8d19c782e005ffe4",
+    "title": "Security Council Extends African Union Support and Stabilization Mission in Somalia For One Year, Unanimously Adopting Resolution 2847 (2026)",
+    "link": "https://press.un.org/en/2026/sc16556.doc.htm",
+    "date": "2026-12-23T17:49:23Z",
+    "summary": "The Security Council today extended mandate of the African Union Support and Stabilization Mission in Somalia (AUSSOM) for another year as it called for sustained international support to help Somalia combat Al-Shabaab and gradually assume full responsibility for its security.",
+    "source": "un-press",
+    "name": "UN Press",
+    "group": "un",
+    "topics": [
+     "peacebuilding"
+    ]
+   },
    {
     "id": "8d2f4f265d787589",
     "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
