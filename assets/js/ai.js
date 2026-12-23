@@ -2,7 +2,7 @@
 import { claudeKey, prefs, setPrefs, put } from "./db.js";
 import { uid } from "./util.js";
 
-export const TRUSTED = ["un.org", "unoda.org", "unidir.org", "icrc.org", "sipri.org", "iaea.org", "opcw.org", "ctbto.org", "icj-cij.org", "icc-cpi.int", "ohchr.org", "echr.coe.int", "coe.int", "europa.eu", "nato.int", "oecd.org", "osce.org", "thearmstradetreaty.org", "wassenaar.org", "armscontrol.org", "reachingcriticalwill.org", "nonproliferation.eu", "smallarmssurvey.org", "vcdnp.org", "nti.org", "thebulletin.org", "chathamhouse.org", "iiss.org", "rand.org", "csis.org", "cset.georgetown.edu", "carnegieendowment.org", "stimson.org", "cnas.org", "lieber.westpoint.edu", "ejiltalk.org", "opiniojuris.org", "justsecurity.org", "lawfaremedia.org", "asser.nl", "geneva-academy.ch", "gcsp.ch", "arxiv.org", "nist.gov"];
+export const TRUSTED = ["un.org", "unoda.org", "unidir.org", "icrc.org", "sipri.org", "iaea.org", "opcw.org", "ctbto.org", "icj-cij.org", "icc-cpi.int", "ohchr.org", "echr.coe.int", "coe.int", "europa.eu", "nato.int", "oecd.org", "osce.org", "thearmstradetreaty.org", "wassenaar.org", "armscontrol.org", "reachingcriticalwill.org", "nonproliferation.eu", "smallarmssurvey.org", "vcdnp.org", "nti.org", "thebulletin.org", "chathamhouse.org", "iiss.org", "rand.org", "csis.org", "cset.georgetown.edu", "carnegieendowment.org", "stimson.org", "cnas.org", "lieber.westpoint.edu", "ejiltalk.org", "opiniojuris.org", "justsecurity.org", "lawfaremedia.org", "asser.nl", "geneva-academy.ch", "gcsp.ch", "arxiv.org", "nist.gov", "prio.org", "ipinst.org", "berghof-foundation.org", "ifsh.de", "gipri.ch", "unesco.org"];
 const RESUMES = 5;
 let sdk;
 

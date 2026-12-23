@@ -1,0 +1,91 @@
+{
+ "checked": "2026-12-23",
+ "technologies": [
+  {
+   "id": "ai", "label": "AI and autonomous systems", "line": "Faster decisions, with less time for human judgement.",
+   "topics": ["ai-military"], "keywords": [],
+   "matters": ["Targeting and decision support tools can speed up the use of force and weaken human judgement over it.", "AI used near nuclear command and control could raise the risk of miscalculation.", "Civilian models can be adapted for military or malicious use, which makes controls hard to design."],
+   "rules": [
+    {"force": "In progress", "text": "The CCW expert group on lethal autonomous weapons systems is to elaborate an instrument by consensus in 2027 and 2028. The November 2026 Review Conference did not decide whether it will be binding.", "url": "https://dig.watch/processes/gge-laws", "name": "GGE on LAWS"},
+    {"force": "Not binding", "text": "General Assembly resolutions 79/239 (2024) and 80/58 (2025) on AI in the military domain.", "url": "https://undocs.org/A/RES/80/58", "name": "Resolution 80/58"},
+    {"force": "Binding on parties", "text": "Additional Protocol I, Article 36: legal review of new weapons, means and methods of warfare.", "url": "https://ihl-databases.icrc.org/en/ihl-treaties", "name": "ICRC treaty database"}],
+   "watch": ["Can states agree on what human control requires in practice?", "Can legal reviews keep up with systems that change after they are fielded?"]
+  },
+  {
+   "id": "quantum", "label": "Quantum technologies", "line": "New sensors, new codes and a threat to today’s encryption.",
+   "topics": ["quantum"], "keywords": [],
+   "matters": ["Future quantum computers could break much of today’s public-key encryption, so data stolen now may become readable later.", "Quantum sensors may make submarines and other hidden forces easier to find, which could unsettle nuclear deterrence.", "The same sensors could help with verification and monitoring."],
+   "rules": [
+    {"force": "Gap", "text": "No arms control treaty deals specifically with quantum technology. Several states control exports of quantum computers under national law."},
+    {"force": "Reading", "text": "A primer on quantum technology, peace and security for policymakers and diplomats (2024).", "url": "https://unidir.org/wp-content/uploads/2024/11/UNIDIR_quantum_technology.pdf", "name": "UNIDIR primer"},
+    {"force": "Technical standard", "text": "The first standards for encryption meant to resist quantum computers came out in 2024.", "url": "https://csrc.nist.gov/projects/post-quantum-cryptography", "name": "NIST"}],
+   "watch": ["How quickly are states and humanitarian bodies moving to quantum-safe encryption?", "Will access to quantum technology widen the gap between states?"]
+  },
+  {
+   "id": "neurotech", "label": "Neurotechnology", "line": "Devices that read or influence the brain, and the person behind the decision.",
+   "topics": ["neurotech"], "keywords": [],
+   "matters": ["Brain-computer interfaces could be used to control systems or monitor soldiers, which raises questions of consent and responsibility.", "Use in interrogation or detention would raise questions about torture, ill-treatment and freedom of thought.", "Most research is medical, so military use may be hard to see from outside."],
+   "rules": [
+    {"force": "Not binding", "text": "UNESCO Recommendation on the Ethics of Neurotechnology, adopted in November 2025. The first global standard in this field.", "url": "https://news.un.org/en/story/2025/11/1166277", "name": "UN News"},
+    {"force": "Binding on parties", "text": "Human rights treaties protect freedom of thought and privacy and prohibit torture."},
+    {"force": "Binding on parties", "text": "Additional Protocol I, Article 36, applies if a device is a weapon, means or method of warfare.", "url": "https://ihl-databases.icrc.org/en/ihl-treaties", "name": "ICRC treaty database"}],
+   "watch": ["When does a device worn by a soldier become a means of warfare?", "Who is responsible when a decision is shared between a person and a device?"]
+  },
+  {
+   "id": "biotech", "label": "Biotechnology", "line": "Easier design of biological agents, and better tools to detect them.",
+   "topics": [], "keywords": ["biotechnology", "biotechnologies", "synthetic biology", "gene editing", "gene synthesis", "CRISPR", "biosecurity", "bioweapon", "bioweapons", "biological weapon", "biological weapons", "Biological Weapons Convention", "BWC", "pathogen", "pathogens"],
+   "matters": ["Cheaper gene synthesis and AI design tools could lower the barriers to making harmful agents.", "The same advances improve detection, vaccines and the ability to trace an attack.", "Much of the work happens in civilian laboratories, outside military oversight."],
+   "rules": [
+    {"force": "Binding on parties", "text": "Biological Weapons Convention (1972). It has no verification body."},
+    {"force": "In progress", "text": "On 11 December 2026 its Working Group agreed recommendations by consensus, including a way to review science and technology. They go to the 2027 Review Conference.", "url": "https://unidir.org/states-parties-reach-consensus-on-recommendations-to-strengthen-the-biological-weapons-convention/", "name": "UNIDIR summary"},
+    {"force": "Binding", "text": "Security Council resolution 1540 (2004): keep biological weapons from non-state actors.", "url": "https://undocs.org/S/RES/1540(2004)", "name": "Resolution 1540"}],
+   "watch": ["Will the 2027 Review Conference set up the science and technology mechanism?", "Will gene synthesis companies be required to screen orders?"]
+  },
+  {
+   "id": "space", "label": "Space and counterspace", "line": "Shared satellites that civilians and armed forces both depend on.",
+   "topics": [], "keywords": ["outer space", "space security", "space weapons", "anti-satellite", "ASAT", "counterspace", "satellite", "satellites", "PAROS", "space-based"],
+   "matters": ["Satellites carry communications, navigation, early warning and humanitarian work, so harm to one can reach many people.", "Many serve civilian and military users at once, which complicates targeting law.", "Jamming and close approaches are hard to attribute, so they can be misread."],
+   "rules": [
+    {"force": "Binding on parties", "text": "Outer Space Treaty (1967), Article IV: no weapons of mass destruction in orbit.", "url": "https://www.unoosa.org/", "name": "UNOOSA"},
+    {"force": "In progress", "text": "A UN working group on preventing an arms race in outer space runs from 2025 to 2028.", "url": "https://www.unoda.org/en/our-work/emerging-challenges/outer-space", "name": "UNODA"}],
+   "watch": ["Will states agree on rules for behaviour, for hardware, or for both?", "How are commercial constellations treated in armed conflict?"]
+  },
+  {
+   "id": "uncrewed", "label": "Drones and robotics", "line": "Reach that once needed an air force, at low cost.",
+   "topics": [], "keywords": ["uncrewed", "unmanned", "drone", "drones", "UAV", "UAVs", "UAS", "loitering munition", "loitering munitions", "robotics", "robotic", "drone swarm", "drone swarms"],
+   "matters": ["Low-cost drones give states and armed groups the means to strike at long range.", "Large numbers can overwhelm defences and the people supervising them.", "Commercial parts make transfers hard to trace."],
+   "rules": [
+    {"force": "Binding", "text": "International humanitarian law governs how drones are used, as it does any weapon.", "url": "https://ihl-databases.icrc.org/en/customary-ihl", "name": "Customary IHL study"},
+    {"force": "Binding on parties", "text": "Arms Trade Treaty (2013): risk assessment before exporting the weapons it covers.", "url": "https://thearmstradetreaty.org/", "name": "Arms Trade Treaty"},
+    {"force": "Political commitment", "text": "Missile Technology Control Regime: export guidelines for missiles and some drones."}],
+   "watch": ["Can export controls reach commercial components?", "How far will autonomy be added to drones already in use?"]
+  },
+  {
+   "id": "strike", "label": "Hypersonic and directed energy", "line": "Less warning time, and new ways to disable a target.",
+   "topics": [], "keywords": ["hypersonic", "hypersonics", "glide vehicle", "glide vehicles", "directed energy", "directed-energy", "laser weapon", "laser weapons", "high-power microwave"],
+   "matters": ["Speed and manoeuvre cut warning time and can hide whether a missile is nuclear or conventional.", "Lasers and microwaves could make air defence cheaper, and could also disable electronics or satellites."],
+   "rules": [
+    {"force": "Binding on parties", "text": "CCW Protocol IV (1995) bans laser weapons designed to cause permanent blindness.", "url": "https://ihl-databases.icrc.org/en/ihl-treaties", "name": "ICRC treaty database"},
+    {"force": "Gap", "text": "No treaty is dedicated to hypersonic weapons."}],
+   "watch": ["Will hypersonic systems be covered by any future strategic arms agreement?", "What effects on people and civilian electronics are being tested?"]
+  },
+  {
+   "id": "making", "label": "3D printing and chips", "line": "Weapons made from digital files, and a contest over semiconductors.",
+   "topics": [], "keywords": ["3D printing", "3D-printed", "3D printed", "additive manufacturing", "semiconductor", "semiconductors", "advanced chips", "AI chips", "advanced materials", "nanotechnology"],
+   "matters": ["Printed firearms and parts can avoid marking, tracing and export checks.", "Printing may shorten the route to parts for missiles and other sensitive items.", "Controls on advanced chips now shape who can build military AI."],
+   "rules": [
+    {"force": "Not binding", "text": "UN Programme of Action on small arms: its 2024 Review Conference created an expert group on polymer, modular and 3D-printed weapons.", "url": "https://unidir.org/mitigating-the-proliferation-of-3d-printed-small-arms-and-light-weapons/", "name": "UNIDIR on 3D-printed arms"},
+    {"force": "Political commitment", "text": "Wassenaar Arrangement: control lists for arms and dual-use goods.", "url": "https://www.wassenaar.org/", "name": "Wassenaar Arrangement"}],
+   "watch": ["Can tracing rules work for weapons with no serial number?", "Do chip controls slow proliferation or push states to build their own supply?"]
+  },
+  {
+   "id": "climate-tech", "label": "Climate intervention", "line": "Deliberate changes to the climate that cross borders.",
+   "topics": [], "keywords": ["geoengineering", "climate intervention", "solar radiation modification", "solar radiation management", "stratospheric aerosol", "marine cloud brightening", "climate engineering"],
+   "matters": ["Action by one state could change rainfall or harvests in another and lead to disputes.", "Unusual weather could be blamed on an intervention whether or not it was the cause."],
+   "rules": [
+    {"force": "Binding on parties", "text": "ENMOD Convention (1976) bans hostile environmental modification with widespread, long-lasting or severe effects.", "url": "https://ihl-databases.icrc.org/en/ihl-treaties", "name": "ICRC treaty database"},
+    {"force": "Gap", "text": "ENMOD does not regulate peaceful use, and there is no dedicated treaty on solar geoengineering."}],
+   "watch": ["Who decides whether and when an intervention may go ahead?", "How would a state prove it was harmed?"]
+  }
+ ]
+}

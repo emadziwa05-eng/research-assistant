@@ -6,8 +6,9 @@ import { house } from "./ai.js";
 import { run } from "./runner.js";
 import { wordFile } from "./markdown.js";
 import { AREAS, areaOf, picture } from "./art.js";
+import { horizonView } from "./horizon.js";
 
-export const tabs = [["brief", "Weekly brief"], ["updates", "All updates"], ["events", "Events"], ["sources", "Sources"]];
+export const tabs = [["brief", "Weekly brief"], ["updates", "All updates"], ["horizon", "Horizon scanning"], ["events", "Events"], ["sources", "Sources"]];
 export const GROUPS = { un: "United Nations and treaty bodies", institute: "Research and policy institutes", law: "Law and humanitarian affairs", papers: "New research papers", news: "Defence and technology news" };
 
 export async function topicNames() { return new Map((await load("topics.json")).map((t) => [t.id, t.label])); }
@@ -88,7 +89,8 @@ async function briefView([week]) {
 const PAGE = 40;
 async function updatesView([topic = ""]) {
   const [data, names] = await Promise.all([load("monitor.json"), topicNames()]);
-  const state = { topic: names.has(topic) || AREAS[topic] ? topic : "", group: "", text: "", shown: PAGE };
+  const [same] = Object.entries(AREAS).find(([, a]) => a.topics.length === 1 && a.topics[0] === topic) || []; // an area that is this topic
+  const state = { topic: same || (names.has(topic) || AREAS[topic] ? topic : ""), group: "", text: "", shown: PAGE };
   const list = h("div", {});
   const draw = () => {
     const found = data.items.filter((i) => (!state.topic || i.topics.some((t) => (AREAS[state.topic]?.topics || [state.topic]).includes(t))) && (!state.group || i.group === state.group) && (!state.text || `${i.title} ${i.summary} ${i.name}`.toLowerCase().includes(state.text)));
@@ -97,7 +99,10 @@ async function updatesView([topic = ""]) {
   };
   const set = (key) => (e) => { state[key] = key === "text" ? e.target.value.toLowerCase().trim() : e.target.value; state.shown = PAGE; draw(); };
   draw();
-  return [h("div", { class: "row fields" }, field("Topic", select([["", "All topics"], ...Object.entries(AREAS).map(([k, a]) => [k, a.label]), ...[...names].filter(([k]) => !AREAS[k])], state.topic, { onchange: set("topic") })), field("Type", select([["", "All types"], ...Object.entries(GROUPS)], "", { onchange: set("group") })), field("Search", h("input", { type: "search", oninput: debounce(set("text"), 150) }))), list];
+  const option = ([value, label]) => h("option", { value }, label);
+  const topics = h("select", { onchange: set("topic") }, option(["", "All topics"]), h("optgroup", { label: "Areas" }, Object.entries(AREAS).map(([k, a]) => option([k, a.label]))), h("optgroup", { label: "Topics" }, [...names].filter(([, label]) => !Object.values(AREAS).some((a) => a.label === label)).map(option)));
+  topics.value = state.topic;
+  return [h("div", { class: "row fields" }, field("Topic", topics), field("Type", select([["", "All types"], ...Object.entries(GROUPS)], "", { onchange: set("group") })), field("Search", h("input", { type: "search", oninput: debounce(set("text"), 150) }))), list];
 }
 
 // ---------- Events ----------
@@ -140,6 +145,8 @@ async function sourcesView() {
 }
 
 export async function view([tab = "brief", ...rest], refresh) {
-  const pages = { brief: briefView, updates: updatesView, events: eventsView, sources: sourcesView };
-  return { title: "Monitor", tab, image: tab === "updates" && AREAS[rest[0]]?.image, body: await (pages[tab] || briefView)(rest, refresh) };
+  const signals = async (path) => { const names = await topicNames(); return horizonView(path, (i) => story(i, names)); };
+  const pages = { brief: briefView, updates: updatesView, horizon: signals, events: eventsView, sources: sourcesView };
+  const area = tab === "updates" && (AREAS[rest[0]] || Object.values(AREAS).find((a) => a.topics.includes(rest[0])));
+  return { title: tab === "horizon" ? "Horizon scanning" : "Monitor", tab, image: tab === "horizon" ? "horizon" : area && area.image, line: tab === "horizon" && "Emerging technology and what it could mean for peace and security.", plain: tab === "horizon" && rest.length > 0, body: await (pages[tab] || briefView)(rest, refresh) };
 }

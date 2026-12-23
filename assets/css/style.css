@@ -89,13 +89,15 @@ main { flex: 1 0 auto; }
 .globe-caption .row { margin-top: .6rem; }
 @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 
-.tiles { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--deep); }
-.tiles a { position: relative; aspect-ratio: 4 / 3.1; overflow: hidden; color: var(--white); text-decoration: none; }
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--deep); }
+.tiles a { position: relative; aspect-ratio: 16 / 9; overflow: hidden; color: var(--white); text-decoration: none; }
 .tiles img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
-.tiles a:nth-child(1) img { object-position: 58% 50%; }
-.tiles a:nth-child(2) img { object-position: 66% 50%; }
-.tiles a:nth-child(3) img { object-position: 74% 50%; }
-.tiles a:nth-child(4) img { object-position: 68% 50%; }
+.tiles img[src*="ai-"] { object-position: 58% 50%; }
+.tiles img[src*="law"] { object-position: 66% 50%; }
+.tiles img[src*="space"] { object-position: 74% 50%; }
+.tiles img[src*="forces"] { object-position: 68% 50%; }
+.tiles img[src*="horizon"] { object-position: 78% 50%; }
+.tiles img[src*="peace"] { object-position: 52% 50%; }
 .tiles a:hover img { transform: scale(1.07); }
 .tiles a::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, #061226f0 0%, #0612268c 34%, #06122600 66%); }
 .tiles span { position: absolute; z-index: 1; inset: auto 1.2rem 1rem; color: #d5e3f3; font-size: .97rem; line-height: 1.3; }
@@ -252,6 +254,17 @@ details > summary { cursor: pointer; color: var(--bright); padding: .2rem 0; }
 .picklist { background: var(--white); border-radius: 6px; border: 1px solid var(--line); padding: .3rem 1rem; max-height: 30rem; overflow: auto; margin-top: .8rem; }
 .picklist .check { padding: .55rem 0; border-top: 1px solid var(--line); }
 .picklist .check:first-child { border: 0; }
+.techs { display: grid; grid-template-columns: repeat(auto-fill, minmax(17.5rem, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+.tech { display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--line); border-top: 4px solid var(--bright); border-radius: 6px; padding: 1.1rem 1.25rem; color: var(--ink); text-decoration: none; box-shadow: var(--lift); transition: box-shadow .25s, transform .25s; }
+.tech:hover { box-shadow: var(--high); transform: translateY(-2px); }
+.tech h3 { font-weight: normal; font-size: 1.35rem; color: var(--blue); }
+.tech p { margin: .35rem 0 0; }
+.tech .view { color: var(--blue); }
+.tech .count { margin-top: auto; padding-top: .8rem; color: var(--soft); font-size: .95rem; }
+.cols.after { margin-top: 1.6rem; }
+.rules { list-style: none; padding: 0; margin: 0; }
+.rules li { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: .3rem 1rem; padding: .7rem 0; border-top: 1px solid var(--line); }
+.rules strong { color: var(--blue); font-weight: normal; }
 .toolgrid { columns: 2; column-gap: 1.2rem; }
 .toolgrid .block { break-inside: avoid; background: var(--white); border: 1px solid var(--line); border-radius: 6px; padding: 1.2rem 1.3rem; margin-bottom: 1.2rem; }
 .toolgrid dl { margin: 0; }
@@ -334,7 +347,7 @@ thead th { background: var(--grey); color: var(--blue); }
   .byline img { width: 60px; height: 60px; }
   .globe { margin: -1rem auto -2.6rem; }
   .tiles { grid-template-columns: 1fr 1fr; }
-  .tiles a { aspect-ratio: 1 / 1; }
+  .tiles a { aspect-ratio: 1 / .92; }
   .tiles span { inset: auto .85rem .75rem; font-size: .92rem; }
   .tiles strong { font-size: 1.28rem; }
   .banner { height: 190px; }
@@ -351,6 +364,8 @@ thead th { background: var(--grey); color: var(--blue); }
   .pictured { grid-template-columns: minmax(0, 1fr); }
   .pictured > img { height: 165px; min-height: 0; }
   .toolgrid { columns: 1; }
+  .techs { grid-template-columns: minmax(0, 1fr); gap: .8rem; }
+  .rules li { grid-template-columns: minmax(0, 1fr); }
   .btn.tiny { padding: .38rem .7rem; }
   .shaded, .panel, aside > .block, .searchbar, .card { padding: 1.05rem; }
   .handoff > li { padding: 3.9rem 1.05rem 1.1rem; }

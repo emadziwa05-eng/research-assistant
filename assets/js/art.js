@@ -5,9 +5,11 @@ export const picture = (name, { sizes = "100vw", cls = "", alt = "", lazy = true
 
 export const AREAS = {
   ai: { label: "Artificial intelligence", image: "ai", topics: ["ai-military", "ai-governance", "cyber"] },
-  law: { label: "International law", image: "law", topics: ["law"] },
+  law: { label: "International law", image: "law", topics: ["ihl", "law"] },
   space: { label: "Space and missiles", image: "space", topics: ["space-missiles"] },
+  emerging: { label: "Emerging technologies", image: "horizon", topics: ["neurotech", "quantum", "sti"] },
   forces: { label: "Armed forces and arms", image: "forces", topics: ["conventional", "transfers", "dual-use"] },
   weapons: { label: "Nuclear, chemical and biological", image: "diplomacy", topics: ["nuclear", "cbw", "disarmament"] },
+  peace: { label: "Peacebuilding and climate", image: "peace", topics: ["peacebuilding", "climate"] },
 };
 export const areaOf = (item) => Object.values(AREAS).find((a) => a.topics.includes(item.topics?.[0])) || AREAS.weapons;

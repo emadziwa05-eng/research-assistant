@@ -5,6 +5,7 @@ import { eventList, upcoming } from "./monitor.js";
 import { globe } from "./globe.js";
 import { AREAS, areaOf, picture } from "./art.js";
 import { NAME } from "./about.js";
+import { scan, signalCount } from "./horizon.js";
 
 export const tabs = [];
 
@@ -33,7 +34,7 @@ export async function view(_, refresh) {
   const { name } = prefs();
   const hour = new Date().getHours();
   const hello = name ? `Good ${hour < 12 ? "morning" : hour < 18 ? "afternoon" : "evening"}, ${name}` : "Your desk today";
-  const [papers, cases, drafts, events, monitor] = await Promise.all([all("papers"), all("cases"), all("drafts"), upcoming().catch(() => []), load("monitor.json").catch(() => null)]);
+  const [papers, cases, drafts, events, monitor, signals] = await Promise.all([all("papers"), all("cases"), all("drafts"), upcoming().catch(() => []), load("monitor.json").catch(() => null), scan().then(({ list }) => signalCount(list)).catch(() => 0)]);
   const unread = papers.filter((p) => p.status === "unread").length;
   const recent = (monitor?.items || []).filter((i) => Date.now() - asDate(i.date) < 30 * 864e5);
   let news;
@@ -50,7 +51,10 @@ export async function view(_, refresh) {
         h("div", { class: "row" }, h("a", { class: "btn light", href: "#/monitor/brief" }, "Read this week’s brief"), h("a", { class: "btn ghost", href: "#/literature/search" }, "Search papers")),
         h("a", { class: "byline", href: "#/about" }, h("img", { src: "assets/img/portrait-small.webp", alt: "", width: 240, height: 240 }), h("span", {}, h("strong", {}, NAME), "International Law and Global Affairs Specialist"))),
       globe(events.slice(0, 10)))),
-    h("nav", { class: "tiles", "aria-label": "Topics" }, ["ai", "law", "space", "forces"].map((id) => { const n = recent.filter((i) => i.topics.some((t) => AREAS[id].topics.includes(t))).length; return h("a", { href: `#/monitor/updates/${id}` }, picture(AREAS[id].image, { sizes: "(max-width: 860px) 50vw, 25vw" }), h("span", {}, h("strong", {}, AREAS[id].label), n > 0 && `${plural(n, "update")} this month`)); })),
+    h("nav", { class: "tiles", "aria-label": "Topics" }, [
+      ...["ai", "law", "space", "forces", "peace"].map((id) => [`updates/${id}`, AREAS[id], recent.filter((i) => i.topics.some((t) => AREAS[id].topics.includes(t))).length, "update"]),
+      ["horizon", { image: "horizon", label: "Horizon scanning" }, signals, "signal"],
+    ].map(([to, { image, label }, n, what]) => h("a", { href: `#/monitor/${to}` }, picture(image, { sizes: "(max-width: 860px) 50vw, 34vw" }), h("span", {}, h("strong", {}, label), n > 0 && `${plural(n, what)} this month`)))),
     h("div", { class: "wrap" },
       h("div", { class: "cols" }, h("div", {}, news),
         h("aside", {}, h("section", { class: "block" }, h("h2", {}, hello), h("p", { class: "meta" }, day(new Date().toISOString(), { weekday: "long", day: "numeric", month: "long", year: "numeric" })),

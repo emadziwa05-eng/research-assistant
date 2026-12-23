@@ -22,13 +22,13 @@ async function show(keepPlace = false) {
   document.querySelectorAll("dialog[open]").forEach((d) => d.close());
   try {
     const module = await PAGES[page]();
-    const { title, tab, plain, wide, image: chosen, body } = await module.view(rest, () => show(true));
+    const { title, tab, plain, wide, image: chosen, line: said, body } = await module.view(rest, () => show(true));
     if (mine !== turn) return; // a newer page was opened while this one was loading
     document.querySelectorAll("[data-page]").forEach((a) => (a.dataset.page === page ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
     const tabs = module.tabs.length > 0 && h("nav", { class: "tabs", "aria-label": title }, h("div", {}, module.tabs.map(([id, label]) => h("a", { href: `#/${page}/${id}`, "aria-current": id === tab ? "page" : null }, label))));
     const [standard, line] = BANNERS[page] || [];
     const image = chosen || standard;
-    const top = image && h("header", { class: plain ? "banner slim" : "banner" }, picture(image, { lazy: false }), h("div", {}, plain ? h("p", { class: "banner-name" }, title) : h("h1", {}, title), !plain && h("p", {}, line)));
+    const top = image && h("header", { class: plain ? "banner slim" : "banner" }, picture(image, { lazy: false }), h("div", {}, plain ? h("p", { class: "banner-name" }, title) : h("h1", {}, title), !plain && h("p", {}, said || line)));
     const paint = () => {
       main.replaceChildren(...add(h("div", {}), [top, tabs, body && wide ? body : add(h("div", { class: "wrap" }), [!plain && !image && h("h1", {}, title), body])]).childNodes);
       main.querySelector(".tabs [aria-current]")?.scrollIntoView({ block: "nearest", inline: "center" });

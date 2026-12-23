@@ -69,6 +69,14 @@ def plain(text, limit=None):
     return text
 
 
+def tidy(summary, title):
+    """Drops a repeated title and the byline some sites put at the start of a summary."""
+    if summary.startswith(title):
+        summary = summary[len(title):].lstrip(" .:-–|")
+    summary = re.sub(r"^.{0,60}?\S*\.drupal\S*\s+(\d{1,2} \w+ \d{4}\s+)?", "", summary)
+    return plain(summary, SUMMARY_CHARS)
+
+
 def safe_link(url):
     url = (url or "").strip()
     return url if re.match(r"https?://[^\s<>\"']+$", url) else ""
@@ -119,6 +127,7 @@ def read_feed(url):
 
 
 def collect_source(source, topics):
+    time.sleep(source.get("wait", 0))  # keeps requests to the same server apart
     status = {"id": source["id"], "name": source["name"], "group": source["group"], "home": source["home"], "ok": False}
     errors, tried = [], []
 
@@ -156,7 +165,7 @@ def collect_source(source, topics):
         if when > NOW + dt.timedelta(days=1) or when < NOW - dt.timedelta(days=KEEP_DAYS):
             continue
         title = plain(entry.title, 260)
-        summary = plain(entry.get("summary"), SUMMARY_CHARS)
+        summary = tidy(plain(entry.get("summary")), title)
         tags = tag(f"{title} {summary}", topics)
         if not tags and not source["focused"]:
             continue
@@ -190,7 +199,7 @@ def score(item, peers, weights):
     value = weights.get(item["source"], 1) * 2
     if "ai-military" in tags:
         value += 4
-    if "ai-governance" in tags and tags & {"nuclear", "conventional", "cbw", "cyber", "law", "disarmament", "space-missiles", "dual-use"}:
+    if "ai-governance" in tags and tags & {"nuclear", "conventional", "cbw", "cyber", "ihl", "law", "disarmament", "space-missiles", "dual-use"}:
         value += 2
     value += min(len(tags - {"ai-governance"}), 3)
     others = {p["source"] for p in peers if p["source"] != item["source"] and same_story(item, p)}
@@ -251,6 +260,8 @@ def main():
     for _, found in results:
         for item in found:
             merged[item["id"]] = item
+    for item in merged.values():  # older items pick up topics added since they were collected
+        item["topics"] = tag(f"{item['title']} {item['summary']}", topics)
     items = sorted(merged.values(), key=lambda i: i["date"], reverse=True)
     save(DATA / "monitor.json", {"updated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "items": items})
 

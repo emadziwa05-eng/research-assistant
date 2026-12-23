@@ -4,7 +4,7 @@ A personal research platform for work on armament, disarmament and the governanc
 
 - **Literature**: search open research indexes, add papers from PDFs, DOIs, Zotero, Mendeley or EndNote, search inside every PDF at once, compare sources in a table, and write cited syntheses.
 - **OSINT**: log evidence, grade it, check it, and test it against competing explanations. Includes a search builder and a tool directory.
-- **Monitor**: a weekly brief built from public feeds, all recent updates, and upcoming events.
+- **Monitor**: a weekly brief built from public feeds, all recent updates by topic, horizon scanning of nine technologies, and upcoming events.
 - **Assistant**: prepares requests for the Claude app and saves the answers. With an optional API key, answers appear on the page.
 
 ## Where data lives
@@ -13,7 +13,7 @@ This repository is public. It holds only the site and the public news items the 
 
 ## How the monitor updates
 
-`.github/workflows/monitor.yml` runs `scripts/collect.py` every morning. It reads the feeds in `data/sources.json`, tags items with the keywords in `data/topics.json`, and writes the results to `data/`. To add a source, add an entry to `data/sources.json`. Events are kept by hand in `data/events.json`.
+`.github/workflows/monitor.yml` runs `scripts/collect.py` every morning. It reads the feeds in `data/sources.json`, tags items with the keywords in `data/topics.json`, and writes the results to `data/`. To add a source, add an entry to `data/sources.json`. Events are kept by hand in `data/events.json`. The notes behind Horizon scanning are in `data/horizon.json`; update its `checked` date whenever you check them.
 
 ## Run it locally
 
