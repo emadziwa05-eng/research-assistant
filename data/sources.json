@@ -420,6 +420,104 @@
    "focused": false
   },
   {
+   "id": "ifsh",
+   "name": "IFSH Hamburg",
+   "group": "institute",
+   "home": "https://www.ifsh.de/en/",
+   "page": {
+    "url": "https://www.ifsh.de/en/news-archive-all-news",
+    "item": "<a title=\"[^\"]*\" href=\"(?P<link>/en/news-detail/[^\"]+)\">\\s*<h3[^>]*>(?P<title>.*?)</h3>"
+   },
+   "weight": 2,
+   "focused": true
+  },
+  {
+   "id": "ipi",
+   "name": "International Peace Institute",
+   "group": "institute",
+   "home": "https://www.ipinst.org/",
+   "feeds": [
+    "https://www.ipinst.org/feed"
+   ],
+   "weight": 2,
+   "focused": true
+  },
+  {
+   "id": "globalobservatory",
+   "name": "IPI Global Observatory",
+   "group": "institute",
+   "home": "https://theglobalobservatory.org/",
+   "feeds": [
+    "https://theglobalobservatory.org/feed/"
+   ],
+   "weight": 2,
+   "focused": true
+  },
+  {
+   "id": "prio",
+   "name": "Peace Research Institute Oslo",
+   "group": "institute",
+   "home": "https://www.prio.org/",
+   "page": {
+    "url": "https://www.prio.org/news",
+    "item": "<a href=\"(?P<link>/news/\\d+)\">(?:(?!</a>).)*?class=\"date-time\">(?P<date>[^<]+)</p>(?:(?!</a>).)*?<h3[^>]*>(?P<title>.*?)</h3>\\s*(?:<p class=\"ingress\">(?P<summary>.*?)</p>)?"
+   },
+   "weight": 2,
+   "focused": true
+  },
+  {
+   "id": "berghof",
+   "name": "Berghof Foundation",
+   "group": "institute",
+   "home": "https://berghof-foundation.org/",
+   "page": {
+    "url": "https://berghof-foundation.org/news",
+    "item": "<h[34][^>]*>\\s*<span class=\"small\">(?:[^<|]*\\|)?\\s*(?P<date>[^<]+)</span>\\s*<a href=\"(?P<link>[^\"]+)\"[^>]*>(?P<title>.*?)</a>\\s*</h[34]>\\s*(?:<p>(?P<summary>.*?)</p>)?"
+   },
+   "weight": 2,
+   "focused": true,
+   "default": [
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "horizon2045",
+   "name": "Horizon 2045",
+   "group": "institute",
+   "home": "https://www.horizon2045.org/",
+   "feeds": [
+    "https://www.horizon2045.org/blog?format=rss"
+   ],
+   "weight": 2,
+   "focused": true
+  },
+  {
+   "id": "gesda",
+   "name": "GESDA",
+   "group": "institute",
+   "home": "https://www.gesda.global/",
+   "feeds": [
+    "https://www.gesda.global/feed/"
+   ],
+   "weight": 2,
+   "focused": true,
+   "default": [
+    "sti"
+   ]
+  },
+  {
+   "id": "uzh",
+   "name": "University of Zurich",
+   "group": "institute",
+   "home": "https://www.news.uzh.ch/en.html",
+   "feeds": [
+    "https://www.news.uzh.ch/uzhNewsFeeds/news/en/allnews"
+   ],
+   "weight": 1,
+   "focused": false,
+   "require": "peace|security|conflict|\\bwars?\\b|weapon|defen[cs]e|international law|human rights|geopoliti|diploma|disarm|quantum|neurotech|governance"
+  },
+  {
    "id": "arxiv",
    "name": "arXiv",
    "group": "papers",
@@ -429,6 +527,18 @@
    ],
    "weight": 1,
    "focused": false
+  },
+  {
+   "id": "arxiv-emerging",
+   "name": "arXiv: emerging technology",
+   "group": "papers",
+   "home": "https://arxiv.org/",
+   "feeds": [
+    "https://export.arxiv.org/api/query?search_query=%28abs%3Aquantum%20AND%20%28abs%3A%22national%20security%22%20OR%20abs%3Ageopolitical%20OR%20abs%3Awarfare%20OR%20abs%3Adisarmament%20OR%20abs%3Amilitary%29%29%20OR%20%28%28abs%3Aneurotechnology%20OR%20abs%3Aneurotechnologies%20OR%20abs%3A%22brain-computer%20interface%22%20OR%20abs%3A%22brain-computer%20interfaces%22%29%20AND%20%28abs%3Amilitary%20OR%20abs%3Agovernance%20OR%20abs%3A%22human%20rights%22%20OR%20abs%3Aregulation%29%29%20OR%20abs%3Abiosecurity&sortBy=submittedDate&sortOrder=descending&max_results=50"
+   ],
+   "weight": 1,
+   "focused": false,
+   "wait": 5
   }
  ]
 }

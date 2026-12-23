@@ -111,6 +111,9 @@
     {"name":"ICAN","url":"https://www.icanw.org/"},
     {"name":"IISS","url":"https://www.iiss.org/"},
     {"name":"CNAS","url":"https://www.cnas.org/"},
-    {"name":"NATO CCDCOE","url":"https://ccdcoe.org/"}
+    {"name":"NATO CCDCOE","url":"https://ccdcoe.org/"},
+    {"name":"GIPRI","url":"https://gipri.ch/"},
+    {"name":"Helsing (company newsroom)","url":"https://helsing.ai/newsroom"},
+    {"name":"Raincloud Defense (sign-in needed)","url":"https://raincloud.network/"}
   ]
 }

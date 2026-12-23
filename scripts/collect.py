@@ -30,6 +30,8 @@ KEEP_DAYS = 100
 MAX_BYTES = 6_000_000
 MAX_PER_SOURCE = 60
 SUMMARY_CHARS = 300
+ARTICLES_PER_RUN = 15
+MONTHS = {m: n for n, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
 GROUPS = ["un", "institute", "law", "papers", "news"]
 NOW = dt.datetime.now(dt.timezone.utc)
 
@@ -126,7 +128,42 @@ def read_feed(url):
     return [e for e in feedparser.parse(body).entries if e.get("title")]
 
 
-def collect_source(source, topics):
+def find_date(text):
+    """Reads '21 Dec 2026' or '2026-12-21'."""
+    if found := re.search(r"(20\d\d)-(\d\d)-(\d\d)", text or ""):
+        return tuple(map(int, found.groups())) + (12, 0, 0, 0, 0, 0)
+    if (found := re.search(r"(\d{1,2}) ([A-Za-z]{3})[a-z]* (20\d\d)", text or "")) and found[2].lower() in MONTHS:
+        return (int(found[3]), MONTHS[found[2].lower()], int(found[1]), 12, 0, 0, 0, 0, 0)
+    return None
+
+
+def read_page(page, known):
+    """Reads a news page that has no feed. `item` is a pattern with the groups link, title and, if shown, date and summary."""
+    body, final = fetch(page["url"], "text/html")
+    entries = []
+    for found in list(re.finditer(page["item"], body.decode("utf-8", "replace"), re.S))[:ARTICLES_PER_RUN]:
+        part = found.groupdict()
+        link = urllib.parse.urljoin(final, html.unescape(part["link"]))
+        entry = {"title": html.unescape(part["title"]), "link": link, "summary": part.get("summary") or "", "published_parsed": find_date(part.get("date"))}
+        if not entry["published_parsed"]:  # the list shows no date, so take it from the article
+            old = known.get(item_key(link))
+            if old:
+                entry.update(published_parsed=find_date(old["date"]), summary=old["summary"])
+            else:
+                time.sleep(1)
+                article = fetch(link, "text/html")[0].decode("utf-8", "replace")
+                stamp = re.search(r"datePublished\"[^>]{0,40}?content=\"([^\"]+)", article)
+                about = re.search(r"<meta[^>]+name=\"description\"[^>]+content=\"([^\"]+)", article) or re.search(r"itemprop=\"articleBody\"[^>]*>(.*?)</div>", article, re.S)
+                entry.update(published_parsed=find_date(stamp and stamp[1]), summary=about[1] if about else "")
+        entries.append(feedparser.FeedParserDict(entry))
+    return entries
+
+
+def topics_for(source, title, summary, topics):
+    return tag(f"{title} {summary}", topics) or source.get("default", [])
+
+
+def collect_source(source, topics, known):
     time.sleep(source.get("wait", 0))  # keeps requests to the same server apart
     status = {"id": source["id"], "name": source["name"], "group": source["group"], "home": source["home"], "ok": False}
     errors, tried = [], []
@@ -145,8 +182,15 @@ def collect_source(source, topics):
                 errors.append(reason(error))
         return None, []
 
-    url, entries = attempt(source["feeds"])
-    if not entries:
+    url, entries = attempt(source.get("feeds", []))
+    if not entries and source.get("page"):
+        try:
+            url, entries = source["page"]["url"], read_page(source["page"], known)
+            if not entries:
+                errors.append("no items found on the news page")
+        except Exception as error:
+            errors.append(f"news page: {reason(error)}")
+    elif not entries:
         try:
             url, entries = attempt(discover(source["home"]))
         except Exception as error:
@@ -166,7 +210,7 @@ def collect_source(source, topics):
             continue
         title = plain(entry.title, 260)
         summary = tidy(plain(entry.get("summary")), title)
-        tags = tag(f"{title} {summary}", topics)
+        tags = topics_for(source, title, summary, topics)
         if not tags and not source["focused"]:
             continue
         if source.get("require") and not re.search(source["require"], f"{title} {summary}", re.I):
@@ -245,8 +289,11 @@ def main():
     topics = compile_topics(load(DATA / "topics.json", None))
     weights = {s["id"]: s["weight"] for s in config["feeds"]}
 
+    sources = {s["id"]: s for s in config["feeds"]}
+    known = {i["id"]: i for i in load(DATA / "monitor.json", {}).get("items", [])}
+
     with futures.ThreadPoolExecutor(8) as pool:
-        results = list(pool.map(lambda s: collect_source(s, topics), config["feeds"]))
+        results = list(pool.map(lambda s: collect_source(s, topics, known), config["feeds"]))
 
     working = sum(status["ok"] for status, _ in results)
     if not working:
@@ -256,12 +303,12 @@ def main():
         return 1
 
     cutoff = (NOW - dt.timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
-    merged = {i["id"]: i for i in load(DATA / "monitor.json", {}).get("items", []) if i["date"][:10] >= cutoff and i["source"] in weights}
+    merged = {key: i for key, i in known.items() if i["date"][:10] >= cutoff and i["source"] in weights}
     for _, found in results:
         for item in found:
             merged[item["id"]] = item
     for item in merged.values():  # older items pick up topics added since they were collected
-        item["topics"] = tag(f"{item['title']} {item['summary']}", topics)
+        item["topics"] = topics_for(sources[item["source"]], item["title"], item["summary"], topics)
     items = sorted(merged.values(), key=lambda i: i["date"], reverse=True)
     save(DATA / "monitor.json", {"updated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "items": items})
 
