@@ -1,6 +1,418 @@
 {
- "updated": "2026-12-24T05:08:23Z",
+ "updated": "2026-12-24T13:18:48Z",
  "items": [
+  {
+   "id": "5cb85511660817dd",
+   "title": "STARK to open electronic warfare centre in Germany",
+   "link": "https://ukdefencejournal.org.uk/stark-to-open-electronic-warfare-centre-in-germany/",
+   "date": "2026-12-24T13:00:36Z",
+   "summary": "German drone maker STARK has gone public with its electronic warfare work and will open a €14m development centre in Germany with 100 specialists by the end of 2027. The post STARK to open electronic warfare centre in Germany first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "15ab09d94e8a690d",
+   "title": "Poland buys Vector reconnaissance drones used in Ukraine",
+   "link": "https://ukdefencejournal.org.uk/poland-buys-vector-reconnaissance-drones-used-in-ukraine/",
+   "date": "2026-12-24T12:00:24Z",
+   "summary": "Poland has bought Quantum Systems' Vector AI reconnaissance drones after trials, the German firm's first sale into the Polish market, for use including border surveillance. The post Poland buys Vector reconnaissance drones used in Ukraine first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "quantum",
+    "ai-governance",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "52caab5205536eec",
+   "title": "Finnish F/A-18s Shoot Down Unidentified Aerial Threat Over Finland",
+   "link": "https://www.realcleardefense.com/europe/links/finnish-fa-18s-shoot-down-unidentified-aerial-threat-over-finland-2026-12-24",
+   "date": "2026-12-24T11:10:09Z",
+   "summary": "Aviationist The Finnish Air Force intercepted an unidentified aerial target, assessed as likely to be an unmanned aerial vehicle (UAV), that violated the country’s airspace.",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "3d6db202f473ee63",
+   "title": "British Kraken Technology Group Opening Manufacturing Facility in Florida",
+   "link": "https://www.realcleardefense.com/military-technology/links/british-kraken-technology-group-opening-manufacturing-facility-in-florida-2026-12-24",
+   "date": "2026-12-24T11:10:09Z",
+   "summary": "WE Kraken, a British sea drone company, announced the opening of its first U.S.-based manufacturing facility.",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "4094b16ba2fc60d0",
+   "title": "USS Mustin Fires New 30mm Gun to Counter Drones and Attack Boats",
+   "link": "https://www.realcleardefense.com/us-navy/links/uss-mustin-fires-new-30mm-gun-to-counter-drones-and-attack-boats-2026-12-24",
+   "date": "2026-12-24T11:09:09Z",
+   "summary": "GDN The U.S. Navy has confirmed that Arleigh Burke-class guided-missile destroyer USS Mustin completed the first operational live-fire exercises of the Mk 38 Mod 4 30mm weapon system aboard a...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "4161753d687cbe61",
+   "title": "The U.S. Military's Counter-Drone Handbook",
+   "link": "https://www.realcleardefense.com/pentagon/links/the-us-militarys-counter-drone-handbook-2026-12-24",
+   "date": "2026-12-24T11:09:08Z",
+   "summary": "Daniel Terrill, Defense News It “captures lessons emerging from across the force, and provides a common foundation from which organizations can develop solutions appropriate to their mission”",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c72d85b7736c133b",
+   "title": "Rocket Lab to launch Lockheed missile defence test",
+   "link": "https://ukdefencejournal.org.uk/rocket-lab-to-launch-lockheed-missile-defence-test/",
+   "date": "2026-12-24T10:00:07Z",
+   "summary": "Rocket Lab will launch a Lockheed Martin exo-atmospheric missile defence demonstration on a HASTE rocket from Wallops Island in February, gathering flight data for future defences. The post Rocket Lab to launch Lockheed missile defence test first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "7ffb86619df6f3f5",
+   "title": "Italy Denies Plans to Send 12 Eurofighter Jets to Ukraine",
+   "link": "https://thedefensepost.com/2026/12/24/italy-denies-eurofighter-plan-ukraine/",
+   "date": "2026-12-24T09:57:53Z",
+   "summary": "Italy has dismissed reports that its latest military aid package for Ukraine includes 12 Eurofighter Typhoon combat aircraft.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c7f9d7cac9d6cc51",
+   "title": "Finland Shoots Down Suspected Drone That Crossed Its Eastern Border",
+   "link": "https://thedefensepost.com/2026/12/24/finland-shoots-down-drone/",
+   "date": "2026-12-24T09:54:30Z",
+   "summary": "Finland has shot down a suspected unmanned aircraft that crossed its eastern border, the defense minister said, marking a rare use of force against an aerial intruder over the NATO member.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "law",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "9236dd4f51d15cb9",
+   "title": "Ukraine Expects Two Polish MiG-29 Jets Early Next Year, Envoy Says",
+   "link": "https://thedefensepost.com/2026/12/24/ukraine-polish-mig-29-jets/",
+   "date": "2026-12-24T09:54:14Z",
+   "summary": "Ukraine's ambassador to Poland has told Ukrinform that two Polish MiG-29 fighter jets are likely to be handed over early next year, as Warsaw prepares a new military aid package focused on air defense.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c9fa88540c218c63",
+   "title": "Kyiv Seeks Foreign Partners, Private Capital to Expand Defense Production in 2027",
+   "link": "https://thedefensepost.com/2026/12/24/ukraine-capital-defense-production/",
+   "date": "2026-12-24T09:45:40Z",
+   "summary": "Ukraine is seeking to attract more private capital, expand joint weapons manufacturing with foreign partners, and move production into protected facilities as part of its 2027 defense industrial strategy.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "61d7a0b7b2c57211",
+   "title": "US Air Force Revives Bomb Squadron to Train B-21 Raider Crews",
+   "link": "https://thedefensepost.com/2026/12/24/us-bomb-squadron-b-21/",
+   "date": "2026-12-24T09:43:34Z",
+   "summary": "The US Air Force has reactivated the 394th Bomb Squadron at Ellsworth Air Force Base in South Dakota to train crews for its B-21 Raider stealth bomber.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "644fb260138a93a4",
+   "title": "3D-Printed Concrete Barracks Survives Close-Range Blast in US Air Force Test",
+   "link": "https://thedefensepost.com/2026/12/24/us-air-force-3d-printed-barracks/",
+   "date": "2026-12-24T09:43:22Z",
+   "summary": "A barracks squeezed out of a 3D printer has survived a large explosion set off just a few feet away.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "sti"
+   ]
+  },
+  {
+   "id": "329f3c4f0a37b0c0",
+   "title": "Powerus Delivers 1,600 Military Drones in First Asia-Pacific Order",
+   "link": "https://thedefensepost.com/2026/12/24/powerus-asia-pacific-drone-delivery/",
+   "date": "2026-12-24T09:42:59Z",
+   "summary": "Powerus has delivered 1,600 small drones to an Asia-Pacific defense customer in its first order from the region.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ec7384af8d6aa664",
+   "title": "48-Hour Russia-Ukraine Christmas Truce Takes Effect",
+   "link": "https://thedefensepost.com/2026/12/24/russia-ukraine-christmas-truce/",
+   "date": "2026-12-24T09:41:46Z",
+   "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has taken effect, the first of three holiday pauses, according to a schedule published by a Ukrainian negotiator.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "fd594eb329b393a7",
+   "title": "Ireland Negotiating Purchase of 144 French Armored Vehicles: Report",
+   "link": "https://thedefensepost.com/2026/12/24/ireland-french-armored-vehicles/",
+   "date": "2026-12-24T09:40:49Z",
+   "summary": "Ireland has entered price talks with France for its first order of French armored vehicles and howitzers, with a contract expected around mid-2027, French newspaper La Tribune reported.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "712b3be0807cfd9f",
+   "title": "Malaysia Nears Full Refund From Kongsberg Over Canceled Missile Deal",
+   "link": "https://thedefensepost.com/2026/12/24/malaysia-refund-kongsberg-missile/",
+   "date": "2026-12-24T09:40:34Z",
+   "summary": "Malaysia has moved close to recovering the full amount it paid Norway's Kongsberg for Naval Strike Missiles that Oslo blocked, its outgoing defense minister said, Bernama reported.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "249677cc144a4d47",
+   "title": "Iraq Says Counter-Drone System Passed Detection and Shoot-Down Trials",
+   "link": "https://thedefensepost.com/2026/12/24/iraq-counter-drone-system-trials/",
+   "date": "2026-12-24T09:40:21Z",
+   "summary": "Iraq has tested a counter-drone system that detected, intercepted, and shot down drones, the country’s military industries commission said, as Baghdad tries to rebuild air defenses strained by repeated drone attacks.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "5cd0a294206bc996",
+   "title": "US Deploys Altana AI to Map Military Supply Chain Weak Points",
+   "link": "https://thedefensepost.com/2026/12/24/us-darpa-altana-supply-chain/",
+   "date": "2026-12-24T09:40:15Z",
+   "summary": "The Defense Advanced Research Projects Agency (DARPA) is deploying an artificial intelligence platform to map the US military’s supply chain down to the factory level and spot weak points early.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "ai-governance",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "15264223d7f8bfd4",
+   "title": "Houthis Claim Strikes on Saudi Refineries, Riyadh Power Station",
+   "link": "https://thedefensepost.com/2026/12/24/houthis-strikes-saudi-refineries/",
+   "date": "2026-12-24T09:40:01Z",
+   "summary": "Yemen's Houthis have claimed attacks on two Saudi refineries and a power station in Riyadh, while Saudi Arabia said it intercepted a Houthi ballistic missile and drones.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "fa1714fe9df6b4c3",
+   "title": "Work Advances on Italy’s Second FREMM EVO Frigate at Riva Trigoso",
+   "link": "https://thedefensepost.com/2026/12/24/italy-fremm-evo-frigate/",
+   "date": "2026-12-24T09:38:35Z",
+   "summary": "Fincantieri has laid the keel of the second of two FREMM EVO frigates for the Italian Navy, an upgraded version of the multi-mission warship with new radars and anti-drone defenses.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "12cbc26a24a41a33",
+   "title": "Turkey Receives Two More Kizilelma Fighter Drones, Taking Fleet to Five",
+   "link": "https://thedefensepost.com/2026/12/24/turkey-kizilelma-fighter-drones/",
+   "date": "2026-12-24T09:38:03Z",
+   "summary": "Turkey has received two more Bayraktar Kizilelma uncrewed fighter jets from drone maker Baykar, bringing the number of the jet-powered combat drones in its inventory to five, state-run Anadolu Agency reported.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "b100b5cc54e93dbb",
+   "title": "Shield signs Dutch industrial deal on drones",
+   "link": "https://ukdefencejournal.org.uk/shield-signs-dutch-industrial-deal-on-drones/",
+   "date": "2026-12-24T09:00:59Z",
+   "summary": "Shield has signed its first formal industrial participation agreement with the Netherlands, sourcing V-BAT parts locally and starting X-BAT research with Dutch institutes. The post Shield signs Dutch industrial deal on drones first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "85b2a19336416c3c",
+   "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
+   "link": "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/",
+   "date": "2026-12-24T09:00:45Z",
+   "summary": "As currently configured, the U.S. military would waste a $12 million dollar interceptor once the North American Aerospace Defense Command’s Santa Tracker configured Saint Nick was inbound with twelve reindeer showering one-way attack drones across the night sky.The reality of modern war is that…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "9bafe4b24b9dbdb5",
+   "title": "UK won’t say where Lakenheath drones came from",
+   "link": "https://ukdefencejournal.org.uk/uk-wont-say-where-lakenheath-drones-came-from/",
+   "date": "2026-12-24T08:00:32Z",
+   "summary": "The MoD will not say where the drones reportedly seen over RAF Lakenheath came from or why they were not tracked or brought down, citing ongoing investigations. The post UK won’t say where Lakenheath drones came from first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "1933bd8cc77b41c4",
+   "title": "Estonia receives last of 36 South Korean K9 howitzers",
+   "link": "https://defence-blog.com/estonia-receives-last-of-36-south-korean-k9-howitzers/",
+   "date": "2026-12-24T07:47:26Z",
+   "summary": "Estonia, a NATO country of about 1.4 million people that borders Russia, now has all 60 self-propelled howitzers it has ordered from South Korea and France, after the last K9 guns arrived this week, officials said. “Estonia is ending the year with a little more thunder,” Foreign Minister Margus…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "f20f2e7927946423",
+   "title": "U.S. company Neros sends drone-hunting Bandit to Ukraine",
+   "link": "https://defence-blog.com/u-s-company-neros-sends-drone-hunting-bandit-to-ukraine/",
+   "date": "2026-12-24T07:44:23Z",
+   "summary": "American drone maker Neros Technologies said Wednesday that it has started shipping Bandit, a drone built to hunt down other drones, to Ukraine and to U.S. forces, less than nine months after it began designing the aircraft from scratch. The California company announced the deliveries in a post on…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "85c37a52bb487fd9",
+   "title": "U.S. Navy reaches 201 successful Trident II missile launches",
+   "link": "https://defence-blog.com/u-s-navy-reaches-201-successful-trident-ii-missile-launches/",
+   "date": "2026-12-24T07:38:54Z",
+   "summary": "The U.S. Navy has passed 200 successful launches of its Trident II D5, the nuclear missile carried by American ballistic missile submarines, after a series of test flights off the coast of California this month. The unarmed missiles were fired into the Pacific from an Ohio-class submarine and…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "nuclear",
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "a136c5ad917dd944",
+   "title": "SpaceX faces questions over critical national security role",
+   "link": "https://defence-blog.com/spacex-faces-questions-over-critical-national-security-role/",
+   "date": "2026-12-24T07:34:48Z",
+   "summary": "A U.S. congressman says SpaceX knew Ukraine was using Starlink to control drones for more than three years before the company slowed the satellite service in October, and he wants Congress to hold it accountable. Representative Sam Liccardo, a California Democrat, made the accusation in a post on X…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "43f416b164ca678f",
+   "title": "Bangladesh signs deal to buy 20 Chinese J-10CE fighter jets",
+   "link": "https://defence-blog.com/bangladesh-signs-deal-to-buy-20-chinese-j-10ce-fighter-jets/",
+   "date": "2026-12-24T07:29:49Z",
+   "summary": "Bangladesh signed an agreement with China on Thursday to buy 20 J-10CE fighter jets, a purchase that could cost more than $2 billion and would give the country’s air force its first new fighter type in decades that can both control the skies and strike ground targets. The contract was signed at air…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d48a7ef8cf9aa1b0",
+   "title": "Germany orders missile warning satellites from Airbus",
+   "link": "https://ukdefencejournal.org.uk/germany-orders-missile-warning-satellites-from-airbus/",
+   "date": "2026-12-24T07:00:22Z",
+   "summary": "Germany has awarded Airbus Defence and Space a contract for two geostationary infrared early-warning satellites to detect ballistic missile launches, giving Europe its first sovereign space-based missile detection capability. The post Germany orders missile warning satellites from Airbus first…",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
   {
    "id": "488cf663b31a84c8",
    "title": "Old Photo Of The Day: WA020 From Soviet D-30 to PLA Artillery Family: Copy Once, Modify Often, Produce at Scale",
@@ -637,6 +1049,21 @@
    "topics": [
     "ai-governance",
     "nuclear"
+   ]
+  },
+  {
+   "id": "f479b66ea5ea7abf",
+   "title": "Post-hoc detection of AI-generated proteins from sequence alone",
+   "link": "https://arxiv.org/abs/2612.38435v1",
+   "date": "2026-12-23T06:46:41Z",
+   "summary": "Artificial intelligence tools for de novo protein design are revolutionizing biology. As generation of proteins with diverse functions continues to advance, dual-use concerns of this technology for bypassing biosecurity screening become increasingly relevant. These concerns motivate methods for…",
+   "source": "arxiv-emerging",
+   "name": "arXiv: emerging technology",
+   "group": "papers",
+   "topics": [
+    "ai-governance",
+    "cbw",
+    "dual-use"
    ]
   },
   {
@@ -2053,6 +2480,20 @@
    "group": "institute",
    "topics": [
     "ai-governance"
+   ]
+  },
+  {
+   "id": "760ee86a55d10187",
+   "title": "The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips",
+   "link": "https://cset.georgetown.edu/article/the-chinese-military-has-developed-an-insatiable-appetite-for-nvidia-chips/",
+   "date": "2026-12-15T22:00:00Z",
+   "summary": "CSET’s Sam Bresnick and Max Hatfield were featured in an article published by The Wall Street Journal. The article examines China’s military efforts to acquire advanced Nvidia AI chips despite U.S. export controls, highlighting CSET’s research on the Chinese military’s demand for American…",
+   "source": "cset",
+   "name": "CSET Georgetown",
+   "group": "institute",
+   "topics": [
+    "ai-governance",
+    "dual-use"
    ]
   },
   {

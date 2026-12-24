@@ -2,15 +2,15 @@
  "id": "2026-W51",
  "start": "2026-12-14",
  "end": "2026-12-20",
- "updated": "2026-12-24T05:08:23Z",
- "total": 95,
+ "updated": "2026-12-24T13:18:48Z",
+ "total": 96,
  "sources": 33,
  "topics": {
   "defence-tech": 12,
   "peacebuilding": 15,
-  "dual-use": 9,
+  "dual-use": 10,
   "ihl": 6,
-  "ai-governance": 21,
+  "ai-governance": 22,
   "sti": 11,
   "space-missiles": 8,
   "law": 13,
@@ -401,6 +401,20 @@
     ]
    },
    {
+    "id": "760ee86a55d10187",
+    "title": "The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips",
+    "link": "https://cset.georgetown.edu/article/the-chinese-military-has-developed-an-insatiable-appetite-for-nvidia-chips/",
+    "date": "2026-12-15T22:00:00Z",
+    "summary": "CSET’s Sam Bresnick and Max Hatfield were featured in an article published by The Wall Street Journal. The article examines China’s military efforts to acquire advanced Nvidia AI chips despite U.S. export controls, highlighting CSET’s research on the Chinese military’s demand for American…",
+    "source": "cset",
+    "name": "CSET Georgetown",
+    "group": "institute",
+    "topics": [
+     "ai-governance",
+     "dual-use"
+    ]
+   },
+   {
     "id": "935031afcf1d5461",
     "title": "When Peacekeepers Leave: Protection, Displacement and the Transition in South Kivu",
     "link": "https://www.sipri.org/publications/2026/sipri-policy-briefs/when-peacekeepers-leave-protection-displacement-and-transition-south-kivu",
@@ -426,20 +440,6 @@
      "dual-use",
      "space-missiles",
      "disarmament"
-    ]
-   },
-   {
-    "id": "a4f83b6083320069",
-    "title": "Biosecurity starts with prevention",
-    "link": "https://nonproliferation.eu/biosecurity-starts-with-prevention/",
-    "date": "2026-12-17T13:24:22Z",
-    "summary": "Expert commentary | 10 December 2026 Authors Michael Froneberg. Overview 10th December 2026 Biosecurity starts with prevention As advances in biotechnology create new opportunities and security risks, how should governments rethink their approach to biosecurity? Prevention is rarely given political…",
-    "source": "eunpdc",
-    "name": "EU Non-Proliferation and Disarmament Consortium",
-    "group": "institute",
-    "topics": [
-     "cbw",
-     "sti"
     ]
    }
   ],
