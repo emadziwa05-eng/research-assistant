@@ -1,9 +1,35 @@
 {
- "updated": "2026-12-23T21:05:52Z",
+ "updated": "2026-12-24T05:08:23Z",
  "items": [
   {
+   "id": "488cf663b31a84c8",
+   "title": "Old Photo Of The Day: WA020 From Soviet D-30 to PLA Artillery Family: Copy Once, Modify Often, Produce at Scale",
+   "link": "https://china-defense.blogspot.com/2026/12/old-photo-of-day-wa020-from-soviet-d-30.html",
+   "date": "2026-12-24T04:23:56Z",
+   "summary": "a { text-decoration: none; color: #464feb; }tr th, tr td { border: 1px solid #e6e6e6; }tr th { background-color: #f5f5f5; }The photograph is a great starting point for a familiar China Defense Blog theme: the PLA's habit of taking a proven foreign design, making it its own, and then finding…",
+   "source": "chinadefense",
+   "name": "China Defense Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "72e86bd6f845d376",
+   "title": "Anti-drone zones cover over a hundred more defence sites",
+   "link": "https://ukdefencejournal.org.uk/anti-drone-zones-cover-over-a-hundred-more-defence-sites/",
+   "date": "2026-12-24T00:01:32Z",
+   "summary": "Restricted airspace now covers 155 more UK defence sites, and personnel guarding them can destroy intruding drones without calling police, under new Armed Forces Act powers. The post Anti-drone zones cover over a hundred more defence sites first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
    "id": "a9ceb8b1761e2721",
-   "title": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
+   "title": "SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations",
    "link": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
    "date": "2026-12-23T20:42:43Z",
    "summary": "For the first time, SpaceX addressed issues surrounding alleged slowing of satellite capabilities in Ukraine in October.",
@@ -6444,19 +6470,6 @@
    "link": "https://arxiv.org/abs/2611.28016v1",
    "date": "2026-09-15T05:30:07Z",
    "summary": "The discussion surrounding artificial intelligence (AI) is primarily influenced by Western viewpoints, often neglecting the cultural, regional, and socio-political factors that affect global perceptions of AI. This study examines how these factors shape AI apprehension in various regions, including…",
-   "source": "arxiv",
-   "name": "arXiv",
-   "group": "papers",
-   "topics": [
-    "ai-governance"
-   ]
-  },
-  {
-   "id": "590526dc6063171d",
-   "title": "Mapping U.S. Federal AI Governance Against Sector Vulnerability",
-   "link": "https://arxiv.org/abs/2609.16260v1",
-   "date": "2026-09-14T19:23:46Z",
-   "summary": "Artificial intelligence (AI) poses different levels of risk across sectors, but are these differences reflected in U.S. federal AI governance? To help answer this question, we assess 684 federal AI governance documents for their coverage of 14 sectors and 24 AI risks. We measure coverage as breadth…",
    "source": "arxiv",
    "name": "arXiv",
    "group": "papers",
