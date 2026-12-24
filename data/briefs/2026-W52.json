@@ -2,23 +2,23 @@
  "id": "2026-W52",
  "start": "2026-12-21",
  "end": "2026-12-27",
- "updated": "2026-12-24T13:18:48Z",
- "total": 116,
+ "updated": "2026-12-24T20:55:47Z",
+ "total": 121,
  "sources": 24,
  "topics": {
-  "defence-tech": 76,
+  "defence-tech": 80,
+  "nuclear": 9,
+  "conventional": 6,
   "quantum": 1,
   "ai-governance": 9,
   "space-missiles": 20,
   "law": 5,
   "sti": 4,
   "peacebuilding": 6,
-  "nuclear": 8,
   "dual-use": 4,
   "disarmament": 4,
   "transfers": 3,
   "cbw": 3,
-  "conventional": 5,
   "neurotech": 1,
   "ihl": 2,
   "ai-military": 1
@@ -487,6 +487,33 @@
     ]
    },
    {
+    "id": "04a5020339924d78",
+    "title": "American nuke sub back at sea after Scotland pit stop",
+    "link": "https://ukdefencejournal.org.uk/american-nuke-sub-back-at-sea-after-scotland-pit-stop/",
+    "date": "2026-12-24T16:21:52Z",
+    "summary": "The American nuclear-powered attack submarine USS Delaware has left HM Naval Base Clyde at Faslane after a scheduled stop for maintenance and supplies, according to the US Navy. The Virginia-class boat departed on 22 December. Its crew carried out routine maintenance and took on stores while…",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "nuclear",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "2567ea8edb01c0c4",
+    "title": "UK declines to comment on Estonian landmine plans",
+    "link": "https://ukdefencejournal.org.uk/uk-declines-to-comment-on-estonian-landmine-plans/",
+    "date": "2026-12-24T16:00:09Z",
+    "summary": "The MoD will not comment on whether Estonia plans to use landmines to defend its territory alongside British troops, restating UK commitment to the Ottawa treaty. The post UK declines to comment on Estonian landmine plans first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "conventional"
+    ]
+   },
+   {
     "id": "15ab09d94e8a690d",
     "title": "Poland buys Vector reconnaissance drones used in Ukraine",
     "link": "https://ukdefencejournal.org.uk/poland-buys-vector-reconnaissance-drones-used-in-ukraine/",
@@ -499,33 +526,6 @@
      "quantum",
      "ai-governance",
      "defence-tech"
-    ]
-   },
-   {
-    "id": "4094b16ba2fc60d0",
-    "title": "USS Mustin Fires New 30mm Gun to Counter Drones and Attack Boats",
-    "link": "https://www.realcleardefense.com/us-navy/links/uss-mustin-fires-new-30mm-gun-to-counter-drones-and-attack-boats-2026-12-24",
-    "date": "2026-12-24T11:09:09Z",
-    "summary": "GDN The U.S. Navy has confirmed that Arleigh Burke-class guided-missile destroyer USS Mustin completed the first operational live-fire exercises of the Mk 38 Mod 4 30mm weapon system aboard a...",
-    "source": "realcleardefense",
-    "name": "RealClearDefense",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "c72d85b7736c133b",
-    "title": "Rocket Lab to launch Lockheed missile defence test",
-    "link": "https://ukdefencejournal.org.uk/rocket-lab-to-launch-lockheed-missile-defence-test/",
-    "date": "2026-12-24T10:00:07Z",
-    "summary": "Rocket Lab will launch a Lockheed Martin exo-atmospheric missile defence demonstration on a HASTE rocket from Wallops Island in February, gathering flight data for future defences. The post Rocket Lab to launch Lockheed missile defence test first appeared on UK Defence Journal .",
-    "source": "ukdj",
-    "name": "UK Defence Journal",
-    "group": "news",
-    "topics": [
-     "space-missiles"
     ]
    }
   ]

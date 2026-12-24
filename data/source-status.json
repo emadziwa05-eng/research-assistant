@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T13:18:48Z",
+ "checked": "2026-12-24T20:55:47Z",
  "feeds": [
   {
    "id": "sipri",
@@ -104,10 +104,8 @@
    "name": "Lawfare",
    "group": "law",
    "home": "https://www.lawfaremedia.org/",
-   "ok": true,
-   "feed": "https://www.lawfaremedia.org/feeds/articles",
-   "found": 2,
-   "relevant": 1
+   "ok": false,
+   "error": "no items in feed; home page: HTTP 403"
   },
   {
    "id": "aca",
@@ -247,7 +245,7 @@
    "ok": true,
    "feed": "https://breakingdefense.com/feed/",
    "found": 30,
-   "relevant": 15
+   "relevant": 13
   },
   {
    "id": "38north",
@@ -517,7 +515,7 @@
    "ok": true,
    "feed": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22autonomous%20weapons%22%20OR%20abs%3A%22autonomous%20weapon%20systems%22%20OR%20abs%3A%22military%20AI%22%20OR%20abs%3A%22military%20artificial%20intelligence%22%20OR%20abs%3A%22nuclear%20command%22%20OR%20abs%3A%22AI%20arms%20race%22%29%20OR%20%28cat%3Acs.CY%20AND%20%28abs%3A%22AI%20governance%22%20OR%20abs%3A%22international%20security%22%20OR%20abs%3A%22dual-use%22%20OR%20abs%3A%22compute%20governance%22%29%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
    "found": 60,
-   "relevant": 38
+   "relevant": 37
   },
   {
    "id": "arxiv-emerging",
