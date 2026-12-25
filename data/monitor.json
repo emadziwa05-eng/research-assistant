@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-24T20:55:47Z",
+ "updated": "2026-12-25T05:11:05Z",
  "items": [
+  {
+   "id": "4b690f73d97fbbeb",
+   "title": "Canada buys hundreds of FPV drones for Army testing",
+   "link": "https://ukdefencejournal.org.uk/canada-buys-hundreds-of-fpv-drones-for-army-testing/",
+   "date": "2026-12-24T22:00:44Z",
+   "summary": "Canada has bought 840 Canadian-made FPV drones from Fredericton firm AVSS for C$7.6m, its largest drone purchase for military testing, along with a drone mothership concept. The post Canada buys hundreds of FPV drones for Army testing first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
   {
    "id": "0ecf69f66cfecd00",
    "title": "Culdrose to help train Norway’s new Merlin crews",
@@ -506,6 +519,19 @@
    ]
   },
   {
+   "id": "8171433b2fb2c2d7",
+   "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
+   "link": "https://press.un.org/en/2026/db261223.doc.htm",
+   "date": "2026-12-23T20:47:42Z",
+   "summary": "In Afghanistan, the United Nations Assistance Mission there (UNAMA) confirmed that a 23 December air strike in Paktika Province killed at least 8 civilians and injured 19 others, including children. The Mission urged the parties to protect civilians, de-escalate and pursue a durable ceasefire.",
+   "source": "un-press",
+   "name": "UN Press",
+   "group": "un",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
    "id": "a9ceb8b1761e2721",
    "title": "SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations",
    "link": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
@@ -652,7 +678,7 @@
   },
   {
    "id": "8d19c782e005ffe4",
-   "title": "Security Council Extends African Union Support and Stabilization Mission in Somalia For One Year, Unanimously Adopting Resolution 2847 (2026)",
+   "title": "Security Council Extends African Union Support and Stabilization Mission in Somalia for One Year, Unanimously Adopting Resolution 2847 (2026)",
    "link": "https://press.un.org/en/2026/sc16556.doc.htm",
    "date": "2026-12-23T17:49:23Z",
    "summary": "The Security Council today extended mandate of the African Union Support and Stabilization Mission in Somalia (AUSSOM) for another year as it called for sustained international support to help Somalia combat Al-Shabaab and gradually assume full responsibility for its security.",
@@ -6956,32 +6982,6 @@
    "group": "law",
    "topics": [
     "law"
-   ]
-  },
-  {
-   "id": "acc692126e25dcc6",
-   "title": "A Qualitative Study of Ethical Practices in Production Machine Learning Systems",
-   "link": "https://arxiv.org/abs/2612.17391v1",
-   "date": "2026-09-15T18:14:50Z",
-   "summary": "Machine learning systems are frequently deployed for high-risk use cases, from evaluating loan applications to predicting recidivism. The ethical issues surrounding the research and development of machine learning algorithms are well-documented. However, far less is known about how these issues are…",
-   "source": "arxiv",
-   "name": "arXiv",
-   "group": "papers",
-   "topics": [
-    "ai-governance"
-   ]
-  },
-  {
-   "id": "a84b5617c803a9ec",
-   "title": "Cultural and Regional Influences on Global AI Apprehension",
-   "link": "https://arxiv.org/abs/2611.28016v1",
-   "date": "2026-09-15T05:30:07Z",
-   "summary": "The discussion surrounding artificial intelligence (AI) is primarily influenced by Western viewpoints, often neglecting the cultural, regional, and socio-political factors that affect global perceptions of AI. This study examines how these factors shape AI apprehension in various regions, including…",
-   "source": "arxiv",
-   "name": "arXiv",
-   "group": "papers",
-   "topics": [
-    "ai-governance"
    ]
   }
  ]
