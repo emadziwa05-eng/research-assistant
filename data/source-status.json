@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T13:09:39Z",
+ "checked": "2026-12-25T20:53:36Z",
  "feeds": [
   {
    "id": "sipri",
@@ -26,18 +26,18 @@
    "name": "UN News: Peace and Security",
    "group": "un",
    "home": "https://news.un.org/en/news/topic/peace-and-security",
-   "ok": true,
-   "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
-   "found": 30,
-   "relevant": 11
+   "ok": false,
+   "error": "no items in feed"
   },
   {
    "id": "un-press",
    "name": "UN Press",
    "group": "un",
    "home": "https://press.un.org/en",
-   "ok": false,
-   "error": "no items in feed"
+   "ok": true,
+   "feed": "https://press.un.org/en/rss.xml",
+   "found": 10,
+   "relevant": 2
   },
   {
    "id": "iaea",
@@ -305,7 +305,7 @@
    "ok": true,
    "feed": "https://ukdefencejournal.org.uk/feed/",
    "found": 10,
-   "relevant": 7
+   "relevant": 6
   },
   {
    "id": "thinkdefence",

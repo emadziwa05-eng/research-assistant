@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-25T13:09:39Z",
+ "updated": "2026-12-25T20:53:36Z",
  "items": [
+  {
+   "id": "f833f1957e19a5c6",
+   "title": "Finland Says Downed Object Was Likely a Russian Kh-101 Cruise Missile",
+   "link": "https://thedefensepost.com/2026/12/25/finland-says-downed-object-was-likely-a-russian-kh-101-cruise-missile/",
+   "date": "2026-12-25T14:27:02Z",
+   "summary": "Finland has concluded that an object its fighter jets shot down over central Finland was highly likely a Russian Kh-101 cruise missile carrying explosives.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "6678de0a6bd35cd0",
+   "title": "Belgium Raises Threat Level at Defense Plants Over Feared Arson Attacks",
+   "link": "https://thedefensepost.com/2026/12/25/belgium-raises-threat-level-at-defense-plants-over-feared-arson-attacks/",
+   "date": "2026-12-25T14:22:02Z",
+   "summary": "Belgium has temporarily raised the threat level at some defense industry sites after intelligence services warned companies of possible arson attacks planned for Christmas Eve.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d954c207a0257962",
+   "title": "UK Turns 155 More Defense Sites Into Anti-Drone Zones",
+   "link": "https://thedefensepost.com/2026/12/25/uk-turns-155-more-defense-sites-into-anti-drone-zones/",
+   "date": "2026-12-25T14:22:02Z",
+   "summary": "The UK has imposed restricted airspace over 155 more military and defense industry sites, letting the personnel who guard them take immediate action against drones that fly in without permission, including destroying them.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "2a6ac8354a6174ce",
+   "title": "Shield AI Pilot Software Flew US Drone Wingman’s First Live-Target Missile Shot",
+   "link": "https://thedefensepost.com/2026/12/25/shield-ai-pilot-software-flew-us-drone-wingmans-first-live-target-missile-shot/",
+   "date": "2026-12-25T14:22:02Z",
+   "summary": "Shield AI said its Hivemind artificial intelligence pilot planned, flew, and fired the missile shot that gave the US Air Force its first live-target launch from a drone wingman.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "ai-governance",
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ab03147761f05af8",
+   "title": "Turkey Flies KAAN Stealth Fighter Prototype Built for Serial Production",
+   "link": "https://thedefensepost.com/2026/12/25/turkey-flies-kaan-stealth-fighter-prototype-built-for-serial-production/",
+   "date": "2026-12-25T14:22:02Z",
+   "summary": "Turkey flew a new KAAN stealth fighter prototype on Thursday, and this one is the pattern for production jets.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
   {
    "id": "553acbb1c9dc2d68",
    "title": "Chengdu J-36: What to Know About China’s Sixth-Generation Fighter",
@@ -59,6 +127,86 @@
    "link": "https://thedefensepost.com/2026/12/25/us-fields-counter-drone-lasers-at-florida-air-base-for-g20-summit/",
    "date": "2026-12-25T13:08:02Z",
    "summary": "The US Air Force has fielded layered counter-drone defenses, including high-energy lasers, at a Florida base supporting the G20 summit, the service said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ef17ebc4627c92d9",
+   "title": "Shield AI Completes First Vertical Engine Runs of X-BAT Fighter Drone",
+   "link": "https://thedefensepost.com/2026/12/25/shield-ai-completes-first-vertical-engine-runs-of-x-bat-fighter-drone/",
+   "date": "2026-12-25T13:08:02Z",
+   "summary": "US company Shield AI has completed the first vertical engine runs of its X-BAT fighter drone, a step toward the jet’s planned takeoffs and landings without a runway.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "ai-governance",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "0285ceb50abb9789",
+   "title": "Ukraine Says Christmas Truce Mostly Holding Despite Front-Line Violations",
+   "link": "https://thedefensepost.com/2026/12/25/ukraine-says-christmas-truce-mostly-holding-despite-front-line-violations/",
+   "date": "2026-12-25T13:08:02Z",
+   "summary": "Ukraine's president has said Russia has carried out no missile strikes, glide bomb attacks, or mass drone raids since a Christmas truce began, but accused Russian forces of violations along the front line, Ukrinform reported.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "034808d08b86bfc1",
+   "title": "Ukraine Says Russian Missiles Crossed Belarusian Airspace in Pre-Truce Attack",
+   "link": "https://thedefensepost.com/2026/12/25/ukraine-says-russian-missiles-crossed-belarusian-airspace-in-pre-truce-attack/",
+   "date": "2026-12-25T13:08:02Z",
+   "summary": "Ukraine's foreign minister has said some Russian missiles flew through Belarusian airspace during Russia's mass attack on Ukraine hours before a Christmas truce took effect, calling Belarus an accomplice to the war.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "bdd5916cc0cd32ab",
+   "title": "Taiwan’s Homebuilt Submarine Moves to Deep-Water Trials",
+   "link": "https://thedefensepost.com/2026/12/25/taiwans-homebuilt-submarine-moves-to-deep-water-trials/",
+   "date": "2026-12-25T13:07:02Z",
+   "summary": "Taiwan has begun deep-water dive tests of its first homebuilt submarine, the final stage of the delayed boat's diving trials before it can be handed over to the navy.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "713f39688dd42750",
+   "title": "Estonia Receives Final K9 Howitzers From South Korea",
+   "link": "https://thedefensepost.com/2026/12/25/estonia-receives-final-k9-howitzers-from-south-korea/",
+   "date": "2026-12-25T13:07:02Z",
+   "summary": "Estonia has received the last of its South Korean K9 self-propelled howitzers, completing a 36-gun fleet that replaces towed artillery in its defense forces.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "71f09b583b3770b0",
+   "title": "Bangladesh Signs Deal With China for J-10CE Fighter Jets",
+   "link": "https://thedefensepost.com/2026/12/25/bangladesh-signs-deal-with-china-for-j-10ce-fighter-jets/",
+   "date": "2026-12-25T13:07:02Z",
+   "summary": "Bangladesh has signed a government-to-government agreement with a Chinese state exporter to buy J-10CE multirole fighters as it modernizes its air force.",
    "source": "defensepost",
    "name": "The Defense Post",
    "group": "news",
