@@ -124,6 +124,7 @@ main { flex: 1 0 auto; }
 
 .about { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 3rem; align-items: start; }
 .portrait { width: 100%; height: auto; border-radius: 6px; box-shadow: var(--high); display: block; }
+@media (min-width: 861px) { .portrait { position: sticky; top: 5.5rem; } }
 .bio h1 { font-size: 3rem; }
 .bio .lead { color: var(--bright); font-size: 1.3rem; }
 .orcid { display: flex; align-items: center; gap: .5rem; }
@@ -132,6 +133,8 @@ main { flex: 1 0 auto; }
 .prize { background: var(--blue); color: var(--white); padding: 1.2rem 1.4rem; border-radius: 6px; margin: 1.6rem 0; }
 .prize h2 { color: var(--white); margin: 0 0 .3rem; }
 .prize p { margin: 0; color: #dce8f6; }
+.prize p + p { margin-top: .7rem; }
+.prize a { color: var(--white); }
 .plainlist { list-style: none; padding: 0; }
 .plainlist li { padding: .6rem 0; border-top: 1px solid var(--line); color: var(--soft); }
 .plainlist strong { display: block; font-weight: normal; color: var(--ink); font-size: 1.1rem; }
