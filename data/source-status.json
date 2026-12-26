@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T04:59:06Z",
+ "checked": "2026-12-26T13:04:47Z",
  "feeds": [
   {
    "id": "sipri",
@@ -102,8 +102,10 @@
    "name": "Lawfare",
    "group": "law",
    "home": "https://www.lawfaremedia.org/",
-   "ok": false,
-   "error": "no items in feed; home page: HTTP 403"
+   "ok": true,
+   "feed": "https://www.lawfaremedia.org/feeds/articles",
+   "found": 1,
+   "relevant": 0
   },
   {
    "id": "aca",
@@ -273,7 +275,7 @@
    "ok": true,
    "feed": "https://defence-blog.com/feed/",
    "found": 30,
-   "relevant": 25
+   "relevant": 23
   },
   {
    "id": "defensepost",
@@ -283,7 +285,7 @@
    "ok": true,
    "feed": "https://thedefensepost.com/feed/",
    "found": 30,
-   "relevant": 17
+   "relevant": 16
   },
   {
    "id": "realcleardefense",
@@ -313,7 +315,7 @@
    "ok": true,
    "feed": "https://www.thinkdefence.co.uk/feed/",
    "found": 25,
-   "relevant": 6
+   "relevant": 7
   },
   {
    "id": "chinadefense",
@@ -511,7 +513,7 @@
    "group": "papers",
    "home": "https://arxiv.org/",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "TimeoutError"
   },
   {
    "id": "arxiv-emerging",
@@ -519,7 +521,7 @@
    "group": "papers",
    "home": "https://arxiv.org/",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "TimeoutError"
   }
  ]
 }

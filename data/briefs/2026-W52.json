@@ -2,18 +2,18 @@
  "id": "2026-W52",
  "start": "2026-12-21",
  "end": "2026-12-27",
- "updated": "2026-12-26T04:59:06Z",
- "total": 159,
- "sources": 24,
+ "updated": "2026-12-26T13:04:47Z",
+ "total": 170,
+ "sources": 25,
  "topics": {
-  "defence-tech": 109,
-  "space-missiles": 30,
-  "peacebuilding": 9,
-  "ai-governance": 12,
+  "defence-tech": 119,
+  "ai-governance": 13,
+  "space-missiles": 31,
+  "nuclear": 10,
+  "peacebuilding": 10,
+  "quantum": 2,
   "sti": 5,
-  "nuclear": 9,
   "conventional": 6,
-  "quantum": 1,
   "law": 5,
   "dual-use": 4,
   "disarmament": 4,
@@ -497,6 +497,21 @@
     ]
    },
    {
+    "id": "c526a12f871c3284",
+    "title": "The Week in Defence: Anti-Drone Zones, HMS Swiftsure and Deep Strike – 19–25 Dec 2026",
+    "link": "https://www.thinkdefence.co.uk/2026/12/week-in-defence-2026-w52/",
+    "date": "2026-12-26T09:00:00Z",
+    "summary": "The Week in Defence covers anti-drone zones across 155 UK sites, HMS Swiftsure’s nuclear recycling milestone, £190m for PrSM, and Ukraine’s Christmas ceasefire.",
+    "source": "thinkdefence",
+    "name": "Think Defence",
+    "group": "news",
+    "topics": [
+     "nuclear",
+     "peacebuilding",
+     "defence-tech"
+    ]
+   },
+   {
     "id": "047ae06bad35e328",
     "title": "Pentagon plans shared laser weapon for all military branches",
     "link": "https://defence-blog.com/pentagon-plans-shared-laser-weapon-for-all-military-branches/",
@@ -552,20 +567,6 @@
     "topics": [
      "space-missiles",
      "peacebuilding",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "d246dc104b67c1f1",
-    "title": "DARPA To Map Out U.S. Military’s Multi-Tiered Supply Chain With AI",
-    "link": "https://www.realcleardefense.com/supply-chain/links/darpa-to-map-out-us-militarys-multi-tiered-supply-chain-with-ai-2026-12-23",
-    "date": "2026-12-23T13:31:09Z",
-    "summary": "DefScoop The Pentagon’s innovation arm will deploy Altana’s Network Intelligence platform under a new deal worth $5 million.",
-    "source": "realcleardefense",
-    "name": "RealClearDefense",
-    "group": "news",
-    "topics": [
-     "ai-governance",
      "defence-tech"
     ]
    }
