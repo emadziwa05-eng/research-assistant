@@ -1,6 +1,282 @@
 {
- "updated": "2026-12-26T13:04:47Z",
+ "updated": "2026-12-26T20:50:16Z",
  "items": [
+  {
+   "id": "94884171d5b57518",
+   "title": "Raytheon brings in General Motors to build Tomahawk parts",
+   "link": "https://ukdefencejournal.org.uk/raytheon-brings-in-general-motors-to-build-tomahawk-parts/",
+   "date": "2026-12-26T20:00:53Z",
+   "summary": "Raytheon has hired General Motors' defence arm to make Tomahawk cruise missile components, as it ramps up output under a seven-year $22.9bn US contract. The post Raytheon brings in General Motors to build Tomahawk parts first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "892e8715b0d47ef1",
+   "title": "Swiss sensors track drone in three dimensions by sound",
+   "link": "https://ukdefencejournal.org.uk/swiss-sensors-track-drone-in-three-dimensions-by-sound/",
+   "date": "2026-12-26T19:00:00Z",
+   "summary": "Swiss start-up Askalon Industries has released footage of four JUNO acoustic sensors tracking an FPV drone in 3D to within about 5 metres of its GPS position using sound alone. The post Swiss sensors track drone in three dimensions by sound first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "bb50f07190c79140",
+   "title": "British frigate takes on ‘some water’ at Glasgow shipyard",
+   "link": "https://ukdefencejournal.org.uk/british-frigate-takes-on-some-water-at-glasgow-shipyard/",
+   "date": "2026-12-26T18:05:03Z",
+   "summary": "Fire crews were called to BAE Systems' Scotstoun yard on Boxing Day after the first of the Type 26 frigates took on water overnight, as first reported by Craig Williams of The Herald. The post British frigate takes on ‘some water’ at Glasgow shipyard first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "0a4bfa7d96a49b96",
+   "title": "Ukraine more than doubles drone orders in a year",
+   "link": "https://ukdefencejournal.org.uk/ukraine-more-than-doubles-drone-orders-in-a-year/",
+   "date": "2026-12-26T18:00:55Z",
+   "summary": "Ukraine's Defence Procurement Agency contracted 2.3 times as many drones in 2026 as the year before. Interceptor drone orders rose fivefold and deep strike drones by half. The post Ukraine more than doubles drone orders in a year first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "4954de27ae62e0de",
+   "title": "Sudan Calls RSF Border Attack a ‘Declaration of War’ by Ethiopia",
+   "link": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia/",
+   "date": "2026-12-26T14:39:02Z",
+   "summary": "Sudan has accused Ethiopia of a \"declaration of war\" over paramilitary attacks it says were launched from Ethiopian soil, while Ethiopia rejected the charge and called for an immediate ceasefire.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "e1e8572049374ecc",
+   "title": "Yemen Army Says Houthi Drone Strike on Taiz School Shelter Killed 7",
+   "link": "https://thedefensepost.com/2026/12/26/yemen-army-says-houthi-drone-strike-on-taiz-school-shelter-killed-7/",
+   "date": "2026-12-26T14:39:02Z",
+   "summary": "Yemen’s army has said a Houthi suicide drone struck a school sheltering displaced people in Taiz, killing seven civilians and injuring 60.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "27c662d59368cd55",
+   "title": "Russia Launches Military Satellite on Soyuz-2.1b Rocket From Plesetsk",
+   "link": "https://thedefensepost.com/2026/12/26/russia-launches-military-satellite-on-soyuz-2-1b-rocket-from-plesetsk/",
+   "date": "2026-12-26T14:39:02Z",
+   "summary": "Russia has launched a Soyuz-2.1b rocket from the Plesetsk Cosmodrome carrying a spacecraft for the Defense Ministry, which an independent space analyst believes is a missile early warning satellite.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "2657ddf6dcdd374b",
+   "title": "Finland Probes Suspected Russian Military Aircraft Airspace Violation Off Porvoo",
+   "link": "https://thedefensepost.com/2026/12/26/finland-probes-suspected-russian-military-aircraft-airspace-violation-off-porvoo/",
+   "date": "2026-12-26T14:39:02Z",
+   "summary": "Finland has reported a suspected Russian military aircraft violation of its airspace off Porvoo, two days after shooting down what it believes was a Russian cruise missile.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "398dced364073b04",
+   "title": "China’s Liaoning Carrier Group Returns After Record Two-Month Deployment",
+   "link": "https://thedefensepost.com/2026/12/26/chinas-liaoning-carrier-group-returns-after-record-two-month-deployment/",
+   "date": "2026-12-26T14:39:02Z",
+   "summary": "China's aircraft carrier Liaoning has returned to port after a record deployment of more than two months without a port call, extending how long Beijing has kept a carrier group at sea.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "8f7fed0274a6ecd6",
+   "title": "Poland Says Its Jets Intercepted Russian Il-20 Spy Plane Over Baltic Sea",
+   "link": "https://thedefensepost.com/2026/12/26/poland-says-its-jets-intercepted-russian-il-20-spy-plane-over-baltic-sea/",
+   "date": "2026-12-26T14:39:02Z",
+   "summary": "Poland has said its fighter jets intercepted a Russian Il-20 reconnaissance aircraft over international waters of the Baltic Sea, its second reported encounter with a Russian spy plane this week.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "0bb5d6dc1fba88ea",
+   "title": "Smart Glasses Let Shore Experts Help Fix US Warship at Sea",
+   "link": "https://thedefensepost.com/2026/12/26/smart-glasses-let-shore-experts-help-fix-us-warship-at-sea/",
+   "date": "2026-12-26T14:06:02Z",
+   "summary": "When a combat system breaks on a deployed warship, the person who knows how to fix it may be an ocean away.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d65af6b199c76a53",
+   "title": "US Drone That Flaps Like a Crow Passes as Bird in Detection Test",
+   "link": "https://thedefensepost.com/2026/12/26/us-drone-that-flaps-like-a-crow-passes-as-bird-in-detection-test/",
+   "date": "2026-12-26T14:06:02Z",
+   "summary": "A US drone that flies by flapping its wings registered as a bird on counter-drone sensors in a military-sponsored test, its maker said, exposing a possible blind spot in drone defenses.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "626b3041d093603e",
+   "title": "Turkey Launches Pair of Kamikaze Drones From Frigate in Coordinated Strike",
+   "link": "https://thedefensepost.com/2026/12/26/turkey-launches-pair-of-kamikaze-drones-from-frigate-in-coordinated-strike/",
+   "date": "2026-12-26T14:06:02Z",
+   "summary": "Turkish drone maker Skydagger said its TOYCA-05 kamikaze drone struck a target after launching from the frigate TCG Kemalreis, giving a conventional warship a new strike option.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "765006fabdfa490c",
+   "title": "Baykar drone takes off from a road and drops live bombs",
+   "link": "https://ukdefencejournal.org.uk/baykar-drone-takes-off-from-a-road-and-drops-live-bombs/",
+   "date": "2026-12-26T14:00:08Z",
+   "summary": "Baykar's 850kg K2 GÖZÜKARA drone has taken off from an unprepared road in 250 metres and dropped live munitions on targets, in tests aimed at operating without runways. The post Baykar drone takes off from a road and drops live bombs first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "7d6e6eb58ef43387",
+   "title": "U.S. Warship Spotted off Cuba As Fears of Military Strike Mount",
+   "link": "https://www.realcleardefense.com/western-hemisphere/links/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount-2026-12-26",
+   "date": "2026-12-26T13:41:09Z",
+   "summary": "Reuters The U.S. navy warship Hershel \"Woody\" Williams was spotted over the Christmas holiday off the coast of Cuba by ​passengers on a cruise ship as fears of a possible U.S. military strike...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "e166be50e9f12f45",
+   "title": "Going Nuclear in the High North",
+   "link": "https://www.realcleardefense.com/military-strategy/links/going-nuclear-in-the-high-north-2026-12-26",
+   "date": "2026-12-26T13:27:10Z",
+   "summary": "Ben Poulin, Ben Poulin The case for an American fleet of nuclear-powered icebreakers",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "nuclear"
+   ]
+  },
+  {
+   "id": "ea484a114be2505e",
+   "title": "Russia's New Cruise Missiles and the Rapid Iteration Trap",
+   "link": "https://www.realcleardefense.com/russia/links/russias-new-cruise-missiles-and-the-rapid-iteration-trap-2026-12-26",
+   "date": "2026-12-26T13:27:09Z",
+   "summary": "Robert Tollast, RUSI Russia’s jet-powered mini cruise missiles outpaced Ukraine’s cheap interceptor drones. Rapid iteration matters, but speed ultimately depends on sovereign engineering...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "9aa7fd2f11fe7673",
+   "title": "Japan To Fortify Iwo Jima With New Military Base",
+   "link": "https://www.realcleardefense.com/indo-pacific-asia/links/japan-to-fortify-iwo-jima-with-new-military-base-2026-12-26",
+   "date": "2026-12-26T13:27:09Z",
+   "summary": "Z.B. Fletcher, Military Times Fighter jets and surveillance drones will soon stand alert in the shadow of Mount Suribachi after the Japanese government’s recent approval of new military...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "827a7a7952ebf268",
+   "title": "Russia Pummels Kyiv After Christmas Truce Ends",
+   "link": "https://www.realcleardefense.com/russo-ukraine-war/links/russia-pummels-kyiv-after-christmas-truce-ends-2026-12-26",
+   "date": "2026-12-26T13:26:51Z",
+   "summary": "AP Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "d2291f61f9b5fd4b",
+   "title": "Polish fighter jets intercept Russian Il-20 spy plane over Baltic",
+   "link": "https://defence-blog.com/polish-fighter-jets-intercept-russian-il-20-spy-plane-over-baltic/",
+   "date": "2026-12-26T13:20:29Z",
+   "summary": "Polish fighter jets intercepted a Russian Il-20 spy plane over the Baltic Sea on Saturday after it flew without identification signals or a flight plan, Poland’s defense minister said, the latest in a run of encounters that has more than quadrupled this year. Two fighters from the air base at…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "1eda36e8eed7dd1e",
+   "title": "Three U.S. warships with 4,000 aboard spotted in Thailand",
+   "link": "https://defence-blog.com/three-u-s-warships-with-4000-aboard-spotted-in-thailand/",
+   "date": "2026-12-26T13:08:22Z",
+   "summary": "A U.S. Navy amphibious assault ship longer than two football fields can be seen from space tied up at a pier in Thailand, in a satellite image dated Saturday that an open-source analyst said also captured two other American warships nearby. The image was posted on X by the account OSINT Digest…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
   {
    "id": "00cef30d1ea8586e",
    "title": "British drone boat MARS drops sonobuoy in payload trial",
@@ -1636,32 +1912,6 @@
    ]
   },
   {
-   "id": "483421402741f667",
-   "title": "US Marines Train on Semi-Submersible Supply Drone in Okinawa",
-   "link": "https://thedefensepost.com/2026/12/23/us-marines-semi-submersible-drone/",
-   "date": "2026-12-23T10:15:00Z",
-   "summary": "US Marines in Okinawa have trained to run an uncrewed, semi-submersible supply boat built to carry cargo to troops scattered across Pacific island chains while keeping a low radar signature.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "8e715969b8ef2068",
-   "title": "South Korea Begins $191M Radar Production to Watch Air Defense Zone",
-   "link": "https://thedefensepost.com/2026/12/23/south-korea-radar-production/",
-   "date": "2026-12-23T10:14:24Z",
-   "summary": "South Korea has started series production of homegrown long-range radars to track aircraft across its air defense identification zone around the clock, under a 255.9-billion-won ($191-million) contract with LIG D&A.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "517a74e9e233543d",
    "title": "Iraq tests new anti-drone weapon system",
    "link": "https://defence-blog.com/iraq-tests-new-anti-drone-weapon-system/",
@@ -1672,19 +1922,6 @@
    "group": "news",
    "topics": [
     "defence-tech"
-   ]
-  },
-  {
-   "id": "d4c558bcbc441348",
-   "title": "Sweden Joins Germany to Develop and Buy Taurus Neo Cruise Missile",
-   "link": "https://thedefensepost.com/2026/12/23/sweden-taurus-neo-missile/",
-   "date": "2026-12-23T09:27:18Z",
-   "summary": "Sweden has signed a memorandum of understanding with Germany to develop and buy the Taurus Neo, the next generation of the Taurus long-range cruise missile.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
    ]
   },
   {

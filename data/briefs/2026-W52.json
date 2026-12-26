@@ -2,15 +2,15 @@
  "id": "2026-W52",
  "start": "2026-12-21",
  "end": "2026-12-27",
- "updated": "2026-12-26T13:04:47Z",
- "total": 170,
+ "updated": "2026-12-26T20:50:16Z",
+ "total": 188,
  "sources": 25,
  "topics": {
-  "defence-tech": 119,
+  "space-missiles": 35,
+  "defence-tech": 133,
+  "peacebuilding": 12,
+  "nuclear": 11,
   "ai-governance": 13,
-  "space-missiles": 31,
-  "nuclear": 10,
-  "peacebuilding": 10,
   "quantum": 2,
   "sti": 5,
   "conventional": 6,
@@ -497,6 +497,20 @@
     ]
    },
    {
+    "id": "827a7a7952ebf268",
+    "title": "Russia Pummels Kyiv After Christmas Truce Ends",
+    "link": "https://www.realcleardefense.com/russo-ukraine-war/links/russia-pummels-kyiv-after-christmas-truce-ends-2026-12-26",
+    "date": "2026-12-26T13:26:51Z",
+    "summary": "AP Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.",
+    "source": "realcleardefense",
+    "name": "RealClearDefense",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "peacebuilding"
+    ]
+   },
+   {
     "id": "c526a12f871c3284",
     "title": "The Week in Defence: Anti-Drone Zones, HMS Swiftsure and Deep Strike – 19–25 Dec 2026",
     "link": "https://www.thinkdefence.co.uk/2026/12/week-in-defence-2026-w52/",
@@ -552,21 +566,6 @@
     "topics": [
      "nuclear",
      "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "468b963d7ba90e95",
-    "title": "Ukraine Says Russia Launched 76 Missiles, Over 240 Drones in Pre-Christmas Barrage",
-    "link": "https://thedefensepost.com/2026/12/23/ukraine-russia-missile-barrage/",
-    "date": "2026-12-23T16:22:56Z",
-    "summary": "Ukraine's president has said Russia fired 36 ballistic missiles, 40 cruise and air-launched missiles, and more than 240 attack drones at Ukraine on the eve of a Christmas ceasefire.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "peacebuilding",
      "defence-tech"
     ]
    }
