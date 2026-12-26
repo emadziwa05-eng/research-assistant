@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T20:53:36Z",
+ "checked": "2026-12-26T04:59:06Z",
  "feeds": [
   {
    "id": "sipri",
@@ -34,10 +34,8 @@
    "name": "UN Press",
    "group": "un",
    "home": "https://press.un.org/en",
-   "ok": true,
-   "feed": "https://press.un.org/en/rss.xml",
-   "found": 10,
-   "relevant": 2
+   "ok": false,
+   "error": "no items in feed"
   },
   {
    "id": "iaea",
@@ -285,7 +283,7 @@
    "ok": true,
    "feed": "https://thedefensepost.com/feed/",
    "found": 30,
-   "relevant": 16
+   "relevant": 17
   },
   {
    "id": "realcleardefense",
@@ -422,8 +420,10 @@
    "name": "Human Rights Watch",
    "group": "law",
    "home": "https://www.hrw.org/",
-   "ok": false,
-   "error": "HTTP 403; home page: HTTP 403"
+   "ok": true,
+   "feed": "https://www.hrw.org/rss/news",
+   "found": 20,
+   "relevant": 2
   },
   {
    "id": "icrc",
@@ -510,20 +510,16 @@
    "name": "arXiv",
    "group": "papers",
    "home": "https://arxiv.org/",
-   "ok": true,
-   "feed": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22autonomous%20weapons%22%20OR%20abs%3A%22autonomous%20weapon%20systems%22%20OR%20abs%3A%22military%20AI%22%20OR%20abs%3A%22military%20artificial%20intelligence%22%20OR%20abs%3A%22nuclear%20command%22%20OR%20abs%3A%22AI%20arms%20race%22%29%20OR%20%28cat%3Acs.CY%20AND%20%28abs%3A%22AI%20governance%22%20OR%20abs%3A%22international%20security%22%20OR%20abs%3A%22dual-use%22%20OR%20abs%3A%22compute%20governance%22%29%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
-   "found": 60,
-   "relevant": 37
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "id": "arxiv-emerging",
    "name": "arXiv: emerging technology",
    "group": "papers",
    "home": "https://arxiv.org/",
-   "ok": true,
-   "feed": "https://export.arxiv.org/api/query?search_query=%28abs%3Aquantum%20AND%20%28abs%3A%22national%20security%22%20OR%20abs%3Ageopolitical%20OR%20abs%3Awarfare%20OR%20abs%3Adisarmament%20OR%20abs%3Amilitary%29%29%20OR%20%28%28abs%3Aneurotechnology%20OR%20abs%3Aneurotechnologies%20OR%20abs%3A%22brain-computer%20interface%22%20OR%20abs%3A%22brain-computer%20interfaces%22%29%20AND%20%28abs%3Amilitary%20OR%20abs%3Agovernance%20OR%20abs%3A%22human%20rights%22%20OR%20abs%3Aregulation%29%29%20OR%20abs%3Abiosecurity&sortBy=submittedDate&sortOrder=descending&max_results=50",
-   "found": 50,
-   "relevant": 14
+   "ok": false,
+   "error": "HTTP 429"
   }
  ]
 }

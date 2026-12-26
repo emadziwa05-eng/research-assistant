@@ -1,6 +1,110 @@
 {
- "updated": "2026-12-25T20:53:36Z",
+ "updated": "2026-12-26T04:59:06Z",
  "items": [
+  {
+   "id": "3763642c484e44ab",
+   "title": "Kataib Hezbollah Claims Drone Attack on US Base in Kuwait",
+   "link": "https://thedefensepost.com/2026/12/25/kataib-hezbollah-claims-drone-attack-on-us-base-in-kuwait/",
+   "date": "2026-12-26T04:17:02Z",
+   "summary": "Iran-backed Iraqi militia Kataib Hezbollah has claimed a drone attack on a US base in Kuwait, which Kuwait said was launched from Iraqi territory.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "0d87ba8c4adc6903",
+   "title": "Ukraine Says Russian Ballistic Missiles Hit Kyiv Hour After Christmas Truce",
+   "link": "https://thedefensepost.com/2026/12/25/ukraine-says-russian-ballistic-missiles-hit-kyiv-hour-after-christmas-truce/",
+   "date": "2026-12-26T04:17:02Z",
+   "summary": "Ukraine has said Russia fired ballistic missiles at Kyiv about an hour after a 48-hour Christmas truce expired, hitting an infrastructure facility and cutting water supplies across much of the capital.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "3228c08ac3b393b2",
+   "title": "Sweden Sabotage Suspect Targeted Archer Howitzer Maker: Report",
+   "link": "https://thedefensepost.com/2026/12/25/sweden-sabotage-suspect-targeted-archer-howitzer-maker-report/",
+   "date": "2026-12-26T04:17:02Z",
+   "summary": "A man held in Sweden on suspicion of preparing sabotage allegedly targeted the maker of the Archer self-propelled howitzer used by Ukraine, Swedish newspaper Aftonbladet reported, citing its own sources.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "5c54562bdd60bc0c",
+   "title": "Indonesia Denies It Is Receiving Turkey’s S-400 Air Defense Systems",
+   "link": "https://thedefensepost.com/2026/12/25/indonesia-denies-it-is-receiving-turkeys-s-400-air-defense-systems/",
+   "date": "2026-12-26T04:17:02Z",
+   "summary": "Indonesia has denied that it is receiving Turkey’s Russian-made S-400 air defense systems, after reports that Ankara had started packing them up for shipment to the Southeast Asian country.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d367f3058bb9a594",
+   "title": "India Picks Bharat Forge-Led Group to Build Stealth Fighter Prototypes",
+   "link": "https://thedefensepost.com/2026/12/25/india-picks-bharat-forge-led-group-to-build-stealth-fighter-prototypes/",
+   "date": "2026-12-26T04:17:02Z",
+   "summary": "India has picked a consortium led by private forging company Bharat Forge to build prototypes of its first homegrown fifth-generation stealth fighter, the Advanced Medium Combat Aircraft, Bharat Forge said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "37e5c7bbcbe2a056",
+   "title": "Low-Cost Underwater Drone Pulls Up Seabed Sample in US Navy Exercise",
+   "link": "https://thedefensepost.com/2026/12/25/low-cost-underwater-drone-pulls-up-seabed-sample-in-us-navy-exercise/",
+   "date": "2026-12-26T04:09:02Z",
+   "summary": "An autonomous underwater drone built from low-cost, off-the-shelf parts has collected a seabed sample 40 meters (131 feet) down during a US Navy technology exercise off California.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "5ad35ae9c3020438",
+   "title": "India’s Long-Endurance Underwater Drone Finds Targets in Arabian Sea Dive Trials",
+   "link": "https://thedefensepost.com/2026/12/25/indias-long-endurance-underwater-drone-finds-targets-in-arabian-sea-dive-trials/",
+   "date": "2026-12-26T04:09:02Z",
+   "summary": "India has completed deep-dive trials of an autonomous underwater drone that detected targets and mapped the seabed with Indian-made sonar, the Ministry of Defence said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "9406c8d4708fe4d4",
+   "title": "AUSSOM: What to Know About the African Union Mission in Somalia",
+   "link": "https://thedefensepost.com/2026/12/25/aussom-what-to-know-about-the-african-union-mission-in-somalia/",
+   "date": "2026-12-26T02:37:02Z",
+   "summary": "AUSSOM, the African Union Support and Stabilization Mission in Somalia, is the African Union force that helps Somalia’s army and police fight the al-Shabaab insurgency and take over their country’s security.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
   {
    "id": "f833f1957e19a5c6",
    "title": "Finland Says Downed Object Was Likely a Russian Kh-101 Cruise Missile",
