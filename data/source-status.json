@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T13:07:39Z",
+ "checked": "2026-12-27T20:50:28Z",
  "feeds": [
   {
    "id": "sipri",
@@ -287,7 +287,7 @@
    "ok": true,
    "feed": "https://thedefensepost.com/feed/",
    "found": 30,
-   "relevant": 19
+   "relevant": 20
   },
   {
    "id": "realcleardefense",
@@ -307,7 +307,7 @@
    "ok": true,
    "feed": "https://ukdefencejournal.org.uk/feed/",
    "found": 10,
-   "relevant": 7
+   "relevant": 6
   },
   {
    "id": "thinkdefence",

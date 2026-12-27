@@ -1,6 +1,204 @@
 {
- "updated": "2026-12-27T13:07:39Z",
+ "updated": "2026-12-27T20:50:28Z",
  "items": [
+  {
+   "id": "e517cf5822addb51",
+   "title": "British drone boat maker Kraken opens Florida factory",
+   "link": "https://ukdefencejournal.org.uk/british-drone-boat-maker-kraken-opens-florida-factory/",
+   "date": "2026-12-27T19:00:26Z",
+   "summary": "British uncrewed boat maker Kraken has opened its first US factory in Florida, planning up to $50m of investment and its first American-built K3 SCOUT in January. The post British drone boat maker Kraken opens Florida factory first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "95e6acd630ab1b24",
+   "title": "UK won’t say if Navy still holds older Tomahawks",
+   "link": "https://ukdefencejournal.org.uk/uk-wont-say-if-navy-still-holds-older-tomahawks/",
+   "date": "2026-12-27T18:00:52Z",
+   "summary": "The MoD will not say whether the Royal Navy still holds Block III Tomahawk missiles, citing operational security, as the fleet is upgraded to Block V. The post UK won’t say if Navy still holds older Tomahawks first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "1fe223d85361be3c",
+   "title": "Finland confirms downed cruise missile was Russian",
+   "link": "https://ukdefencejournal.org.uk/finland-confirms-downed-cruise-missile-was-russian/",
+   "date": "2026-12-27T17:01:57Z",
+   "summary": "Finland's National Bureau of Investigation has begun a detailed technical examination of the missile recovered at Pyhäjärvi, after authorities confirmed it was a Russian Kh-101 cruise missile. The post Finland confirms downed cruise missile was Russian first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "045e2cf329e333b3",
+   "title": "New powerful American submarine joins U.S. fleet",
+   "link": "https://ukdefencejournal.org.uk/new-powerful-american-submarine-joins-u-s-fleet/",
+   "date": "2026-12-27T17:00:07Z",
+   "summary": "Newport News has handed the Virginia-class submarine Arkansas to the US Navy, its second delivery in 13 months and the last Block IV boat from the yard. The post New powerful American submarine joins U.S. fleet first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "0654eb55af72d603",
+   "title": "Photos reveal new version of Ukraine’s AI anti-drone turret",
+   "link": "https://defence-blog.com/photos-reveal-new-version-of-ukraines-ai-anti-drone-turret/",
+   "date": "2026-12-27T15:12:04Z",
+   "summary": "A new version of Ukraine’s Sky Sentinel, a robotic gun turret built to shoot down attack drones, has been spotted in photos from the southern city of Zaporizhzhia, mounted on a truck and apparently armed with an automatic cannon in place of its usual heavy machine gun. The images were released by…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "ai-governance",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "63a5d4b174c9a512",
+   "title": "Ukraine says its own ballistic missiles hit plant in Russia",
+   "link": "https://defence-blog.com/ukraine-says-its-own-ballistic-missiles-hit-plant-in-russia/",
+   "date": "2026-12-27T15:01:21Z",
+   "summary": "Ukraine used four types of its own missiles, including two ballistic models, to strike a Russian plant that makes parts for Iskander and Kinzhal missiles, President Volodymyr Zelenskyy said Sunday, calling it the first time a target inside Russia had been hit with the country’s homegrown ballistic…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "4a03be24bed46015",
+   "title": "Moldova Says Geran-Type Drone Exploded 250 Meters From a Home",
+   "link": "https://thedefensepost.com/2026/12/27/moldova-says-geran-type-drone-exploded-250-meters-from-a-home/",
+   "date": "2026-12-27T14:32:02Z",
+   "summary": "A Geran-type attack drone exploded about 250 meters (820 feet) from a home in northern Moldova on Sunday, police said, as the army logged three airspace violations in seven hours.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "520df783b132284f",
+   "title": "Taiwan Finds Suspected Chinese Underwater Drone on Penghu Shore, Alerts Military",
+   "link": "https://thedefensepost.com/2026/12/27/taiwan-finds-suspected-chinese-underwater-drone-on-penghu-shore-alerts-military/",
+   "date": "2026-12-27T14:32:02Z",
+   "summary": "Taiwan’s coast guard found a suspected Chinese-made underwater drone shaped like a torpedo on a Penghu shore on Sunday and alerted the military, Focus Taiwan reported.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d1f19ab61948b564",
+   "title": "Italy Retires Tornado ECR Jets, Hands Air Defense Suppression to F-35A",
+   "link": "https://thedefensepost.com/2026/12/27/italy-retires-tornado-ecr-jets-hands-air-defense-suppression-to-f-35a/",
+   "date": "2026-12-27T14:32:02Z",
+   "summary": "Italy has retired its last Tornado ECR electronic combat jets after nearly 29 years in service, handing the job of suppressing enemy air defenses to its F-35A stealth fighters.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "4d4c9d1f1b21aaae",
+   "title": "Poland Finds Signs Crashed Russian Drone Exploded, Rules Out Cruise Missile",
+   "link": "https://thedefensepost.com/2026/12/27/poland-finds-signs-crashed-russian-drone-exploded-rules-out-cruise-missile/",
+   "date": "2026-12-27T14:32:02Z",
+   "summary": "Polish prosecutors have found signs that a Russian drone exploded when it crashed near the Ukrainian border on Saturday and ruled out that it was a Kh-101 cruise missile.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "e671d996c310646b",
+   "title": "Ukraine Says It Hit Russian Missile Parts Plant Using Only Homegrown Missiles",
+   "link": "https://thedefensepost.com/2026/12/27/ukraine-says-it-hit-russian-missile-parts-plant-using-only-homegrown-missiles/",
+   "date": "2026-12-27T14:32:02Z",
+   "summary": "Ukraine has struck a Russian plant that makes parts for Iskander and Kinzhal missiles using only Ukrainian-made missiles for the first time, the country's president said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "e36a590814dd9e8f",
+   "title": "French Jaguar Armored Vehicle Climbs to 2,642 Meters and Keeps Its Aim in Alpine Trial",
+   "link": "https://thedefensepost.com/2026/12/27/french-jaguar-armored-vehicle-climbs-to-2642-meters-and-keeps-its-aim-in-alpine-trial/",
+   "date": "2026-12-27T14:31:02Z",
+   "summary": "France’s Jaguar scout vehicle has traded the plains for snow chains and hairpin bends, and its gun still hit where it was pointed.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "754e3380fd13486b",
+   "title": "Brazil Authorizes Shootdown of Hostile Drones Over Presidential Inauguration",
+   "link": "https://thedefensepost.com/2026/12/27/brazil-authorizes-shootdown-of-hostile-drones-over-presidential-inauguration/",
+   "date": "2026-12-27T14:31:02Z",
+   "summary": "Brazil has authorized its air defenses to shoot down hostile drones over the January 5 presidential inauguration in Brasília and widened the list of officers who can give the order.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "a1d2f55063006b74",
+   "title": "AI pilot flies Green Wolf radar hunting drones",
+   "link": "https://ukdefencejournal.org.uk/ai-pilot-flies-green-wolf-radar-hunting-drones/",
+   "date": "2026-12-27T14:00:10Z",
+   "summary": "Shield's Hivemind software flew L3Harris Green Wolf radar-hunting drones on a June exercise, replanning a search route in under a second, with a larger mission simulated. The post AI pilot flies Green Wolf radar hunting drones first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "ai-governance",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "164c7ad20de01de1",
+   "title": "Probe after new British warship takes on water in shipyard",
+   "link": "https://ukdefencejournal.org.uk/probe-after-new-british-warship-takes-on-water-in-shipyard/",
+   "date": "2026-12-27T13:45:04Z",
+   "summary": "The Ministry of Defence has said the water has been pumped out of HMS Glasgow and an investigation is under way, after the first Type 26 frigate flooded at BAE Systems' Scotstoun yard. The post Probe after new British warship takes on water in shipyard first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
   {
    "id": "676d342b76573b37",
    "title": "NATO Proposes Joint Defense Procurement Treaty to Japan: Report",
@@ -1441,97 +1639,6 @@
    "group": "news",
    "topics": [
     "law",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "9236dd4f51d15cb9",
-   "title": "Ukraine Expects Two Polish MiG-29 Jets Early Next Year, Envoy Says",
-   "link": "https://thedefensepost.com/2026/12/24/ukraine-polish-mig-29-jets/",
-   "date": "2026-12-24T09:54:14Z",
-   "summary": "Ukraine's ambassador to Poland has told Ukrinform that two Polish MiG-29 fighter jets are likely to be handed over early next year, as Warsaw prepares a new military aid package focused on air defense.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "c9fa88540c218c63",
-   "title": "Kyiv Seeks Foreign Partners, Private Capital to Expand Defense Production in 2027",
-   "link": "https://thedefensepost.com/2026/12/24/ukraine-capital-defense-production/",
-   "date": "2026-12-24T09:45:40Z",
-   "summary": "Ukraine is seeking to attract more private capital, expand joint weapons manufacturing with foreign partners, and move production into protected facilities as part of its 2027 defense industrial strategy.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "61d7a0b7b2c57211",
-   "title": "US Air Force Revives Bomb Squadron to Train B-21 Raider Crews",
-   "link": "https://thedefensepost.com/2026/12/24/us-bomb-squadron-b-21/",
-   "date": "2026-12-24T09:43:34Z",
-   "summary": "The US Air Force has reactivated the 394th Bomb Squadron at Ellsworth Air Force Base in South Dakota to train crews for its B-21 Raider stealth bomber.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "644fb260138a93a4",
-   "title": "3D-Printed Concrete Barracks Survives Close-Range Blast in US Air Force Test",
-   "link": "https://thedefensepost.com/2026/12/24/us-air-force-3d-printed-barracks/",
-   "date": "2026-12-24T09:43:22Z",
-   "summary": "A barracks squeezed out of a 3D printer has survived a large explosion set off just a few feet away.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "sti"
-   ]
-  },
-  {
-   "id": "329f3c4f0a37b0c0",
-   "title": "Powerus Delivers 1,600 Military Drones in First Asia-Pacific Order",
-   "link": "https://thedefensepost.com/2026/12/24/powerus-asia-pacific-drone-delivery/",
-   "date": "2026-12-24T09:42:59Z",
-   "summary": "Powerus has delivered 1,600 small drones to an Asia-Pacific defense customer in its first order from the region.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "ec7384af8d6aa664",
-   "title": "48-Hour Russia-Ukraine Christmas Truce Takes Effect",
-   "link": "https://thedefensepost.com/2026/12/24/russia-ukraine-christmas-truce/",
-   "date": "2026-12-24T09:41:46Z",
-   "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has taken effect, the first of three holiday pauses, according to a schedule published by a Ukrainian negotiator.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "peacebuilding"
-   ]
-  },
-  {
-   "id": "fd594eb329b393a7",
-   "title": "Ireland Negotiating Purchase of 144 French Armored Vehicles: Report",
-   "link": "https://thedefensepost.com/2026/12/24/ireland-french-armored-vehicles/",
-   "date": "2026-12-24T09:40:49Z",
-   "summary": "Ireland has entered price talks with France for its first order of French armored vehicles and howitzers, with a contract expected around mid-2027, French newspaper La Tribune reported.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
     "defence-tech"
    ]
   },
