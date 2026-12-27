@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T05:03:06Z",
+ "checked": "2026-12-27T13:07:39Z",
  "feeds": [
   {
    "id": "sipri",
@@ -36,8 +36,10 @@
    "name": "UN Press",
    "group": "un",
    "home": "https://press.un.org/en",
-   "ok": false,
-   "error": "no items in feed"
+   "ok": true,
+   "feed": "https://press.un.org/en/rss.xml",
+   "found": 10,
+   "relevant": 2
   },
   {
    "id": "iaea",
@@ -104,10 +106,8 @@
    "name": "Lawfare",
    "group": "law",
    "home": "https://www.lawfaremedia.org/",
-   "ok": true,
-   "feed": "https://www.lawfaremedia.org/feeds/articles",
-   "found": 1,
-   "relevant": 0
+   "ok": false,
+   "error": "no items in feed; home page: HTTP 403"
   },
   {
    "id": "aca",
@@ -277,7 +277,7 @@
    "ok": true,
    "feed": "https://defence-blog.com/feed/",
    "found": 30,
-   "relevant": 24
+   "relevant": 21
   },
   {
    "id": "defensepost",
@@ -287,7 +287,7 @@
    "ok": true,
    "feed": "https://thedefensepost.com/feed/",
    "found": 30,
-   "relevant": 18
+   "relevant": 19
   },
   {
    "id": "realcleardefense",
@@ -307,7 +307,7 @@
    "ok": true,
    "feed": "https://ukdefencejournal.org.uk/feed/",
    "found": 10,
-   "relevant": 5
+   "relevant": 7
   },
   {
    "id": "thinkdefence",
@@ -334,8 +334,10 @@
    "name": "EU Non-Proliferation and Disarmament Consortium",
    "group": "institute",
    "home": "https://www.nonproliferation.eu/",
-   "ok": false,
-   "error": "HTTP 520; home page: HTTP 520"
+   "ok": true,
+   "feed": "https://www.nonproliferation.eu/feed/",
+   "found": 10,
+   "relevant": 10
   },
   {
    "id": "prif",
@@ -405,7 +407,7 @@
    "ok": true,
    "feed": "https://www.asser.nl/rss",
    "found": 206,
-   "relevant": 24
+   "relevant": 23
   },
   {
    "id": "genevaacademy",
@@ -512,8 +514,10 @@
    "name": "arXiv",
    "group": "papers",
    "home": "https://arxiv.org/",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "feed": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22autonomous%20weapons%22%20OR%20abs%3A%22autonomous%20weapon%20systems%22%20OR%20abs%3A%22military%20AI%22%20OR%20abs%3A%22military%20artificial%20intelligence%22%20OR%20abs%3A%22nuclear%20command%22%20OR%20abs%3A%22AI%20arms%20race%22%29%20OR%20%28cat%3Acs.CY%20AND%20%28abs%3A%22AI%20governance%22%20OR%20abs%3A%22international%20security%22%20OR%20abs%3A%22dual-use%22%20OR%20abs%3A%22compute%20governance%22%29%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
+   "found": 60,
+   "relevant": 37
   },
   {
    "id": "arxiv-emerging",

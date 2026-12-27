@@ -1,6 +1,230 @@
 {
- "updated": "2026-12-27T05:03:06Z",
+ "updated": "2026-12-27T13:07:39Z",
  "items": [
+  {
+   "id": "676d342b76573b37",
+   "title": "NATO Proposes Joint Defense Procurement Treaty to Japan: Report",
+   "link": "https://thedefensepost.com/2026/12/27/nato-proposes-joint-defense-procurement-treaty-to-japan-report/",
+   "date": "2026-12-27T12:09:02Z",
+   "summary": "NATO has approached Japan about negotiating a treaty that would let it join the alliance's joint purchases of defense equipment, Nikkei reported, citing a senior NATO official.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "e4696423a1d344cc",
+   "title": "Iran’s President Says Armed Forces Plan Round-the-Clock Missile, Drone Production",
+   "link": "https://thedefensepost.com/2026/12/27/irans-president-says-armed-forces-plan-round-the-clock-missile-drone-production/",
+   "date": "2026-12-27T12:09:02Z",
+   "summary": "Iran's armed forces have drawn up plans to produce missiles and drones around the clock, President Masoud Pezeshkian said on Sunday, Iran International reported.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "580b5c6ec4ff379a",
+   "title": "Poland to Extend Drone Detection Network Along Entire Eastern Border",
+   "link": "https://thedefensepost.com/2026/12/27/poland-to-extend-drone-detection-network-along-entire-eastern-border/",
+   "date": "2026-12-27T12:09:02Z",
+   "summary": "Poland has signed a contract to extend a drone detection network along nearly 1,200 kilometers (746 miles) of its borders with Russia, Belarus, and Ukraine.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "fa50f7a1258a8bd8",
+   "title": "Ukrainian LITAVR Interceptor Downs Jet-Powered Geran-5 Flying at 420 Km Per Hour",
+   "link": "https://thedefensepost.com/2026/12/27/ukrainian-litavr-interceptor-downs-jet-powered-geran-5-flying-at-420-km-per-hour/",
+   "date": "2026-12-27T12:09:02Z",
+   "summary": "A Ukrainian brigade has shot down a Russian jet-powered Geran-5 attack drone with a LITAVR interceptor that guides itself in the final stage of the chase, the drone’s maker said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "cac13e021f873c84",
+   "title": "Saudi Arabia Says Houthi Missile Debris Killed 2 Women in Riyadh",
+   "link": "https://thedefensepost.com/2026/12/27/saudi-arabia-says-houthi-missile-debris-killed-2-women-in-riyadh/",
+   "date": "2026-12-27T12:09:02Z",
+   "summary": "Debris from an intercepted Houthi cruise missile has killed two women and injured 24 people in Riyadh, Saudi Arabia's civil defense agency said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "429d778a3b4531dc",
+   "title": "Hezbollah Confirms Its Military Chief Was Killed in Israeli Strike Near Beirut",
+   "link": "https://thedefensepost.com/2026/12/27/hezbollah-confirms-its-military-chief-was-killed-in-israeli-strike-near-beirut/",
+   "date": "2026-12-27T12:09:02Z",
+   "summary": "Hezbollah has confirmed that its military chief of staff was killed in an Israeli strike near Beirut, after the Israeli military announced his death, in Israel's first strike in the Beirut area since a US-brokered ceasefire took effect in June.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "c628f53550748d28",
+   "title": "Iran’s Foreign Minister Says Nuclear Weapons Ban Remains in Force",
+   "link": "https://thedefensepost.com/2026/12/27/irans-foreign-minister-says-nuclear-weapons-ban-remains-in-force/",
+   "date": "2026-12-27T12:09:02Z",
+   "summary": "Iran's foreign minister has said the country's ban on developing nuclear weapons remains unchanged, less than three weeks after telling a US interviewer that the religious decree behind it no longer existed.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "nuclear"
+   ]
+  },
+  {
+   "id": "b7208a1491950d36",
+   "title": "Neros Ships Bandit Interceptor Drones to Ukraine, US Special Operations, Marines",
+   "link": "https://thedefensepost.com/2026/12/27/neros-ships-bandit-interceptor-drones-to-ukraine-us-special-operations-marines/",
+   "date": "2026-12-27T12:08:02Z",
+   "summary": "US drone maker Neros has started shipping its Bandit interceptor drone to Ukrainian forces, US Special Operations Command, and the US Marine Corps.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "249d890930d58eaf",
+   "title": "Fylingdales radar could leave UK exposed, ministers agreed",
+   "link": "https://ukdefencejournal.org.uk/fylingdales-radar-could-leave-uk-exposed-ministers-agreed/",
+   "date": "2026-12-27T12:00:17Z",
+   "summary": "Jack Straw and Geoff Hoon agreed in 2002 that siting a US missile defence radar at Fylingdales could increase Britain's vulnerability. The post Fylingdales radar could leave UK exposed, ministers agreed first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "2242a68c5698eb3b",
+   "title": "DroneShield hands counter-drone kit to US air command",
+   "link": "https://ukdefencejournal.org.uk/droneshield-hands-counter-drone-kit-to-us-air-command/",
+   "date": "2026-12-27T10:00:04Z",
+   "summary": "DroneShield has completed delivery of counter-drone equipment to US Air Forces Central, the command responsible for American air operations across the Middle East. The post DroneShield hands counter-drone kit to US air command first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "10b8acb8db01b2a5",
+   "title": "Lithuanian firm says it built country’s first Shahed-type drone",
+   "link": "https://defence-blog.com/lithuanian-firm-says-it-built-countrys-first-shahed-type-drone/",
+   "date": "2026-12-27T09:06:44Z",
+   "summary": "A car races down a runway in Lithuania with a delta-wing drone riding in a cradle on its roof, and seconds later the aircraft lifts away and climbs over the forest in test footage released by its maker, which calls it the first Shahed-type drone built in the country. The aircraft is the Nocturn…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "1b6fd1fc8b392ca9",
+   "title": "Echodyne radar data to feed Airwise drone software",
+   "link": "https://ukdefencejournal.org.uk/echodyne-radar-data-to-feed-airwise-drone-software/",
+   "date": "2026-12-27T09:00:48Z",
+   "summary": "Echodyne and Airwise have agreed to feed Echodyne radar tracks into the Airwise Nexus drone operations software, adding a picture of aircraft that do not broadcast their position. The post Echodyne radar data to feed Airwise drone software first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "948b8b61c0efb694",
+   "title": "Firm turning drone frames into batteries joins NATO scheme",
+   "link": "https://ukdefencejournal.org.uk/firm-turning-drone-frames-into-batteries-joins-nato-scheme/",
+   "date": "2026-12-27T08:30:49Z",
+   "summary": "Cranfield start-up The Structural Battery Company, whose technology lets a craft's frame double as its battery, has been picked for NATO DIANA's 2027 cohort. The post Firm turning drone frames into batteries joins NATO scheme first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "45f99585da001706",
+   "title": "Russian drone crashes in Poland, another explodes in Moldova",
+   "link": "https://defence-blog.com/russian-drone-crashes-in-poland-another-explodes-in-moldova/",
+   "date": "2026-12-27T08:28:58Z",
+   "summary": "A Russian drone flew about 20 km (12 miles) into Poland in roughly two and a half minutes before crashing in a field Saturday evening, and hours later a second drone exploded in northern Moldova about 250 meters (820 feet) from the nearest house, officials in the two countries said. The aircraft…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "18edf63d3e575ce2",
+   "title": "Fury drone wingman fires live weapons at Emerald Flag",
+   "link": "https://ukdefencejournal.org.uk/fury-drone-wingman-fires-live-weapons-at-emerald-flag/",
+   "date": "2026-12-27T08:00:18Z",
+   "summary": "Anduril's Fury drone wingman fired live weapons and destroyed a flying target while directed by US fighter pilots at Emerald Flag, just over 400 days after first flight. The post Fury drone wingman fires live weapons at Emerald Flag first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "b5ca53fb9e619d79",
+   "title": "Keel laid for destroyer named after John Lehman",
+   "link": "https://ukdefencejournal.org.uk/keel-laid-for-destroyer-named-after-john-lehman/",
+   "date": "2026-12-27T07:00:06Z",
+   "summary": "Ingalls has authenticated the keel of the future USS John F. Lehman, a Flight III Arleigh Burke destroyer named after Reagan's Navy Secretary, who attended. The post Keel laid for destroyer named after John Lehman first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "48c087aae25bb46c",
+   "title": "European hypersonic interceptor wins hundred million grant",
+   "link": "https://ukdefencejournal.org.uk/european-hypersonic-interceptor-wins-hundred-million-grant/",
+   "date": "2026-12-27T06:00:36Z",
+   "summary": "An MBDA-led consortium of 50 firms in 17 countries has been picked for a €100m EU grant to design and demonstrate Aquila, a European hypersonic interceptor. The post European hypersonic interceptor wins hundred million grant first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
   {
    "id": "c5727834b2c5f40d",
    "title": "Finland Sees Signs Russia Misfired Cruise Missile That Entered Its Airspace",
@@ -1312,86 +1536,6 @@
    ]
   },
   {
-   "id": "712b3be0807cfd9f",
-   "title": "Malaysia Nears Full Refund From Kongsberg Over Canceled Missile Deal",
-   "link": "https://thedefensepost.com/2026/12/24/malaysia-refund-kongsberg-missile/",
-   "date": "2026-12-24T09:40:34Z",
-   "summary": "Malaysia has moved close to recovering the full amount it paid Norway's Kongsberg for Naval Strike Missiles that Oslo blocked, its outgoing defense minister said, Bernama reported.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "249677cc144a4d47",
-   "title": "Iraq Says Counter-Drone System Passed Detection and Shoot-Down Trials",
-   "link": "https://thedefensepost.com/2026/12/24/iraq-counter-drone-system-trials/",
-   "date": "2026-12-24T09:40:21Z",
-   "summary": "Iraq has tested a counter-drone system that detected, intercepted, and shot down drones, the country’s military industries commission said, as Baghdad tries to rebuild air defenses strained by repeated drone attacks.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "5cd0a294206bc996",
-   "title": "US Deploys Altana AI to Map Military Supply Chain Weak Points",
-   "link": "https://thedefensepost.com/2026/12/24/us-darpa-altana-supply-chain/",
-   "date": "2026-12-24T09:40:15Z",
-   "summary": "The Defense Advanced Research Projects Agency (DARPA) is deploying an artificial intelligence platform to map the US military’s supply chain down to the factory level and spot weak points early.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "ai-governance",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "15264223d7f8bfd4",
-   "title": "Houthis Claim Strikes on Saudi Refineries, Riyadh Power Station",
-   "link": "https://thedefensepost.com/2026/12/24/houthis-strikes-saudi-refineries/",
-   "date": "2026-12-24T09:40:01Z",
-   "summary": "Yemen's Houthis have claimed attacks on two Saudi refineries and a power station in Riyadh, while Saudi Arabia said it intercepted a Houthi ballistic missile and drones.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "fa1714fe9df6b4c3",
-   "title": "Work Advances on Italy’s Second FREMM EVO Frigate at Riva Trigoso",
-   "link": "https://thedefensepost.com/2026/12/24/italy-fremm-evo-frigate/",
-   "date": "2026-12-24T09:38:35Z",
-   "summary": "Fincantieri has laid the keel of the second of two FREMM EVO frigates for the Italian Navy, an upgraded version of the multi-mission warship with new radars and anti-drone defenses.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "12cbc26a24a41a33",
-   "title": "Turkey Receives Two More Kizilelma Fighter Drones, Taking Fleet to Five",
-   "link": "https://thedefensepost.com/2026/12/24/turkey-kizilelma-fighter-drones/",
-   "date": "2026-12-24T09:38:03Z",
-   "summary": "Turkey has received two more Bayraktar Kizilelma uncrewed fighter jets from drone maker Baykar, bringing the number of the jet-powered combat drones in its inventory to five, state-run Anadolu Agency reported.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "b100b5cc54e93dbb",
    "title": "Shield signs Dutch industrial deal on drones",
    "link": "https://ukdefencejournal.org.uk/shield-signs-dutch-industrial-deal-on-drones/",
@@ -1729,34 +1873,6 @@
    "summary": "Ultimately, an industrial dispute between Airbus and Dassault over leadership and workshare issues relating to the New Generation Fighter, the centerpiece of FCAS, led to cancellation of the multibillion euro combat aircraft.",
    "source": "breaking",
    "name": "Breaking Defense",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "468b963d7ba90e95",
-   "title": "Ukraine Says Russia Launched 76 Missiles, Over 240 Drones in Pre-Christmas Barrage",
-   "link": "https://thedefensepost.com/2026/12/23/ukraine-russia-missile-barrage/",
-   "date": "2026-12-23T16:22:56Z",
-   "summary": "Ukraine's president has said Russia fired 36 ballistic missiles, 40 cruise and air-launched missiles, and more than 240 attack drones at Ukraine on the eve of a Christmas ceasefire.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "peacebuilding",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "464f90d3868af58a",
-   "title": "Poland Orders 46 Homegrown Air Defense Radars in $2 Billion Deal",
-   "link": "https://thedefensepost.com/2026/12/23/poland-air-defense-radars/",
-   "date": "2026-12-23T16:22:15Z",
-   "summary": "Poland has ordered 46 domestically developed Sajna fire-control radars for about $2 billion (8.3 billion zlotys), giving its short-range Narew air defense batteries their main sensor.",
-   "source": "defensepost",
-   "name": "The Defense Post",
    "group": "news",
    "topics": [
     "defence-tech"
