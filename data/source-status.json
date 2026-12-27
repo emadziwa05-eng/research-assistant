@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T20:50:16Z",
+ "checked": "2026-12-27T05:03:06Z",
  "feeds": [
   {
    "id": "sipri",
@@ -26,8 +26,10 @@
    "name": "UN News: Peace and Security",
    "group": "un",
    "home": "https://news.un.org/en/news/topic/peace-and-security",
-   "ok": false,
-   "error": "no items in feed"
+   "ok": true,
+   "feed": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
+   "found": 30,
+   "relevant": 11
   },
   {
    "id": "un-press",
@@ -95,7 +97,7 @@
    "ok": true,
    "feed": "https://www.justsecurity.org/feed/",
    "found": 10,
-   "relevant": 3
+   "relevant": 2
   },
   {
    "id": "lawfare",
@@ -132,8 +134,10 @@
    "name": "European Leadership Network",
    "group": "institute",
    "home": "https://europeanleadershipnetwork.org/",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "feed": "https://europeanleadershipnetwork.org/feed/",
+   "found": 2,
+   "relevant": 0
   },
   {
    "id": "vcdnp",
@@ -210,8 +214,10 @@
    "name": "Reaching Critical Will / WILPF",
    "group": "institute",
    "home": "https://reachingcriticalwill.org/",
-   "ok": false,
-   "error": "HTTP 415; home page: HTTP 403"
+   "ok": true,
+   "feed": "https://www.wilpf.org/feed/",
+   "found": 6,
+   "relevant": 1
   },
   {
    "id": "wotr",
@@ -281,7 +287,7 @@
    "ok": true,
    "feed": "https://thedefensepost.com/feed/",
    "found": 30,
-   "relevant": 19
+   "relevant": 18
   },
   {
    "id": "realcleardefense",
@@ -301,7 +307,7 @@
    "ok": true,
    "feed": "https://ukdefencejournal.org.uk/feed/",
    "found": 10,
-   "relevant": 7
+   "relevant": 5
   },
   {
    "id": "thinkdefence",
@@ -328,10 +334,8 @@
    "name": "EU Non-Proliferation and Disarmament Consortium",
    "group": "institute",
    "home": "https://www.nonproliferation.eu/",
-   "ok": true,
-   "feed": "https://www.nonproliferation.eu/feed/",
-   "found": 10,
-   "relevant": 10
+   "ok": false,
+   "error": "HTTP 520; home page: HTTP 520"
   },
   {
    "id": "prif",
@@ -358,8 +362,10 @@
    "name": "Pugwash Conferences",
    "group": "institute",
    "home": "https://pugwash.org/",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "feed": "https://pugwash.org/feed/",
+   "found": 10,
+   "relevant": 10
   },
   {
    "id": "fli",
@@ -376,8 +382,10 @@
    "name": "Control Arms",
    "group": "institute",
    "home": "https://controlarms.org/",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "feed": "https://controlarms.org/feed/",
+   "found": 10,
+   "relevant": 3
   },
   {
    "id": "gcsp",
@@ -444,16 +452,20 @@
    "name": "International Peace Institute",
    "group": "institute",
    "home": "https://www.ipinst.org/",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "feed": "https://www.ipinst.org/feed",
+   "found": 10,
+   "relevant": 10
   },
   {
    "id": "globalobservatory",
    "name": "IPI Global Observatory",
    "group": "institute",
    "home": "https://theglobalobservatory.org/",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "feed": "https://theglobalobservatory.org/feed/",
+   "found": 10,
+   "relevant": 10
   },
   {
    "id": "prio",
@@ -500,10 +512,8 @@
    "name": "arXiv",
    "group": "papers",
    "home": "https://arxiv.org/",
-   "ok": true,
-   "feed": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22autonomous%20weapons%22%20OR%20abs%3A%22autonomous%20weapon%20systems%22%20OR%20abs%3A%22military%20AI%22%20OR%20abs%3A%22military%20artificial%20intelligence%22%20OR%20abs%3A%22nuclear%20command%22%20OR%20abs%3A%22AI%20arms%20race%22%29%20OR%20%28cat%3Acs.CY%20AND%20%28abs%3A%22AI%20governance%22%20OR%20abs%3A%22international%20security%22%20OR%20abs%3A%22dual-use%22%20OR%20abs%3A%22compute%20governance%22%29%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
-   "found": 60,
-   "relevant": 37
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "id": "arxiv-emerging",
