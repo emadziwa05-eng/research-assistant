@@ -1,6 +1,191 @@
 {
- "updated": "2026-12-27T20:50:28Z",
+ "updated": "2026-12-28T05:24:33Z",
  "items": [
+  {
+   "id": "f4c78f26a5a16b0e",
+   "title": "Romania Reviews Merops Interceptor Drone System at Danube Mouths",
+   "link": "https://thedefensepost.com/2026/12/27/romania-reviews-merops-interceptor-drone-system-at-danube-mouths/",
+   "date": "2026-12-28T04:31:02Z",
+   "summary": "Romania’s military reviewed the Merops interceptor drone system at the mouths of the Danube on Sunday, as radar contacts near its border sent fighter jets up three times.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ca8b0a39a9f85e8c",
+   "title": "Poland Orders Border Residents to Shelter as Russian Drone Hits 10 Kilometers Away",
+   "link": "https://thedefensepost.com/2026/12/27/poland-orders-border-residents-to-shelter-as-russian-drone-hits-10-kilometers-away/",
+   "date": "2026-12-28T04:31:02Z",
+   "summary": "Poland told residents of two border provinces to take shelter on Sunday as a Russian drone hit about 10 kilometers (6 miles) from its frontier with Ukraine, Interia reported.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "92e4f950a30adf42",
+   "title": "Shield’s Hivemind AI Pilot Flew Green Wolf Drones in Hunt for Mock Enemy Radar",
+   "link": "https://thedefensepost.com/2026/12/27/shields-hivemind-ai-pilot-flew-green-wolf-drones-in-hunt-for-mock-enemy-radar/",
+   "date": "2026-12-28T04:30:12Z",
+   "summary": "Shield, formerly Shield AI, said its Hivemind autonomy software flew two L3Harris Green Wolf electronic warfare drones in a live search for a simulated enemy air defense radar.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "ai-governance",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "bb6b440f87a545b1",
+   "title": "German State of Bavaria Drafts Law Letting Arms Plants Down Drones Themselves",
+   "link": "https://thedefensepost.com/2026/12/27/german-state-of-bavaria-drafts-law-letting-arms-plants-down-drones-themselves/",
+   "date": "2026-12-28T04:30:12Z",
+   "summary": "Arms makers, refineries, and data centers in Bavaria would be allowed to take down drones over their own sites under a draft law the German state’s cabinet approved on Tuesday.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "671c0c8d6c5feb75",
+   "title": "US Exempts British Windracers Cargo Drones From Foreign Drone Ban",
+   "link": "https://thedefensepost.com/2026/12/27/us-exempts-british-windracers-cargo-drones-from-foreign-drone-ban/",
+   "date": "2026-12-28T04:30:12Z",
+   "summary": "The United States has exempted British firm Windracers’ ULTRA heavy-lift drones from its restrictions on foreign-made uncrewed aircraft, clearing a cargo drone already used by Ukraine.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "adf6283b75dfca8b",
+   "title": "Lithuania’s Army Buys First Homegrown Ground Drones for Resupply, Evacuation",
+   "link": "https://thedefensepost.com/2026/12/27/lithuanias-army-buys-first-homegrown-ground-drones-for-resupply-evacuation/",
+   "date": "2026-12-28T04:30:12Z",
+   "summary": "Lithuania’s army has bought its first ground drones made in the country, wheeled vehicles meant to carry supplies to troops and bring wounded soldiers back at less risk to others.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "731650cd8d4b0ac7",
+   "title": "Ukraine Says Russia Broke Christmas Truce 7,383 Times Before Second Stage",
+   "link": "https://thedefensepost.com/2026/12/27/ukraine-says-russia-broke-christmas-truce-7383-times-before-second-stage/",
+   "date": "2026-12-28T04:29:02Z",
+   "summary": "Ukraine has said Russian forces violated the first 48-hour stage of the Christmas truce 7,383 times, mostly with drone strikes, days before a second stage is due to begin.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "3aac76e6d34b8774",
+   "title": "South Korea Orders K2 Tanks for Its Marine Corps in $279M Deal",
+   "link": "https://thedefensepost.com/2026/12/27/south-korea-orders-k2-tanks-for-its-marine-corps-in-279m-deal/",
+   "date": "2026-12-28T04:29:02Z",
+   "summary": "South Korea has signed a $279.4-million (372.9 billion won) contract with Hyundai Rotem to build K2 Black Panther main battle tanks for its Marine Corps.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "764a19d87a5212bb",
+   "title": "South Korea Orders More Hyungung Anti-Tank Missiles in $81.5M Deal",
+   "link": "https://thedefensepost.com/2026/12/27/south-korea-orders-more-hyungung-anti-tank-missiles-in-81-5m-deal/",
+   "date": "2026-12-28T04:29:02Z",
+   "summary": "South Korea has ordered another batch of Hyungung anti-tank guided missiles from LIG Defense & Aerospace in a $81.5-million (108.8 billion won) deal.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "14b620d267009f7c",
+   "title": "How Rapid Dragon Turns Cargo Planes Into Missile Launchers",
+   "link": "https://thedefensepost.com/2026/12/27/how-rapid-dragon-turns-cargo-planes-into-missile-launchers/",
+   "date": "2026-12-28T03:26:01Z",
+   "summary": "Rapid Dragon is a US Air Force system that lets ordinary cargo planes such as the C-130 and C-17 drop pallets of long-range cruise missiles out of their rear ramps and launch them in midair.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "0399cd12cc669348",
+   "title": "How Do Air Forces Suppress Enemy Air Defenses?",
+   "link": "https://thedefensepost.com/2026/12/27/how-do-air-forces-suppress-enemy-air-defenses/",
+   "date": "2026-12-28T03:19:02Z",
+   "summary": "Suppression of enemy air defenses, known as SEAD, is the air combat mission of finding, jamming, deceiving, and destroying an enemy's surface-to-air missile radars so that other aircraft can fly through defended airspace.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "0f03e0caa03a0066",
+   "title": "SOM Cruise Missile by the Numbers: Turkey’s Standoff Strike Weapon",
+   "link": "https://thedefensepost.com/2026/12/27/som-cruise-missile-by-the-numbers-turkeys-standoff-strike-weapon/",
+   "date": "2026-12-28T03:19:02Z",
+   "summary": "SOM is Turkey's family of air-launched cruise missiles, built by missile maker Roketsan with the TUBITAK SAGE defense research institute to hit defended targets on land and at sea from about 250 kilometers away.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "761b2c180524c0d9",
+   "title": "Royal Navy’s Gibraltar facility gets major upgrade",
+   "link": "https://ukdefencejournal.org.uk/royal-navys-gibraltar-facility-gets-major-upgrade/",
+   "date": "2026-12-27T22:00:52Z",
+   "summary": "Work has begun on a £35m upgrade of Gibraltar's South Mole, adding dive team buildings, ammunition storage and shore power for visiting warships by July 2029. The post Royal Navy’s Gibraltar facility gets major upgrade first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "conventional",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "7793d883582592c1",
+   "title": "Ship-launched drone tracks Marines landing at REPMUS",
+   "link": "https://ukdefencejournal.org.uk/ship-launched-drone-tracks-marines-landing-at-repmus/",
+   "date": "2026-12-27T21:00:01Z",
+   "summary": "TEKEVER's AR3 EVO drone carrying Arkeus' Warden hyperspectral sensor tracked Marines landing ashore from a Portuguese Navy ship during REPMUS. The post Ship-launched drone tracks Marines landing at REPMUS first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
   {
    "id": "e517cf5822addb51",
    "title": "British drone boat maker Kraken opens Florida factory",
@@ -1165,138 +1350,6 @@
    ]
   },
   {
-   "id": "cd1901ee3b2a6e98",
-   "title": "F-35 Block 4 by the Numbers: Cost, Delays, and New Weapons",
-   "link": "https://thedefensepost.com/2026/12/25/f-35-block-4-by-the-numbers-cost-delays-and-new-weapons/",
-   "date": "2026-12-25T13:08:12Z",
-   "summary": "F-35 Block 4 is the long-running hardware and software modernization of Lockheed Martin's F-35 stealth fighter, meant to give the jet new weapons, better sensors, and stronger electronic warfare tools.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "d072e8429089645a",
-   "title": "Why the End of UNIFIL, the UN Force in Lebanon, Matters",
-   "link": "https://thedefensepost.com/2026/12/25/why-the-end-of-unifil-the-un-force-in-lebanon-matters/",
-   "date": "2026-12-25T13:08:11Z",
-   "summary": "The United Nations Interim Force in Lebanon is the UN peacekeeping mission that has watched over south Lebanon and the frontier with Israel since 1978, and its mandate ends on December 31, 2026.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "peacebuilding"
-   ]
-  },
-  {
-   "id": "f19b48e7ad31a03e",
-   "title": "Ukraine Says Homegrown FP-7 Ballistic Missile Hit Russian Target",
-   "link": "https://thedefensepost.com/2026/12/25/ukraine-says-homegrown-fp-7-ballistic-missile-hit-russian-target/",
-   "date": "2026-12-25T13:08:10Z",
-   "summary": "Ukraine has used its homegrown FP-7 ballistic missile against a Russian military target, its president said, calling it the first fully effective strike by a Ukrainian-made ballistic missile.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "da4b2f1e622bc76c",
-   "title": "US Fields Counter-Drone Lasers at Florida Air Base for G20 Summit",
-   "link": "https://thedefensepost.com/2026/12/25/us-fields-counter-drone-lasers-at-florida-air-base-for-g20-summit/",
-   "date": "2026-12-25T13:08:02Z",
-   "summary": "The US Air Force has fielded layered counter-drone defenses, including high-energy lasers, at a Florida base supporting the G20 summit, the service said.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "ef17ebc4627c92d9",
-   "title": "Shield AI Completes First Vertical Engine Runs of X-BAT Fighter Drone",
-   "link": "https://thedefensepost.com/2026/12/25/shield-ai-completes-first-vertical-engine-runs-of-x-bat-fighter-drone/",
-   "date": "2026-12-25T13:08:02Z",
-   "summary": "US company Shield AI has completed the first vertical engine runs of its X-BAT fighter drone, a step toward the jet’s planned takeoffs and landings without a runway.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "ai-governance",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "0285ceb50abb9789",
-   "title": "Ukraine Says Christmas Truce Mostly Holding Despite Front-Line Violations",
-   "link": "https://thedefensepost.com/2026/12/25/ukraine-says-christmas-truce-mostly-holding-despite-front-line-violations/",
-   "date": "2026-12-25T13:08:02Z",
-   "summary": "Ukraine's president has said Russia has carried out no missile strikes, glide bomb attacks, or mass drone raids since a Christmas truce began, but accused Russian forces of violations along the front line, Ukrinform reported.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "034808d08b86bfc1",
-   "title": "Ukraine Says Russian Missiles Crossed Belarusian Airspace in Pre-Truce Attack",
-   "link": "https://thedefensepost.com/2026/12/25/ukraine-says-russian-missiles-crossed-belarusian-airspace-in-pre-truce-attack/",
-   "date": "2026-12-25T13:08:02Z",
-   "summary": "Ukraine's foreign minister has said some Russian missiles flew through Belarusian airspace during Russia's mass attack on Ukraine hours before a Christmas truce took effect, calling Belarus an accomplice to the war.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "bdd5916cc0cd32ab",
-   "title": "Taiwan’s Homebuilt Submarine Moves to Deep-Water Trials",
-   "link": "https://thedefensepost.com/2026/12/25/taiwans-homebuilt-submarine-moves-to-deep-water-trials/",
-   "date": "2026-12-25T13:07:02Z",
-   "summary": "Taiwan has begun deep-water dive tests of its first homebuilt submarine, the final stage of the delayed boat's diving trials before it can be handed over to the navy.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "713f39688dd42750",
-   "title": "Estonia Receives Final K9 Howitzers From South Korea",
-   "link": "https://thedefensepost.com/2026/12/25/estonia-receives-final-k9-howitzers-from-south-korea/",
-   "date": "2026-12-25T13:07:02Z",
-   "summary": "Estonia has received the last of its South Korean K9 self-propelled howitzers, completing a 36-gun fleet that replaces towed artillery in its defense forces.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "71f09b583b3770b0",
-   "title": "Bangladesh Signs Deal With China for J-10CE Fighter Jets",
-   "link": "https://thedefensepost.com/2026/12/25/bangladesh-signs-deal-with-china-for-j-10ce-fighter-jets/",
-   "date": "2026-12-25T13:07:02Z",
-   "summary": "Bangladesh has signed a government-to-government agreement with a Chinese state exporter to buy J-10CE multirole fighters as it modernizes its air force.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "23a78113ddad4648",
    "title": "Finnish jets shot down likely Russian cruise missile",
    "link": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile/",
@@ -1613,33 +1666,6 @@
    "group": "news",
    "topics": [
     "space-missiles"
-   ]
-  },
-  {
-   "id": "7ffb86619df6f3f5",
-   "title": "Italy Denies Plans to Send 12 Eurofighter Jets to Ukraine",
-   "link": "https://thedefensepost.com/2026/12/24/italy-denies-eurofighter-plan-ukraine/",
-   "date": "2026-12-24T09:57:53Z",
-   "summary": "Italy has dismissed reports that its latest military aid package for Ukraine includes 12 Eurofighter Typhoon combat aircraft.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "c7f9d7cac9d6cc51",
-   "title": "Finland Shoots Down Suspected Drone That Crossed Its Eastern Border",
-   "link": "https://thedefensepost.com/2026/12/24/finland-shoots-down-drone/",
-   "date": "2026-12-24T09:54:30Z",
-   "summary": "Finland has shot down a suspected unmanned aircraft that crossed its eastern border, the defense minister said, marking a rare use of force against an aerial intruder over the NATO member.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "law",
-    "defence-tech"
    ]
   },
   {
@@ -8078,19 +8104,6 @@
    "group": "papers",
    "topics": [
     "ai-governance"
-   ]
-  },
-  {
-   "id": "efcd6b6d29e4b8f5",
-   "title": "[Update] Asser Institute and Clingendael Institute join forces on the resilience of international law",
-   "link": "https://www.asser.nl/news/update-asser-institute-and-clingendael-institute-join-forces-on-the-resilience-of-international-law/",
-   "date": "2026-09-18T12:00:00Z",
-   "summary": "On Monday, the Clingendael Institute and Asser Institute joined forces to organise an event entitled ‘The Resilience of International Law: Creating New Alliances for International Cooperation’. The closed discussion featured a panel composed of René Lefeber (Legal Adviser and Head of the…",
-   "source": "asser",
-   "name": "Asser Institute",
-   "group": "law",
-   "topics": [
-    "law"
    ]
   }
  ]

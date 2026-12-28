@@ -2,23 +2,23 @@
  "id": "2026-W52",
  "start": "2026-12-21",
  "end": "2026-12-27",
- "updated": "2026-12-27T20:50:28Z",
- "total": 207,
+ "updated": "2026-12-28T05:24:33Z",
+ "total": 197,
  "sources": 25,
  "topics": {
-  "defence-tech": 147,
-  "space-missiles": 43,
-  "ai-governance": 14,
-  "peacebuilding": 11,
+  "conventional": 8,
+  "defence-tech": 140,
+  "space-missiles": 40,
+  "ai-governance": 13,
+  "peacebuilding": 10,
   "nuclear": 12,
-  "conventional": 7,
   "quantum": 2,
   "sti": 3,
-  "law": 5,
   "dual-use": 4,
   "disarmament": 4,
   "cbw": 3,
   "transfers": 2,
+  "law": 4,
   "neurotech": 1,
   "ihl": 2,
   "ai-military": 1
@@ -480,34 +480,6 @@
     ]
    },
    {
-    "id": "c7f9d7cac9d6cc51",
-    "title": "Finland Shoots Down Suspected Drone That Crossed Its Eastern Border",
-    "link": "https://thedefensepost.com/2026/12/24/finland-shoots-down-drone/",
-    "date": "2026-12-24T09:54:30Z",
-    "summary": "Finland has shot down a suspected unmanned aircraft that crossed its eastern border, the defense minister said, marking a rare use of force against an aerial intruder over the NATO member.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "law",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "c5d0dd207d481a8b",
-    "title": "Finnish Hornet shoots down drone that crossed from Russia",
-    "link": "https://defence-blog.com/finnish-hornet-shoots-down-drone-that-crossed-from-russia/",
-    "date": "2026-12-23T18:40:31Z",
-    "summary": "A Finnish F/A-18 Hornet fighter shot down an unidentified object with a radar-guided missile on Wednesday after it crossed the border from the direction of Russia and flew over Finland for about 35 minutes, the country’s air force said. The Finnish Defence Forces said the object was most likely a…",
-    "source": "defenceblog",
-    "name": "Defence Blog",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
     "id": "cda5a85abd82d6f2",
     "title": "China Warns of Countermeasures if U.S. Proceeds With AI Export Controls",
     "link": "https://www.realcleardefense.com/china/links/china-warns-of-countermeasures-if-us-proceeds-with-ai-export-controls-2026-12-23",
@@ -561,6 +533,36 @@
     "topics": [
      "space-missiles",
      "peacebuilding"
+    ]
+   },
+   {
+    "id": "c526a12f871c3284",
+    "title": "The Week in Defence: Anti-Drone Zones, HMS Swiftsure and Deep Strike – 19–25 Dec 2026",
+    "link": "https://www.thinkdefence.co.uk/2026/12/week-in-defence-2026-w52/",
+    "date": "2026-12-26T09:00:00Z",
+    "summary": "The Week in Defence covers anti-drone zones across 155 UK sites, HMS Swiftsure’s nuclear recycling milestone, £190m for PrSM, and Ukraine’s Christmas ceasefire.",
+    "source": "thinkdefence",
+    "name": "Think Defence",
+    "group": "news",
+    "topics": [
+     "nuclear",
+     "peacebuilding",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "047ae06bad35e328",
+    "title": "Pentagon plans shared laser weapon for all military branches",
+    "link": "https://defence-blog.com/pentagon-plans-shared-laser-weapon-for-all-military-branches/",
+    "date": "2026-12-25T08:22:01Z",
+    "summary": "The Pentagon has picked a U.S. Navy team in California to lead the logistics and engineering work on a new family of laser weapons meant to protect all branches of the military from drones and cruise missiles. The job went to directed energy specialists at the Naval Surface Warfare Center’s Port…",
+    "source": "defenceblog",
+    "name": "Defence Blog",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "sti",
+     "defence-tech"
     ]
    }
   ]

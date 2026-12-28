@@ -1,0 +1,181 @@
+{
+ "id": "2026-W53",
+ "start": "2026-12-28",
+ "end": "2027-01-03",
+ "updated": "2026-12-28T05:24:33Z",
+ "total": 12,
+ "sources": 1,
+ "topics": {
+  "defence-tech": 9,
+  "ai-governance": 1,
+  "space-missiles": 4
+ },
+ "leading": [
+  {
+   "id": "764a19d87a5212bb",
+   "title": "South Korea Orders More Hyungung Anti-Tank Missiles in $81.5M Deal",
+   "link": "https://thedefensepost.com/2026/12/27/south-korea-orders-more-hyungung-anti-tank-missiles-in-81-5m-deal/",
+   "date": "2026-12-28T04:29:02Z",
+   "summary": "South Korea has ordered another batch of Hyungung anti-tank guided missiles from LIG Defense & Aerospace in a $81.5-million (108.8 billion won) deal.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "14b620d267009f7c",
+   "title": "How Rapid Dragon Turns Cargo Planes Into Missile Launchers",
+   "link": "https://thedefensepost.com/2026/12/27/how-rapid-dragon-turns-cargo-planes-into-missile-launchers/",
+   "date": "2026-12-28T03:26:01Z",
+   "summary": "Rapid Dragon is a US Air Force system that lets ordinary cargo planes such as the C-130 and C-17 drop pallets of long-range cruise missiles out of their rear ramps and launch them in midair.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  }
+ ],
+ "sections": {
+  "un": [],
+  "institute": [],
+  "law": [],
+  "papers": [],
+  "news": [
+   {
+    "id": "0399cd12cc669348",
+    "title": "How Do Air Forces Suppress Enemy Air Defenses?",
+    "link": "https://thedefensepost.com/2026/12/27/how-do-air-forces-suppress-enemy-air-defenses/",
+    "date": "2026-12-28T03:19:02Z",
+    "summary": "Suppression of enemy air defenses, known as SEAD, is the air combat mission of finding, jamming, deceiving, and destroying an enemy's surface-to-air missile radars so that other aircraft can fly through defended airspace.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "0f03e0caa03a0066",
+    "title": "SOM Cruise Missile by the Numbers: Turkey’s Standoff Strike Weapon",
+    "link": "https://thedefensepost.com/2026/12/27/som-cruise-missile-by-the-numbers-turkeys-standoff-strike-weapon/",
+    "date": "2026-12-28T03:19:02Z",
+    "summary": "SOM is Turkey's family of air-launched cruise missiles, built by missile maker Roketsan with the TUBITAK SAGE defense research institute to hit defended targets on land and at sea from about 250 kilometers away.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "92e4f950a30adf42",
+    "title": "Shield’s Hivemind AI Pilot Flew Green Wolf Drones in Hunt for Mock Enemy Radar",
+    "link": "https://thedefensepost.com/2026/12/27/shields-hivemind-ai-pilot-flew-green-wolf-drones-in-hunt-for-mock-enemy-radar/",
+    "date": "2026-12-28T04:30:12Z",
+    "summary": "Shield, formerly Shield AI, said its Hivemind autonomy software flew two L3Harris Green Wolf electronic warfare drones in a live search for a simulated enemy air defense radar.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "ai-governance",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "f4c78f26a5a16b0e",
+    "title": "Romania Reviews Merops Interceptor Drone System at Danube Mouths",
+    "link": "https://thedefensepost.com/2026/12/27/romania-reviews-merops-interceptor-drone-system-at-danube-mouths/",
+    "date": "2026-12-28T04:31:02Z",
+    "summary": "Romania’s military reviewed the Merops interceptor drone system at the mouths of the Danube on Sunday, as radar contacts near its border sent fighter jets up three times.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "ca8b0a39a9f85e8c",
+    "title": "Poland Orders Border Residents to Shelter as Russian Drone Hits 10 Kilometers Away",
+    "link": "https://thedefensepost.com/2026/12/27/poland-orders-border-residents-to-shelter-as-russian-drone-hits-10-kilometers-away/",
+    "date": "2026-12-28T04:31:02Z",
+    "summary": "Poland told residents of two border provinces to take shelter on Sunday as a Russian drone hit about 10 kilometers (6 miles) from its frontier with Ukraine, Interia reported.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "bb6b440f87a545b1",
+    "title": "German State of Bavaria Drafts Law Letting Arms Plants Down Drones Themselves",
+    "link": "https://thedefensepost.com/2026/12/27/german-state-of-bavaria-drafts-law-letting-arms-plants-down-drones-themselves/",
+    "date": "2026-12-28T04:30:12Z",
+    "summary": "Arms makers, refineries, and data centers in Bavaria would be allowed to take down drones over their own sites under a draft law the German state’s cabinet approved on Tuesday.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "671c0c8d6c5feb75",
+    "title": "US Exempts British Windracers Cargo Drones From Foreign Drone Ban",
+    "link": "https://thedefensepost.com/2026/12/27/us-exempts-british-windracers-cargo-drones-from-foreign-drone-ban/",
+    "date": "2026-12-28T04:30:12Z",
+    "summary": "The United States has exempted British firm Windracers’ ULTRA heavy-lift drones from its restrictions on foreign-made uncrewed aircraft, clearing a cargo drone already used by Ukraine.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "adf6283b75dfca8b",
+    "title": "Lithuania’s Army Buys First Homegrown Ground Drones for Resupply, Evacuation",
+    "link": "https://thedefensepost.com/2026/12/27/lithuanias-army-buys-first-homegrown-ground-drones-for-resupply-evacuation/",
+    "date": "2026-12-28T04:30:12Z",
+    "summary": "Lithuania’s army has bought its first ground drones made in the country, wheeled vehicles meant to carry supplies to troops and bring wounded soldiers back at less risk to others.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "731650cd8d4b0ac7",
+    "title": "Ukraine Says Russia Broke Christmas Truce 7,383 Times Before Second Stage",
+    "link": "https://thedefensepost.com/2026/12/27/ukraine-says-russia-broke-christmas-truce-7383-times-before-second-stage/",
+    "date": "2026-12-28T04:29:02Z",
+    "summary": "Ukraine has said Russian forces violated the first 48-hour stage of the Christmas truce 7,383 times, mostly with drone strikes, days before a second stage is due to begin.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "3aac76e6d34b8774",
+    "title": "South Korea Orders K2 Tanks for Its Marine Corps in $279M Deal",
+    "link": "https://thedefensepost.com/2026/12/27/south-korea-orders-k2-tanks-for-its-marine-corps-in-279m-deal/",
+    "date": "2026-12-28T04:29:02Z",
+    "summary": "South Korea has signed a $279.4-million (372.9 billion won) contract with Hyundai Rotem to build K2 Black Panther main battle tanks for its Marine Corps.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "defence-tech"
+    ]
+   }
+  ]
+ }
+}
