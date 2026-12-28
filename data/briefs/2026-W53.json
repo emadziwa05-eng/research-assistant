@@ -2,21 +2,65 @@
  "id": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2026-12-28T05:24:33Z",
- "total": 12,
- "sources": 1,
+ "updated": "2026-12-28T13:25:12Z",
+ "total": 39,
+ "sources": 7,
  "topics": {
-  "defence-tech": 9,
-  "ai-governance": 1,
-  "space-missiles": 4
+  "defence-tech": 31,
+  "space-missiles": 12,
+  "nuclear": 1,
+  "ai-governance": 3,
+  "dual-use": 1,
+  "sti": 1
  },
  "leading": [
   {
-   "id": "764a19d87a5212bb",
-   "title": "South Korea Orders More Hyungung Anti-Tank Missiles in $81.5M Deal",
-   "link": "https://thedefensepost.com/2026/12/27/south-korea-orders-more-hyungung-anti-tank-missiles-in-81-5m-deal/",
-   "date": "2026-12-28T04:29:02Z",
-   "summary": "South Korea has ordered another batch of Hyungung anti-tank guided missiles from LIG Defense & Aerospace in a $81.5-million (108.8 billion won) deal.",
+   "id": "3595768a69f4815f",
+   "title": "Lawfare Daily: Ryan Fedasiuk on AI, China, and Export Controls",
+   "link": "https://www.lawfaremedia.org/article/lawfare-daily--ryan-fedasiuk-on-ai--china--and-export-controls",
+   "date": "2026-12-28T11:00:11Z",
+   "summary": "Peter Harrel and Ryan Fedasiuk discuss the strategic dynamics of U.S.-China AI competition, export controls and more.",
+   "source": "lawfare",
+   "name": "Lawfare",
+   "group": "law",
+   "topics": [
+    "ai-governance",
+    "dual-use"
+   ]
+  },
+  {
+   "id": "5258c1b8d0f02d79",
+   "title": "Chinese Sat Weapon Test Marks ‘Sputnik Moment’ in New Space Race",
+   "link": "https://www.realcleardefense.com/china/links/chinese-sat-weapon-test-marks-sputnik-moment-in-new-space-race-2026-12-28",
+   "date": "2026-12-28T12:04:09Z",
+   "summary": "Reuters When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "886a4c7ba5dcb96e",
+   "title": "China Builds Warships, Jets & Missiles as U.S. Spends on Maintenance",
+   "link": "https://www.realcleardefense.com/china/links/china-builds-warships-jets-missiles-as-us-spends-on-maintenance-2026-12-28",
+   "date": "2026-12-28T12:04:09Z",
+   "summary": "EAT Despite the US outspending China by nearly 2.8 times, Beijing may have already surpassed Washington in one critical domain.",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "5d205134eb775106",
+   "title": "Japan Funds Hypersonic Missile That Launches From Beneath the Sea",
+   "link": "https://thedefensepost.com/2026/12/28/japan-submarine-hypersonic-missile/",
+   "date": "2026-12-28T10:17:34Z",
+   "summary": "Japan’s hypersonic missile program is heading underwater.",
    "source": "defensepost",
    "name": "The Defense Post",
    "group": "news",
@@ -25,13 +69,27 @@
    ]
   },
   {
-   "id": "14b620d267009f7c",
-   "title": "How Rapid Dragon Turns Cargo Planes Into Missile Launchers",
-   "link": "https://thedefensepost.com/2026/12/27/how-rapid-dragon-turns-cargo-planes-into-missile-launchers/",
-   "date": "2026-12-28T03:26:01Z",
-   "summary": "Rapid Dragon is a US Air Force system that lets ordinary cargo planes such as the C-130 and C-17 drop pallets of long-range cruise missiles out of their rear ramps and launch them in midair.",
+   "id": "c8b7497ac71d4a99",
+   "title": "NATO to Send AWACS Radar Plane North After Finland Downs Russian Missile: Report",
+   "link": "https://thedefensepost.com/2026/12/28/nato-awacs-nordic-finland-missile/",
+   "date": "2026-12-28T09:21:46Z",
+   "summary": "NATO will station an airborne radar surveillance aircraft over its northern region in January, a senior alliance military official has told Finnish public broadcaster Yle, days after Finland shot down a Russian cruise missile.",
    "source": "defensepost",
    "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d714096935cbc178",
+   "title": "Fire hits Russian missile plant after Ukrainian strike",
+   "link": "https://defence-blog.com/fire-hits-russian-missile-plant-after-ukrainian-strike/",
+   "date": "2026-12-28T09:16:20Z",
+   "summary": "A large fire broke out at a Russian plant that makes cruise missiles after Ukrainian missiles reportedly struck the city of Smolensk overnight, according to monitoring channels and videos analyzed by the independent news outlet. The outlet geolocated the footage to the Smolensk Aviation Plant…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
    "group": "news",
    "topics": [
     "space-missiles"
@@ -44,6 +102,101 @@
   "law": [],
   "papers": [],
   "news": [
+   {
+    "id": "844b96e81f8270eb",
+    "title": "America Needs a Strategy for French Forward Deterrence",
+    "link": "https://www.realcleardefense.com/europe/links/america-needs-a-strategy-for-french-forward-deterrence-2026-12-28",
+    "date": "2026-12-28T12:03:09Z",
+    "summary": "Paul Cormarie, Orbis This year’s annual NATO Steadfast Noon nuclear exercise took place, as usual, without France participating because of its voluntary exclusion from the Nuclear Planning Group...",
+    "source": "realcleardefense",
+    "name": "RealClearDefense",
+    "group": "news",
+    "topics": [
+     "nuclear"
+    ]
+   },
+   {
+    "id": "925c7f602b5c75a8",
+    "title": "Turkish ship-hunting ballistic missile passes key test",
+    "link": "https://defence-blog.com/turkish-ship-hunting-ballistic-missile-passes-key-test/",
+    "date": "2026-12-28T09:05:20Z",
+    "summary": "Türkiye fired Tayfun Block-2 ballistic missiles in a salvo during an acceptance test and also completed testing of the newer Block-3 version, the head of the country’s defense procurement agency said Monday. Haluk Görgün, who leads Türkiye’s Presidency of Defense Industries, announced the results…",
+    "source": "defenceblog",
+    "name": "Defence Blog",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "5c066798e2dd00f1",
+    "title": "South Korea orders more Cheongwang laser cannons",
+    "link": "https://defence-blog.com/south-korea-orders-more-cheongwang-laser-cannons/",
+    "date": "2026-12-28T08:43:20Z",
+    "summary": "South Korea has ordered additional Cheongwang laser weapons, which shoot down drones for about $1.50 per shot, under a contract worth approximately $124 million (165.3 billion won), manufacturer Hanwha Systems said Monday. The company signed the deal with South Korea’s Defense Acquisition Program…",
+    "source": "defenceblog",
+    "name": "Defence Blog",
+    "group": "news",
+    "topics": [
+     "sti",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "83eceac905baba96",
+    "title": "United States launches military strikes against Cuba",
+    "link": "https://ukdefencejournal.org.uk/united-states-launches-military-strikes-against-cuba/",
+    "date": "2026-12-28T07:47:43Z",
+    "summary": "President Trump says American forces have destroyed a military facility and naval shipyard in the Port of Havana, which he describes as the centre of Cuba's offensive drone and missile programme. The post United States launches military strikes against Cuba first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "c2b5b4bb7aaa14b5",
+    "title": "Trump announces U.S. strike on Cuban drone and missile program",
+    "link": "https://defence-blog.com/trump-announces-u-s-strike-on-cuban-drone-and-missile-program/",
+    "date": "2026-12-28T07:23:38Z",
+    "summary": "President Donald Trump said early Monday that the U.S. military had struck Cuba and destroyed a military facility and naval shipyard in the Port of Havana, where he said the Cuban government was building attack drones that could threaten the United States. Trump announced the operation in a social…",
+    "source": "defenceblog",
+    "name": "Defence Blog",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "764a19d87a5212bb",
+    "title": "South Korea Orders More Hyungung Anti-Tank Missiles in $81.5M Deal",
+    "link": "https://thedefensepost.com/2026/12/27/south-korea-orders-more-hyungung-anti-tank-missiles-in-81-5m-deal/",
+    "date": "2026-12-28T04:29:02Z",
+    "summary": "South Korea has ordered another batch of Hyungung anti-tank guided missiles from LIG Defense & Aerospace in a $81.5-million (108.8 billion won) deal.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "14b620d267009f7c",
+    "title": "How Rapid Dragon Turns Cargo Planes Into Missile Launchers",
+    "link": "https://thedefensepost.com/2026/12/27/how-rapid-dragon-turns-cargo-planes-into-missile-launchers/",
+    "date": "2026-12-28T03:26:01Z",
+    "summary": "Rapid Dragon is a US Air Force system that lets ordinary cargo planes such as the C-130 and C-17 drop pallets of long-range cruise missiles out of their rear ramps and launch them in midair.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
    {
     "id": "0399cd12cc669348",
     "title": "How Do Air Forces Suppress Enemy Air Defenses?",
@@ -72,6 +225,20 @@
     ]
    },
    {
+    "id": "d2a1c3670d049168",
+    "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
+    "link": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
+    "date": "2026-12-28T08:30:11Z",
+    "summary": "Over four years of total war, Ukraine has become the world’s most compelling and consequential test bed for battlefield medicine. Old-school military tactics have merged with drones and AI to increase battlefield lethality, while attacks on military medics, civilian hospitals, and population…",
+    "source": "wotr",
+    "name": "War on the Rocks",
+    "group": "news",
+    "topics": [
+     "ai-governance",
+     "defence-tech"
+    ]
+   },
+   {
     "id": "92e4f950a30adf42",
     "title": "Shield’s Hivemind AI Pilot Flew Green Wolf Drones in Hunt for Mock Enemy Radar",
     "link": "https://thedefensepost.com/2026/12/27/shields-hivemind-ai-pilot-flew-green-wolf-drones-in-hunt-for-mock-enemy-radar/",
@@ -86,91 +253,13 @@
     ]
    },
    {
-    "id": "f4c78f26a5a16b0e",
-    "title": "Romania Reviews Merops Interceptor Drone System at Danube Mouths",
-    "link": "https://thedefensepost.com/2026/12/27/romania-reviews-merops-interceptor-drone-system-at-danube-mouths/",
-    "date": "2026-12-28T04:31:02Z",
-    "summary": "Romania’s military reviewed the Merops interceptor drone system at the mouths of the Danube on Sunday, as radar contacts near its border sent fighter jets up three times.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "ca8b0a39a9f85e8c",
-    "title": "Poland Orders Border Residents to Shelter as Russian Drone Hits 10 Kilometers Away",
-    "link": "https://thedefensepost.com/2026/12/27/poland-orders-border-residents-to-shelter-as-russian-drone-hits-10-kilometers-away/",
-    "date": "2026-12-28T04:31:02Z",
-    "summary": "Poland told residents of two border provinces to take shelter on Sunday as a Russian drone hit about 10 kilometers (6 miles) from its frontier with Ukraine, Interia reported.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "bb6b440f87a545b1",
-    "title": "German State of Bavaria Drafts Law Letting Arms Plants Down Drones Themselves",
-    "link": "https://thedefensepost.com/2026/12/27/german-state-of-bavaria-drafts-law-letting-arms-plants-down-drones-themselves/",
-    "date": "2026-12-28T04:30:12Z",
-    "summary": "Arms makers, refineries, and data centers in Bavaria would be allowed to take down drones over their own sites under a draft law the German state’s cabinet approved on Tuesday.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "671c0c8d6c5feb75",
-    "title": "US Exempts British Windracers Cargo Drones From Foreign Drone Ban",
-    "link": "https://thedefensepost.com/2026/12/27/us-exempts-british-windracers-cargo-drones-from-foreign-drone-ban/",
-    "date": "2026-12-28T04:30:12Z",
-    "summary": "The United States has exempted British firm Windracers’ ULTRA heavy-lift drones from its restrictions on foreign-made uncrewed aircraft, clearing a cargo drone already used by Ukraine.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "adf6283b75dfca8b",
-    "title": "Lithuania’s Army Buys First Homegrown Ground Drones for Resupply, Evacuation",
-    "link": "https://thedefensepost.com/2026/12/27/lithuanias-army-buys-first-homegrown-ground-drones-for-resupply-evacuation/",
-    "date": "2026-12-28T04:30:12Z",
-    "summary": "Lithuania’s army has bought its first ground drones made in the country, wheeled vehicles meant to carry supplies to troops and bring wounded soldiers back at less risk to others.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "731650cd8d4b0ac7",
-    "title": "Ukraine Says Russia Broke Christmas Truce 7,383 Times Before Second Stage",
-    "link": "https://thedefensepost.com/2026/12/27/ukraine-says-russia-broke-christmas-truce-7383-times-before-second-stage/",
-    "date": "2026-12-28T04:29:02Z",
-    "summary": "Ukraine has said Russian forces violated the first 48-hour stage of the Christmas truce 7,383 times, mostly with drone strikes, days before a second stage is due to begin.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "3aac76e6d34b8774",
-    "title": "South Korea Orders K2 Tanks for Its Marine Corps in $279M Deal",
-    "link": "https://thedefensepost.com/2026/12/27/south-korea-orders-k2-tanks-for-its-marine-corps-in-279m-deal/",
-    "date": "2026-12-28T04:29:02Z",
-    "summary": "South Korea has signed a $279.4-million (372.9 billion won) contract with Hyundai Rotem to build K2 Black Panther main battle tanks for its Marine Corps.",
-    "source": "defensepost",
-    "name": "The Defense Post",
+    "id": "b9209d32b17f1b11",
+    "title": "US launches military attack on Cuba, in what Trump calls ‘precision strikes’",
+    "link": "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes/",
+    "date": "2026-12-28T13:07:05Z",
+    "summary": "Defense Secretary Pete Hegseth said F-35 fighter jets were used in the attack.",
+    "source": "breaking",
+    "name": "Breaking Defense",
     "group": "news",
     "topics": [
      "defence-tech"
