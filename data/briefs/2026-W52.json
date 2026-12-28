@@ -2,13 +2,13 @@
  "id": "2026-W52",
  "start": "2026-12-21",
  "end": "2026-12-27",
- "updated": "2026-12-28T13:25:12Z",
- "total": 187,
+ "updated": "2026-12-28T20:56:02Z",
+ "total": 184,
  "sources": 25,
  "topics": {
   "conventional": 8,
-  "defence-tech": 131,
-  "space-missiles": 38,
+  "defence-tech": 129,
+  "space-missiles": 37,
   "ai-governance": 12,
   "peacebuilding": 9,
   "nuclear": 12,
@@ -385,32 +385,6 @@
   ],
   "news": [
    {
-    "id": "63a5d4b174c9a512",
-    "title": "Ukraine says its own ballistic missiles hit plant in Russia",
-    "link": "https://defence-blog.com/ukraine-says-its-own-ballistic-missiles-hit-plant-in-russia/",
-    "date": "2026-12-27T15:01:21Z",
-    "summary": "Ukraine used four types of its own missiles, including two ballistic models, to strike a Russian plant that makes parts for Iskander and Kinzhal missiles, President Volodymyr Zelenskyy said Sunday, calling it the first time a target inside Russia had been hit with the country’s homegrown ballistic…",
-    "source": "defenceblog",
-    "name": "Defence Blog",
-    "group": "news",
-    "topics": [
-     "space-missiles"
-    ]
-   },
-   {
-    "id": "0d87ba8c4adc6903",
-    "title": "Ukraine Says Russian Ballistic Missiles Hit Kyiv Hour After Christmas Truce",
-    "link": "https://thedefensepost.com/2026/12/25/ukraine-says-russian-ballistic-missiles-hit-kyiv-hour-after-christmas-truce/",
-    "date": "2026-12-26T04:17:02Z",
-    "summary": "Ukraine has said Russia fired ballistic missiles at Kyiv about an hour after a 48-hour Christmas truce expired, hitting an infrastructure facility and cutting water supplies across much of the capital.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles"
-    ]
-   },
-   {
     "id": "23a78113ddad4648",
     "title": "Finnish jets shot down likely Russian cruise missile",
     "link": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile/",
@@ -549,6 +523,33 @@
     "group": "news",
     "topics": [
      "transfers",
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "761b2c180524c0d9",
+    "title": "Royal Navy’s Gibraltar facility gets major upgrade",
+    "link": "https://ukdefencejournal.org.uk/royal-navys-gibraltar-facility-gets-major-upgrade/",
+    "date": "2026-12-27T22:00:52Z",
+    "summary": "Work has begun on a £35m upgrade of Gibraltar's South Mole, adding dive team buildings, ammunition storage and shore power for visiting warships by July 2029. The post Royal Navy’s Gibraltar facility gets major upgrade first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "conventional",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "95e6acd630ab1b24",
+    "title": "UK won’t say if Navy still holds older Tomahawks",
+    "link": "https://ukdefencejournal.org.uk/uk-wont-say-if-navy-still-holds-older-tomahawks/",
+    "date": "2026-12-27T18:00:52Z",
+    "summary": "The MoD will not say whether the Royal Navy still holds Block III Tomahawk missiles, citing operational security, as the fleet is upgraded to Block V. The post UK won’t say if Navy still holds older Tomahawks first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
      "space-missiles"
     ]
    }

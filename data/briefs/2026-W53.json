@@ -2,16 +2,18 @@
  "id": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2026-12-28T13:25:12Z",
- "total": 39,
- "sources": 7,
+ "updated": "2026-12-28T20:56:02Z",
+ "total": 51,
+ "sources": 9,
  "topics": {
-  "defence-tech": 31,
-  "space-missiles": 12,
+  "space-missiles": 17,
+  "defence-tech": 40,
+  "law": 1,
+  "sti": 2,
+  "cyber": 1,
   "nuclear": 1,
   "ai-governance": 3,
-  "dual-use": 1,
-  "sti": 1
+  "dual-use": 1
  },
  "leading": [
   {
@@ -29,26 +31,39 @@
    ]
   },
   {
-   "id": "5258c1b8d0f02d79",
-   "title": "Chinese Sat Weapon Test Marks ‘Sputnik Moment’ in New Space Race",
-   "link": "https://www.realcleardefense.com/china/links/chinese-sat-weapon-test-marks-sputnik-moment-in-new-space-race-2026-12-28",
-   "date": "2026-12-28T12:04:09Z",
-   "summary": "Reuters When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the...",
-   "source": "realcleardefense",
-   "name": "RealClearDefense",
+   "id": "7e1053347f9293d7",
+   "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
+   "link": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
+   "date": "2026-12-28T18:38:07Z",
+   "summary": "Expert Q&A on why U.S. strikes against Cuba violate international law and the law governing what comes next.",
+   "source": "justsecurity",
+   "name": "Just Security",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "d7797bf00aed0de7",
+   "title": "Putin admits Russian missile strayed into Finland",
+   "link": "https://ukdefencejournal.org.uk/putin-admits-russian-missile-strayed-into-finland/",
+   "date": "2026-12-28T20:25:47Z",
+   "summary": "Vladimir Putin has admitted the cruise missile shot down over Finland last week was Russian, after pro-Kremlin commentators and accounts online insisted it was a Ukrainian provocation. The post Putin admits Russian missile strayed into Finland first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
    "group": "news",
    "topics": [
     "space-missiles"
    ]
   },
   {
-   "id": "886a4c7ba5dcb96e",
-   "title": "China Builds Warships, Jets & Missiles as U.S. Spends on Maintenance",
-   "link": "https://www.realcleardefense.com/china/links/china-builds-warships-jets-missiles-as-us-spends-on-maintenance-2026-12-28",
-   "date": "2026-12-28T12:04:09Z",
-   "summary": "EAT Despite the US outspending China by nearly 2.8 times, Beijing may have already surpassed Washington in one critical domain.",
-   "source": "realcleardefense",
-   "name": "RealClearDefense",
+   "id": "50372d14c9f238a0",
+   "title": "Why has the US attacked Cuba and what could happen next?",
+   "link": "https://ukdefencejournal.org.uk/why-has-the-us-attacked-cuba-and-what-could-happen-next/",
+   "date": "2026-12-28T19:54:40Z",
+   "summary": "The US has launched military strikes on Cuba, targeting what it says are drone and missile facilities in the capital, Havana. President Donald Trump said Cuba had been using these facilities to develop weapons that could threaten the US, and that the threat had to be removed. But many analysts…",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
    "group": "news",
    "topics": [
     "space-missiles",
@@ -56,43 +71,31 @@
    ]
   },
   {
-   "id": "5d205134eb775106",
-   "title": "Japan Funds Hypersonic Missile That Launches From Beneath the Sea",
-   "link": "https://thedefensepost.com/2026/12/28/japan-submarine-hypersonic-missile/",
-   "date": "2026-12-28T10:17:34Z",
-   "summary": "Japan’s hypersonic missile program is heading underwater.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "c8b7497ac71d4a99",
-   "title": "NATO to Send AWACS Radar Plane North After Finland Downs Russian Missile: Report",
-   "link": "https://thedefensepost.com/2026/12/28/nato-awacs-nordic-finland-missile/",
-   "date": "2026-12-28T09:21:46Z",
-   "summary": "NATO will station an airborne radar surveillance aircraft over its northern region in January, a senior alliance military official has told Finnish public broadcaster Yle, days after Finland shot down a Russian cruise missile.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "d714096935cbc178",
-   "title": "Fire hits Russian missile plant after Ukrainian strike",
-   "link": "https://defence-blog.com/fire-hits-russian-missile-plant-after-ukrainian-strike/",
-   "date": "2026-12-28T09:16:20Z",
-   "summary": "A large fire broke out at a Russian plant that makes cruise missiles after Ukrainian missiles reportedly struck the city of Smolensk overnight, according to monitoring channels and videos analyzed by the independent news outlet. The outlet geolocated the footage to the Smolensk Aviation Plant…",
+   "id": "c8df997cbdb32bac",
+   "title": "Ukraine reveals secret strikes on Russian Iskander launchers",
+   "link": "https://defence-blog.com/ukraine-reveals-secret-strikes-on-russian-iskander-launchers/",
+   "date": "2026-12-28T17:46:28Z",
+   "summary": "A Russian Iskander-M ballistic missile launcher sits in the center of a drone operator’s screen moments before it is hit, in combat footage released by Ukraine’s security service to celebrate the 35th anniversary of its counterintelligence department. The video from the Security Service of Ukraine…",
    "source": "defenceblog",
    "name": "Defence Blog",
    "group": "news",
    "topics": [
-    "space-missiles"
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c6f9d05456bf9705",
+   "title": "U.S. offers $300,000 prizes for killing jet-powered drones",
+   "link": "https://defence-blog.com/u-s-offers-300000-prizes-for-killing-jet-powered-drones/",
+   "date": "2026-12-28T17:33:52Z",
+   "summary": "The U.S. military is offering up to $300,000 in prize money for each low-cost weapon that proves it can shoot down jet-powered attack drones flying faster than 500 km/h (310 mph), according to a notice from the Defense Innovation Unit. The unit, which helps the U.S. Department of War buy technology…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "sti",
+    "defence-tech"
    ]
   }
  ],
@@ -102,6 +105,74 @@
   "law": [],
   "papers": [],
   "news": [
+   {
+    "id": "1a0eeb174b7620df",
+    "title": "Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview",
+    "link": "https://breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview/",
+    "date": "2026-12-28T17:00:00Z",
+    "summary": "The region is also expected to test US commitment to deliver the air defense, missiles and drone platforms deals to the Arab Gulf States.",
+    "source": "breaking",
+    "name": "Breaking Defense",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "0d8e782b16f1db08",
+    "title": "US intelligence flagged Cuba’s drone program before Havana strike, DNI says",
+    "link": "https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/",
+    "date": "2026-12-28T16:46:00Z",
+    "summary": "A Monday press conference left open whether U.S. Cyber Command played a role in early-morning operation.",
+    "source": "defenseone",
+    "name": "Defense One",
+    "group": "news",
+    "topics": [
+     "cyber",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "d7a48b2adb1489f3",
+    "title": "Zelensky Says Russia Is Preparing Strike With About 70 Missiles",
+    "link": "https://thedefensepost.com/2026/12/28/zelensky-russia-70-missiles/",
+    "date": "2026-12-28T15:03:08Z",
+    "summary": "Ukraine's president has warned that Russia is preparing a massive strike with about 70 missiles of various types, citing the country's military intelligence chief.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "5258c1b8d0f02d79",
+    "title": "Chinese Sat Weapon Test Marks ‘Sputnik Moment’ in New Space Race",
+    "link": "https://www.realcleardefense.com/china/links/chinese-sat-weapon-test-marks-sputnik-moment-in-new-space-race-2026-12-28",
+    "date": "2026-12-28T12:04:09Z",
+    "summary": "Reuters When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the...",
+    "source": "realcleardefense",
+    "name": "RealClearDefense",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "886a4c7ba5dcb96e",
+    "title": "China Builds Warships, Jets & Missiles as U.S. Spends on Maintenance",
+    "link": "https://www.realcleardefense.com/china/links/china-builds-warships-jets-missiles-as-us-spends-on-maintenance-2026-12-28",
+    "date": "2026-12-28T12:04:09Z",
+    "summary": "EAT Despite the US outspending China by nearly 2.8 times, Beijing may have already surpassed Washington in one critical domain.",
+    "source": "realcleardefense",
+    "name": "RealClearDefense",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
    {
     "id": "844b96e81f8270eb",
     "title": "America Needs a Strategy for French Forward Deterrence",
@@ -113,6 +184,46 @@
     "group": "news",
     "topics": [
      "nuclear"
+    ]
+   },
+   {
+    "id": "5d205134eb775106",
+    "title": "Japan Funds Hypersonic Missile That Launches From Beneath the Sea",
+    "link": "https://thedefensepost.com/2026/12/28/japan-submarine-hypersonic-missile/",
+    "date": "2026-12-28T10:17:34Z",
+    "summary": "Japan’s hypersonic missile program is heading underwater.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "c8b7497ac71d4a99",
+    "title": "NATO to Send AWACS Radar Plane North After Finland Downs Russian Missile: Report",
+    "link": "https://thedefensepost.com/2026/12/28/nato-awacs-nordic-finland-missile/",
+    "date": "2026-12-28T09:21:46Z",
+    "summary": "NATO will station an airborne radar surveillance aircraft over its northern region in January, a senior alliance military official has told Finnish public broadcaster Yle, days after Finland shot down a Russian cruise missile.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "d714096935cbc178",
+    "title": "Fire hits Russian missile plant after Ukrainian strike",
+    "link": "https://defence-blog.com/fire-hits-russian-missile-plant-after-ukrainian-strike/",
+    "date": "2026-12-28T09:16:20Z",
+    "summary": "A large fire broke out at a Russian plant that makes cruise missiles after Ukrainian missiles reportedly struck the city of Smolensk overnight, according to monitoring channels and videos analyzed by the independent news outlet. The outlet geolocated the footage to the Smolensk Aviation Plant…",
+    "source": "defenceblog",
+    "name": "Defence Blog",
+    "group": "news",
+    "topics": [
+     "space-missiles"
     ]
    },
    {
@@ -154,114 +265,6 @@
     "group": "news",
     "topics": [
      "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "c2b5b4bb7aaa14b5",
-    "title": "Trump announces U.S. strike on Cuban drone and missile program",
-    "link": "https://defence-blog.com/trump-announces-u-s-strike-on-cuban-drone-and-missile-program/",
-    "date": "2026-12-28T07:23:38Z",
-    "summary": "President Donald Trump said early Monday that the U.S. military had struck Cuba and destroyed a military facility and naval shipyard in the Port of Havana, where he said the Cuban government was building attack drones that could threaten the United States. Trump announced the operation in a social…",
-    "source": "defenceblog",
-    "name": "Defence Blog",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "764a19d87a5212bb",
-    "title": "South Korea Orders More Hyungung Anti-Tank Missiles in $81.5M Deal",
-    "link": "https://thedefensepost.com/2026/12/27/south-korea-orders-more-hyungung-anti-tank-missiles-in-81-5m-deal/",
-    "date": "2026-12-28T04:29:02Z",
-    "summary": "South Korea has ordered another batch of Hyungung anti-tank guided missiles from LIG Defense & Aerospace in a $81.5-million (108.8 billion won) deal.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles"
-    ]
-   },
-   {
-    "id": "14b620d267009f7c",
-    "title": "How Rapid Dragon Turns Cargo Planes Into Missile Launchers",
-    "link": "https://thedefensepost.com/2026/12/27/how-rapid-dragon-turns-cargo-planes-into-missile-launchers/",
-    "date": "2026-12-28T03:26:01Z",
-    "summary": "Rapid Dragon is a US Air Force system that lets ordinary cargo planes such as the C-130 and C-17 drop pallets of long-range cruise missiles out of their rear ramps and launch them in midair.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles"
-    ]
-   },
-   {
-    "id": "0399cd12cc669348",
-    "title": "How Do Air Forces Suppress Enemy Air Defenses?",
-    "link": "https://thedefensepost.com/2026/12/27/how-do-air-forces-suppress-enemy-air-defenses/",
-    "date": "2026-12-28T03:19:02Z",
-    "summary": "Suppression of enemy air defenses, known as SEAD, is the air combat mission of finding, jamming, deceiving, and destroying an enemy's surface-to-air missile radars so that other aircraft can fly through defended airspace.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "0f03e0caa03a0066",
-    "title": "SOM Cruise Missile by the Numbers: Turkey’s Standoff Strike Weapon",
-    "link": "https://thedefensepost.com/2026/12/27/som-cruise-missile-by-the-numbers-turkeys-standoff-strike-weapon/",
-    "date": "2026-12-28T03:19:02Z",
-    "summary": "SOM is Turkey's family of air-launched cruise missiles, built by missile maker Roketsan with the TUBITAK SAGE defense research institute to hit defended targets on land and at sea from about 250 kilometers away.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles"
-    ]
-   },
-   {
-    "id": "d2a1c3670d049168",
-    "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
-    "link": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
-    "date": "2026-12-28T08:30:11Z",
-    "summary": "Over four years of total war, Ukraine has become the world’s most compelling and consequential test bed for battlefield medicine. Old-school military tactics have merged with drones and AI to increase battlefield lethality, while attacks on military medics, civilian hospitals, and population…",
-    "source": "wotr",
-    "name": "War on the Rocks",
-    "group": "news",
-    "topics": [
-     "ai-governance",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "92e4f950a30adf42",
-    "title": "Shield’s Hivemind AI Pilot Flew Green Wolf Drones in Hunt for Mock Enemy Radar",
-    "link": "https://thedefensepost.com/2026/12/27/shields-hivemind-ai-pilot-flew-green-wolf-drones-in-hunt-for-mock-enemy-radar/",
-    "date": "2026-12-28T04:30:12Z",
-    "summary": "Shield, formerly Shield AI, said its Hivemind autonomy software flew two L3Harris Green Wolf electronic warfare drones in a live search for a simulated enemy air defense radar.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "ai-governance",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "b9209d32b17f1b11",
-    "title": "US launches military attack on Cuba, in what Trump calls ‘precision strikes’",
-    "link": "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes/",
-    "date": "2026-12-28T13:07:05Z",
-    "summary": "Defense Secretary Pete Hegseth said F-35 fighter jets were used in the attack.",
-    "source": "breaking",
-    "name": "Breaking Defense",
-    "group": "news",
-    "topics": [
      "defence-tech"
     ]
    }

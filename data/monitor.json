@@ -1,6 +1,167 @@
 {
- "updated": "2026-12-28T13:25:12Z",
+ "updated": "2026-12-28T20:56:02Z",
  "items": [
+  {
+   "id": "d7797bf00aed0de7",
+   "title": "Putin admits Russian missile strayed into Finland",
+   "link": "https://ukdefencejournal.org.uk/putin-admits-russian-missile-strayed-into-finland/",
+   "date": "2026-12-28T20:25:47Z",
+   "summary": "Vladimir Putin has admitted the cruise missile shot down over Finland last week was Russian, after pro-Kremlin commentators and accounts online insisted it was a Ukrainian provocation. The post Putin admits Russian missile strayed into Finland first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "50372d14c9f238a0",
+   "title": "Why has the US attacked Cuba and what could happen next?",
+   "link": "https://ukdefencejournal.org.uk/why-has-the-us-attacked-cuba-and-what-could-happen-next/",
+   "date": "2026-12-28T19:54:40Z",
+   "summary": "The US has launched military strikes on Cuba, targeting what it says are drone and missile facilities in the capital, Havana. President Donald Trump said Cuba had been using these facilities to develop weapons that could threaten the US, and that the threat had to be removed. But many analysts…",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "7e1053347f9293d7",
+   "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
+   "link": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
+   "date": "2026-12-28T18:38:07Z",
+   "summary": "Expert Q&A on why U.S. strikes against Cuba violate international law and the law governing what comes next.",
+   "source": "justsecurity",
+   "name": "Just Security",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "ec9702c2915478d1",
+   "title": "U.S. F-35s used small glide bombs to strike Havana shipyard",
+   "link": "https://defence-blog.com/u-s-f-35s-used-small-glide-bombs-to-strike-havana-shipyard/",
+   "date": "2026-12-28T18:11:15Z",
+   "summary": "Four U.S. Air Force F-35A stealth fighters dropped 32 small guided bombs on a weapons facility in Havana, hitting it about half an hour after President Donald Trump gave the order, according to the top U.S. military officer. Gen. Dan Caine, chairman of the Joint Chiefs of Staff, described the…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c8df997cbdb32bac",
+   "title": "Ukraine reveals secret strikes on Russian Iskander launchers",
+   "link": "https://defence-blog.com/ukraine-reveals-secret-strikes-on-russian-iskander-launchers/",
+   "date": "2026-12-28T17:46:28Z",
+   "summary": "A Russian Iskander-M ballistic missile launcher sits in the center of a drone operator’s screen moments before it is hit, in combat footage released by Ukraine’s security service to celebrate the 35th anniversary of its counterintelligence department. The video from the Security Service of Ukraine…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c6f9d05456bf9705",
+   "title": "U.S. offers $300,000 prizes for killing jet-powered drones",
+   "link": "https://defence-blog.com/u-s-offers-300000-prizes-for-killing-jet-powered-drones/",
+   "date": "2026-12-28T17:33:52Z",
+   "summary": "The U.S. military is offering up to $300,000 in prize money for each low-cost weapon that proves it can shoot down jet-powered attack drones flying faster than 500 km/h (310 mph), according to a notice from the Defense Innovation Unit. The unit, which helps the U.S. Department of War buy technology…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "sti",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "1a0eeb174b7620df",
+   "title": "Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview",
+   "link": "https://breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview/",
+   "date": "2026-12-28T17:00:00Z",
+   "summary": "The region is also expected to test US commitment to deliver the air defense, missiles and drone platforms deals to the Arab Gulf States.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "0d8e782b16f1db08",
+   "title": "US intelligence flagged Cuba’s drone program before Havana strike, DNI says",
+   "link": "https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/",
+   "date": "2026-12-28T16:46:00Z",
+   "summary": "A Monday press conference left open whether U.S. Cyber Command played a role in early-morning operation.",
+   "source": "defenseone",
+   "name": "Defense One",
+   "group": "news",
+   "topics": [
+    "cyber",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d7a48b2adb1489f3",
+   "title": "Zelensky Says Russia Is Preparing Strike With About 70 Missiles",
+   "link": "https://thedefensepost.com/2026/12/28/zelensky-russia-70-missiles/",
+   "date": "2026-12-28T15:03:08Z",
+   "summary": "Ukraine's president has warned that Russia is preparing a massive strike with about 70 missiles of various types, citing the country's military intelligence chief.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "3d458fa59472d5a4",
+   "title": "US Marines Fly Neros Archer Attack Drones From Amphibious Ship in Pacific",
+   "link": "https://thedefensepost.com/2026/12/28/us-marines-archer-drones/",
+   "date": "2026-12-28T15:01:44Z",
+   "summary": "US Marines deployed in the Pacific have flown first-person view (FPV) attack drones from an amphibious ship at sea, taking the infantry’s newest strike weapon aboard a warship.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "912a403a029c8d9e",
+   "title": "From congressional investigations to a new drone command: 2027 preview",
+   "link": "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/",
+   "date": "2026-12-28T14:00:00Z",
+   "summary": "The Department of Defense will also weigh options for a new homeland base in 2027.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "36e3e7ed0b4fcd39",
+   "title": "US Eyes Turkish Shipyards to Build Warships as Defense Ties Deepen",
+   "link": "https://thedefensepost.com/2026/12/28/us-eyes-turkish-shipyards-warships/",
+   "date": "2026-12-28T13:30:05Z",
+   "summary": "The US is exploring building warships in Turkish shipyards, a potential expansion of industrial cooperation between the two NATO allies.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
   {
    "id": "b9209d32b17f1b11",
    "title": "US launches military attack on Cuba, in what Trump calls ‘precision strikes’",
@@ -1529,45 +1690,6 @@
    "link": "https://thedefensepost.com/2026/12/25/kataib-hezbollah-claims-drone-attack-on-us-base-in-kuwait/",
    "date": "2026-12-26T04:17:02Z",
    "summary": "Iran-backed Iraqi militia Kataib Hezbollah has claimed a drone attack on a US base in Kuwait, which Kuwait said was launched from Iraqi territory.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "0d87ba8c4adc6903",
-   "title": "Ukraine Says Russian Ballistic Missiles Hit Kyiv Hour After Christmas Truce",
-   "link": "https://thedefensepost.com/2026/12/25/ukraine-says-russian-ballistic-missiles-hit-kyiv-hour-after-christmas-truce/",
-   "date": "2026-12-26T04:17:02Z",
-   "summary": "Ukraine has said Russia fired ballistic missiles at Kyiv about an hour after a 48-hour Christmas truce expired, hitting an infrastructure facility and cutting water supplies across much of the capital.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "3228c08ac3b393b2",
-   "title": "Sweden Sabotage Suspect Targeted Archer Howitzer Maker: Report",
-   "link": "https://thedefensepost.com/2026/12/25/sweden-sabotage-suspect-targeted-archer-howitzer-maker-report/",
-   "date": "2026-12-26T04:17:02Z",
-   "summary": "A man held in Sweden on suspicion of preparing sabotage allegedly targeted the maker of the Archer self-propelled howitzer used by Ukraine, Swedish newspaper Aftonbladet reported, citing its own sources.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "5c54562bdd60bc0c",
-   "title": "Indonesia Denies It Is Receiving Turkey’s S-400 Air Defense Systems",
-   "link": "https://thedefensepost.com/2026/12/25/indonesia-denies-it-is-receiving-turkeys-s-400-air-defense-systems/",
-   "date": "2026-12-26T04:17:02Z",
-   "summary": "Indonesia has denied that it is receiving Turkey’s Russian-made S-400 air defense systems, after reports that Ankara had started packing them up for shipment to the Southeast Asian country.",
    "source": "defensepost",
    "name": "The Defense Post",
    "group": "news",

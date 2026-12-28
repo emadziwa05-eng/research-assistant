@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T13:25:12Z",
+ "checked": "2026-12-28T20:56:02Z",
  "feeds": [
   {
    "id": "sipri",
@@ -97,7 +97,7 @@
    "ok": true,
    "feed": "https://www.justsecurity.org/feed/",
    "found": 10,
-   "relevant": 2
+   "relevant": 3
   },
   {
    "id": "lawfare",
@@ -106,7 +106,7 @@
    "home": "https://www.lawfaremedia.org/",
    "ok": true,
    "feed": "https://www.lawfaremedia.org/feeds/articles",
-   "found": 1,
+   "found": 2,
    "relevant": 1
   },
   {
@@ -247,7 +247,7 @@
    "ok": true,
    "feed": "https://breakingdefense.com/feed/",
    "found": 30,
-   "relevant": 13
+   "relevant": 14
   },
   {
    "id": "38north",
@@ -287,7 +287,7 @@
    "ok": true,
    "feed": "https://thedefensepost.com/feed/",
    "found": 30,
-   "relevant": 16
+   "relevant": 15
   },
   {
    "id": "realcleardefense",
