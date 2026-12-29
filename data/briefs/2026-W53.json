@@ -2,21 +2,21 @@
  "id": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2026-12-29T13:17:54Z",
- "total": 84,
+ "updated": "2026-12-29T20:57:43Z",
+ "total": 99,
  "sources": 10,
  "topics": {
-  "space-missiles": 32,
-  "defence-tech": 61,
+  "nuclear": 3,
+  "ai-governance": 4,
+  "defence-tech": 72,
+  "space-missiles": 37,
+  "law": 4,
   "transfers": 2,
   "dual-use": 2,
-  "nuclear": 2,
   "conventional": 1,
   "sti": 3,
   "disarmament": 1,
-  "law": 3,
-  "cyber": 1,
-  "ai-governance": 3
+  "cyber": 1
  },
  "leading": [
   {
@@ -34,6 +34,19 @@
    ]
   },
   {
+   "id": "000ce26d44409dbe",
+   "title": "Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful",
+   "link": "https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=100-internatonal-law-experts-cuba",
+   "date": "2026-12-29T12:21:47Z",
+   "summary": "Over 100 US-based international law experts sign a letter calling U.S. attack on Cuba manifestly unlawful.",
+   "source": "justsecurity",
+   "name": "Just Security",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
    "id": "77923393d18a8bf4",
    "title": "Putin Admits Missile Downed Over Finland Was Russian, Blames Malfunction",
    "link": "https://thedefensepost.com/2026/12/29/putin-missile-finland-malfunction/",
@@ -47,16 +60,16 @@
    ]
   },
   {
-   "id": "463dc6b982e67db6",
-   "title": "Statement of ASIL President Oona A. Hathaway Regarding the Use of Force Against Cuba",
-   "link": "https://www.justsecurity.org/180690/asil-president-statement-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=asil-president-statement-cuba",
-   "date": "2026-12-28T23:36:56Z",
-   "summary": "The United States' Dec. 28 military attack on a Cuban naval installation outside Havana violates both international law and domestic law.",
-   "source": "justsecurity",
-   "name": "Just Security",
-   "group": "law",
+   "id": "76d4b89b98b73eb3",
+   "title": "Security Council LIVE: US attack on Cuba",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+   "date": "2026-12-29T12:00:00Z",
+   "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
    "topics": [
-    "law"
+    "space-missiles"
    ]
   },
   {
@@ -84,27 +97,39 @@
    "topics": [
     "law"
    ]
-  },
-  {
-   "id": "cdf276651578bbb2",
-   "title": "CH-NFIRE: Space-Based Interceptor Testing and the Arms Race in Orbit",
-   "link": "https://www.realcleardefense.com/china/links/ch-nfire-space-based-interceptor-testing-and-the-arms-race-in-orbit-2026-12-29",
-   "date": "2026-12-29T05:12:10Z",
-   "summary": "FPRI ... the Chinese test seems to have gone a step further than any previous experiment, firing a projectile from an orbiting satellite towards a missile target.",
-   "source": "realcleardefense",
-   "name": "RealClearDefense",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "disarmament",
-    "defence-tech"
-   ]
   }
  ],
  "sections": {
   "un": [],
   "institute": [],
-  "law": [],
+  "law": [
+   {
+    "id": "463dc6b982e67db6",
+    "title": "Statement of ASIL President Oona A. Hathaway Regarding the Use of Force Against Cuba",
+    "link": "https://www.justsecurity.org/180690/asil-president-statement-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=asil-president-statement-cuba",
+    "date": "2026-12-28T10:36:56Z",
+    "summary": "The United States' Dec. 28 military attack on a Cuban naval installation outside Havana violates both international law and domestic law.",
+    "source": "justsecurity",
+    "name": "Just Security",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "b6a62ddc12bae0a3",
+    "title": "What Ships, Corporations, and Rivers Can Teach Us About How the Law Could Treat AI Agents",
+    "link": "https://www.lawfaremedia.org/article/what-ships--corporations--and-rivers-can-teach-us-about-how-the-law-could-treat-ai-agents",
+    "date": "2026-12-29T17:48:49Z",
+    "summary": "The growing role of AI agents raises a question for the law: what to do when nonhuman entities cause harm, do business, or are treated in ways that matter to others?",
+    "source": "lawfare",
+    "name": "Lawfare",
+    "group": "law",
+    "topics": [
+     "ai-governance"
+    ]
+   }
+  ],
   "papers": [],
   "news": [
    {
@@ -118,6 +143,62 @@
     "group": "news",
     "topics": [
      "space-missiles"
+    ]
+   },
+   {
+    "id": "cdf276651578bbb2",
+    "title": "CH-NFIRE: Space-Based Interceptor Testing and the Arms Race in Orbit",
+    "link": "https://www.realcleardefense.com/china/links/ch-nfire-space-based-interceptor-testing-and-the-arms-race-in-orbit-2026-12-29",
+    "date": "2026-12-29T05:12:10Z",
+    "summary": "FPRI ... the Chinese test seems to have gone a step further than any previous experiment, firing a projectile from an orbiting satellite towards a missile target.",
+    "source": "realcleardefense",
+    "name": "RealClearDefense",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "disarmament",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "223059b57cec2725",
+    "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+    "link": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
+    "date": "2026-12-29T18:30:15Z",
+    "summary": "In early 2026, Johannes Kibsgaard wrote “Is it Time for a Nordic Nuke?” in which he argued the Nordic countries should consider building a shared, NATO-integrated nuclear deterrent. A year later, we asked Johannes to revisit his argument.Image: Nano BananaA year after your original article was…",
+    "source": "wotr",
+    "name": "War on the Rocks",
+    "group": "news",
+    "topics": [
+     "nuclear"
+    ]
+   },
+   {
+    "id": "1518d330a4bbba86",
+    "title": "Poland’s Tusk Warns Russia Trying to Divide NATO Over Drone, Missile Incursions",
+    "link": "https://thedefensepost.com/2026/12/29/poland-russia-divide-nato/",
+    "date": "2026-12-29T14:13:44Z",
+    "summary": "Poland has warned Russia is trying to split NATO by treating allies differently, after Moscow acknowledged that a missile that entered Finland was Russian but denied a drone that crashed in Poland was.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "8a94aade26927123",
+    "title": "American warship downs twelve drones and four missiles",
+    "link": "https://ukdefencejournal.org.uk/american-warship-downs-twelve-drones-and-four-missiles/",
+    "date": "2026-12-29T13:25:23Z",
+    "summary": "USS Spruance has returned to San Diego after a year-long deployment in which it shot down 12 drones and four anti-ship cruise missiles and fired dozens of Tomahawks at Iran. The post American warship downs twelve drones and four missiles first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
     ]
    },
    {
@@ -145,6 +226,34 @@
     "group": "news",
     "topics": [
      "space-missiles"
+    ]
+   },
+   {
+    "id": "8e39ea1298029cc1",
+    "title": "South Korea Retires Last of Its First Homebuilt Ulsan-Class Frigates",
+    "link": "https://thedefensepost.com/2026/12/29/south-korea-ulsan-frigates/",
+    "date": "2026-12-29T12:53:07Z",
+    "summary": "South Korea has retired the last two of its first generation of domestically built frigates, completing the navy's switch to newer guided-missile frigates for its regional fleets.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "ae73045ed21ddc42",
+    "title": "Zelensky Says Large NASAMS Interceptor Package for Ukraine Held Up",
+    "link": "https://thedefensepost.com/2026/12/29/zelensky-nasams-interceptor-package/",
+    "date": "2026-12-29T12:52:06Z",
+    "summary": "Ukraine's president has said a large promised package of interceptor missiles for its NASAMS air defense systems has still not arrived, as Kyiv braces for a Russian strike with about 70 missiles.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
     ]
    },
    {
@@ -185,88 +294,6 @@
     "group": "news",
     "topics": [
      "transfers"
-    ]
-   },
-   {
-    "id": "cb805f327437fdfd",
-    "title": "German Weapons Sales Approvals Jump 55 Percent to All-Time High: Report",
-    "link": "https://thedefensepost.com/2026/12/29/germany-arms-export-approvals/",
-    "date": "2026-12-29T11:28:07Z",
-    "summary": "Germany has approved a record 20.71 billion euros ($22.1 billion) of arms exports so far in 2026, beating the previous annual high by about 55 percent with Ukraine as the largest recipient.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "transfers"
-    ]
-   },
-   {
-    "id": "cb19f9a20a584931",
-    "title": "Ukraine Says It Struck Russian Plant That Builds Kh-59, Kh-101 Missiles",
-    "link": "https://thedefensepost.com/2026/12/29/ukraine-smolensk-missile-plant/",
-    "date": "2026-12-29T11:21:43Z",
-    "summary": "Ukraine says it has struck an aircraft plant in Russia's Smolensk that assembles Kh-59 cruise missiles and builds parts for the Kh-101, a day after hitting a missile components factory.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles"
-    ]
-   },
-   {
-    "id": "0aed25cdbe67eebd",
-    "title": "US Loosens Export Controls on Satellite Parts, Lists Loitering Munitions",
-    "link": "https://thedefensepost.com/2026/12/29/us-space-export-controls/",
-    "date": "2026-12-29T11:21:14Z",
-    "summary": "The United States has taken some satellite and rocket components off its munitions export list and eased rules for civil space programs, while adding loitering munitions as their own controlled weapon category.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "dual-use",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "306cb687bd057af3",
-    "title": "South Korea Seeks Separate US Deal on Nuclear Submarine Fuel",
-    "link": "https://thedefensepost.com/2026/12/29/south-korea-nuclear-submarine-fuel/",
-    "date": "2026-12-29T11:20:26Z",
-    "summary": "South Korea is seeking a swift agreement with the United States to acquire fuel for its planned nuclear-powered submarines, because the allies' existing nuclear pact covers only civilian use.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "nuclear",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "8d5433f2b3d1517e",
-    "title": "Germany restarts home production of artillery rockets",
-    "link": "https://ukdefencejournal.org.uk/germany-restarts-home-production-of-artillery-rockets/",
-    "date": "2026-12-29T11:00:51Z",
-    "summary": "Diehl Defence will build rocket artillery ammunition for the Bundeswehr's future EuroPULS launcher in Germany, resuming domestic production after more than two decades. The post Germany restarts home production of artillery rockets first appeared on UK Defence Journal .",
-    "source": "ukdj",
-    "name": "UK Defence Journal",
-    "group": "news",
-    "topics": [
-     "conventional",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "39f7f77fb7cdb4b7",
-    "title": "American submarine fires Trident missiles off California",
-    "link": "https://ukdefencejournal.org.uk/american-submarine-fires-trident-missiles-off-california/",
-    "date": "2026-12-29T10:53:19Z",
-    "summary": "An Ohio-class submarine off California has fired unarmed Trident II D5 missiles in scheduled tests that take the system past two hundred successful launches. The post American submarine fires Trident missiles off California first appeared on UK Defence Journal .",
-    "source": "ukdj",
-    "name": "UK Defence Journal",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
     ]
    }
   ]

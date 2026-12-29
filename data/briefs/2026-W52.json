@@ -2,16 +2,16 @@
  "id": "2026-W52",
  "start": "2026-12-21",
  "end": "2026-12-27",
- "updated": "2026-12-29T13:17:54Z",
- "total": 175,
+ "updated": "2026-12-29T20:57:43Z",
+ "total": 168,
  "sources": 26,
  "topics": {
   "conventional": 8,
-  "defence-tech": 120,
-  "space-missiles": 35,
+  "defence-tech": 115,
+  "space-missiles": 33,
   "ai-governance": 13,
-  "peacebuilding": 9,
-  "nuclear": 12,
+  "peacebuilding": 8,
+  "nuclear": 11,
   "quantum": 2,
   "sti": 3,
   "dual-use": 4,
@@ -453,20 +453,6 @@
     ]
    },
    {
-    "id": "5b380e906e0bad52",
-    "title": "How Far Can Russia’s Burevestnik Nuclear Cruise Missile Fly?",
-    "link": "https://thedefensepost.com/2026/12/26/how-far-can-russias-burevestnik-nuclear-cruise-missile-fly/",
-    "date": "2026-12-27T03:50:02Z",
-    "summary": "Burevestnik, also known as the 9M730, is a Russian nuclear-armed cruise missile powered by a small nuclear reactor, which Russia says gives it unlimited range.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "nuclear",
-     "space-missiles"
-    ]
-   },
-   {
     "id": "827a7a7952ebf268",
     "title": "Russia Pummels Kyiv After Christmas Truce Ends",
     "link": "https://www.realcleardefense.com/russo-ukraine-war/links/russia-pummels-kyiv-after-christmas-truce-ends-2026-12-26",
@@ -559,6 +545,19 @@
     "link": "https://ukdefencejournal.org.uk/uk-wont-say-if-navy-still-holds-older-tomahawks/",
     "date": "2026-12-27T18:00:52Z",
     "summary": "The MoD will not say whether the Royal Navy still holds Block III Tomahawk missiles, citing operational security, as the fleet is upgraded to Block V. The post UK won’t say if Navy still holds older Tomahawks first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "1fe223d85361be3c",
+    "title": "Finland confirms downed cruise missile was Russian",
+    "link": "https://ukdefencejournal.org.uk/finland-confirms-downed-cruise-missile-was-russian/",
+    "date": "2026-12-27T17:01:57Z",
+    "summary": "Finland's National Bureau of Investigation has begun a detailed technical examination of the missile recovered at Pyhäjärvi, after authorities confirmed it was a Russian Kh-101 cruise missile. The post Finland confirms downed cruise missile was Russian first appeared on UK Defence Journal .",
     "source": "ukdj",
     "name": "UK Defence Journal",
     "group": "news",

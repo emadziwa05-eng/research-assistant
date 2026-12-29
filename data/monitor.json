@@ -1,6 +1,151 @@
 {
- "updated": "2026-12-29T13:17:54Z",
+ "updated": "2026-12-29T20:57:43Z",
  "items": [
+  {
+   "id": "223059b57cec2725",
+   "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+   "link": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
+   "date": "2026-12-29T18:30:15Z",
+   "summary": "In early 2026, Johannes Kibsgaard wrote “Is it Time for a Nordic Nuke?” in which he argued the Nordic countries should consider building a shared, NATO-integrated nuclear deterrent. A year later, we asked Johannes to revisit his argument.Image: Nano BananaA year after your original article was…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "nuclear"
+   ]
+  },
+  {
+   "id": "b6a62ddc12bae0a3",
+   "title": "What Ships, Corporations, and Rivers Can Teach Us About How the Law Could Treat AI Agents",
+   "link": "https://www.lawfaremedia.org/article/what-ships--corporations--and-rivers-can-teach-us-about-how-the-law-could-treat-ai-agents",
+   "date": "2026-12-29T17:48:49Z",
+   "summary": "The growing role of AI agents raises a question for the law: what to do when nonhuman entities cause harm, do business, or are treated in ways that matter to others?",
+   "source": "lawfare",
+   "name": "Lawfare",
+   "group": "law",
+   "topics": [
+    "ai-governance"
+   ]
+  },
+  {
+   "id": "d837d206bd08d7a6",
+   "title": "European navies expand drone fleets and autonomous units: 2027 preview",
+   "link": "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/",
+   "date": "2026-12-29T17:00:00Z",
+   "summary": "Throughout 2026, many European Navies outlined a hybrid strategy to pair uncrewed assets with traditional manned warships, with naval drones seen as a force multiplier, not a replacement. This is expected to be formalized in a number of ways in the upcoming calendar year.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d1fdd12fa25b4cc8",
+   "title": "Canada Weighs Enlarging River-Class Destroyer Hull: Report",
+   "link": "https://thedefensepost.com/2026/12/29/canada-river-class-destroyer-hull/",
+   "date": "2026-12-29T14:43:49Z",
+   "summary": "Canada's navy chief has said the country's new River-class destroyers could end up longer and wider than planned, as the navy and its industry partners review a design already in production.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "42f805f3a9f45f59",
+   "title": "Ukraine Overhauls Defense Industry Reviews to Speed Up Production Planning",
+   "link": "https://thedefensepost.com/2026/12/29/ukraine-overhauls-defense-industry-review/",
+   "date": "2026-12-29T14:16:32Z",
+   "summary": "Ukraine has approved a new framework for assessing its domestic defense industry, seeking to accelerate wartime decision-making.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "34cf804bdeda59c2",
+   "title": "Chinese Military Drone Flies Around Taiwan in Seven-Hour Flight, Map Shows",
+   "link": "https://thedefensepost.com/2026/12/29/taiwan-chinese-military-drone/",
+   "date": "2026-12-29T14:15:24Z",
+   "summary": "A Chinese military drone flew most of the way around Taiwan on Monday, a map released by the island’s defense ministry shows.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "032065b3cb35dbd7",
+   "title": "US Navy Pulls First Legacy Radar Array From Destroyer in SPY-6 Backfit",
+   "link": "https://thedefensepost.com/2026/12/29/us-navy-spy-6-backfit/",
+   "date": "2026-12-29T14:15:20Z",
+   "summary": "The US Navy has removed the first of four legacy radar arrays from destroyer USS Pinckney, starting the first refit of an in-service Arleigh Burke-class ship with Raytheon's SPY-6 radar.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "1518d330a4bbba86",
+   "title": "Poland’s Tusk Warns Russia Trying to Divide NATO Over Drone, Missile Incursions",
+   "link": "https://thedefensepost.com/2026/12/29/poland-russia-divide-nato/",
+   "date": "2026-12-29T14:13:44Z",
+   "summary": "Poland has warned Russia is trying to split NATO by treating allies differently, after Moscow acknowledged that a missile that entered Finland was Russian but denied a drone that crashed in Poland was.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "239bdb5b0ce74446",
+   "title": "U.S. Navy flies Stingray drone tanker to Patuxent River",
+   "link": "https://ukdefencejournal.org.uk/u-s-navy-flies-stingray-drone-tanker-to-patuxent-river/",
+   "date": "2026-12-29T14:00:19Z",
+   "summary": "The U.S. Navy's MQ-25A Stingray has been ferried more than 700 miles to Patuxent River under beyond-line-of-sight control from the MD-5 ground station. The post U.S. Navy flies Stingray drone tanker to Patuxent River first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "adc2b9168c55b315",
+   "title": "Navy gears up to advance MUSV integration with rest of the fleet: 2027 preview",
+   "link": "https://breakingdefense.com/2026/12/navy-gears-up-to-advance-musv-integration-with-rest-of-the-fleet-2027-preview/",
+   "date": "2026-12-29T14:00:00Z",
+   "summary": "Navy leaders are predicting that 2027 will prove pivotal in integrating unmanned systems with the rest of the fleet.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "8a94aade26927123",
+   "title": "American warship downs twelve drones and four missiles",
+   "link": "https://ukdefencejournal.org.uk/american-warship-downs-twelve-drones-and-four-missiles/",
+   "date": "2026-12-29T13:25:23Z",
+   "summary": "USS Spruance has returned to San Diego after a year-long deployment in which it shot down 12 drones and four anti-ship cruise missiles and fired dozens of Tomahawks at Iran. The post American warship downs twelve drones and four missiles first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
   {
    "id": "ed79a9618c2697ea",
    "title": "British warship fires off new missile for first time",
@@ -26,6 +171,34 @@
    "group": "news",
    "topics": [
     "space-missiles"
+   ]
+  },
+  {
+   "id": "8e39ea1298029cc1",
+   "title": "South Korea Retires Last of Its First Homebuilt Ulsan-Class Frigates",
+   "link": "https://thedefensepost.com/2026/12/29/south-korea-ulsan-frigates/",
+   "date": "2026-12-29T12:53:07Z",
+   "summary": "South Korea has retired the last two of its first generation of domestically built frigates, completing the navy's switch to newer guided-missile frigates for its regional fleets.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ae73045ed21ddc42",
+   "title": "Zelensky Says Large NASAMS Interceptor Package for Ukraine Held Up",
+   "link": "https://thedefensepost.com/2026/12/29/zelensky-nasams-interceptor-package/",
+   "date": "2026-12-29T12:52:06Z",
+   "summary": "Ukraine's president has said a large promised package of interceptor missiles for its NASAMS air defense systems has still not arrived, as Kyiv braces for a Russian strike with about 70 missiles.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
    ]
   },
   {
@@ -55,6 +228,19 @@
    ]
   },
   {
+   "id": "000ce26d44409dbe",
+   "title": "Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful",
+   "link": "https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=100-internatonal-law-experts-cuba",
+   "date": "2026-12-29T12:21:47Z",
+   "summary": "Over 100 US-based international law experts sign a letter calling U.S. attack on Cuba manifestly unlawful.",
+   "source": "justsecurity",
+   "name": "Just Security",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
    "id": "77923393d18a8bf4",
    "title": "Putin Admits Missile Downed Over Finland Was Russian, Blames Malfunction",
    "link": "https://thedefensepost.com/2026/12/29/putin-missile-finland-malfunction/",
@@ -79,6 +265,19 @@
    "topics": [
     "space-missiles",
     "defence-tech"
+   ]
+  },
+  {
+   "id": "76d4b89b98b73eb3",
+   "title": "Security Council LIVE: US attack on Cuba",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+   "date": "2026-12-29T12:00:00Z",
+   "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "topics": [
+    "space-missiles"
    ]
   },
   {
@@ -417,19 +616,6 @@
    ]
   },
   {
-   "id": "463dc6b982e67db6",
-   "title": "Statement of ASIL President Oona A. Hathaway Regarding the Use of Force Against Cuba",
-   "link": "https://www.justsecurity.org/180690/asil-president-statement-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=asil-president-statement-cuba",
-   "date": "2026-12-28T23:36:56Z",
-   "summary": "The United States' Dec. 28 military attack on a Cuban naval installation outside Havana violates both international law and domestic law.",
-   "source": "justsecurity",
-   "name": "Just Security",
-   "group": "law",
-   "topics": [
-    "law"
-   ]
-  },
-  {
    "id": "d7797bf00aed0de7",
    "title": "Putin admits Russian missile strayed into Finland",
    "link": "https://ukdefencejournal.org.uk/putin-admits-russian-missile-strayed-into-finland/",
@@ -759,6 +945,19 @@
    "topics": [
     "ai-governance",
     "dual-use"
+   ]
+  },
+  {
+   "id": "463dc6b982e67db6",
+   "title": "Statement of ASIL President Oona A. Hathaway Regarding the Use of Force Against Cuba",
+   "link": "https://www.justsecurity.org/180690/asil-president-statement-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=asil-president-statement-cuba",
+   "date": "2026-12-28T10:36:56Z",
+   "summary": "The United States' Dec. 28 military attack on a Cuban naval installation outside Havana violates both international law and domestic law.",
+   "source": "justsecurity",
+   "name": "Just Security",
+   "group": "law",
+   "topics": [
+    "law"
    ]
   },
   {
@@ -1610,73 +1809,6 @@
    ]
   },
   {
-   "id": "f40098c4560a81c9",
-   "title": "Turkey’s Akinci Drone Hits Target in First SOM-B1 Cruise Missile Firing",
-   "link": "https://thedefensepost.com/2026/12/26/turkeys-akinci-drone-hits-target-in-first-som-b1-cruise-missile-firing/",
-   "date": "2026-12-27T04:07:02Z",
-   "summary": "Turkey’s Akinci combat drone hit its target in its first firing of the Sahin-SOM-B1 cruise missile, Baykar said, adding a standoff strike weapon to the uncrewed aircraft.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "6963c131e438333d",
-   "title": "US Green Berets Fly Hornet One-Way Attack Drone in Colorado Exercise",
-   "link": "https://thedefensepost.com/2026/12/26/us-green-berets-fly-hornet-one-way-attack-drone-in-colorado-exercise/",
-   "date": "2026-12-27T04:07:02Z",
-   "summary": "US Army Green Berets have trained with the Hornet DE-2, a fixed-wing one-way attack drone built to fly through heavy electronic jamming, images the service released on Tuesday show.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "787cbf7e24682a86",
-   "title": "Poland Says Russian Drone Flew 20 Kilometers Into Its Airspace Before Crashing",
-   "link": "https://thedefensepost.com/2026/12/26/poland-says-russian-drone-flew-20-kilometers-into-its-airspace-before-crashing/",
-   "date": "2026-12-27T04:07:02Z",
-   "summary": "A Russian drone flew about 20 kilometers (12 miles) into Poland on Saturday evening before crashing in a field near the Ukrainian border, Defense Minister Władysław Kosiniak-Kamysz said.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "5b380e906e0bad52",
-   "title": "How Far Can Russia’s Burevestnik Nuclear Cruise Missile Fly?",
-   "link": "https://thedefensepost.com/2026/12/26/how-far-can-russias-burevestnik-nuclear-cruise-missile-fly/",
-   "date": "2026-12-27T03:50:02Z",
-   "summary": "Burevestnik, also known as the 9M730, is a Russian nuclear-armed cruise missile powered by a small nuclear reactor, which Russia says gives it unlimited range.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "nuclear",
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "8498dd1c3adc3442",
-   "title": "J-35: What to Know About China’s Carrier Stealth Fighter",
-   "link": "https://thedefensepost.com/2026/12/26/j-35-what-to-know-about-chinas-carrier-stealth-fighter/",
-   "date": "2026-12-27T03:50:02Z",
-   "summary": "The J-35 is a Chinese fifth-generation stealth fighter built by Shenyang Aircraft Corp., with a carrier-based version for China's navy and a land-based version, the J-35A, for its air force.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "d97b283b64d1010b",
    "title": "Holiday Musings: Why Is the PLAAF Buying Russian Il-78MK-90A Tankers?",
    "link": "https://china-defense.blogspot.com/2026/12/holiday-musings-why-is-plaaf-buying.html",
@@ -1749,32 +1881,6 @@
    "summary": "Ukraine's Defence Procurement Agency contracted 2.3 times as many drones in 2026 as the year before. Interceptor drone orders rose fivefold and deep strike drones by half. The post Ukraine more than doubles drone orders in a year first appeared on UK Defence Journal .",
    "source": "ukdj",
    "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "4954de27ae62e0de",
-   "title": "Sudan Calls RSF Border Attack a ‘Declaration of War’ by Ethiopia",
-   "link": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia/",
-   "date": "2026-12-26T14:39:02Z",
-   "summary": "Sudan has accused Ethiopia of a \"declaration of war\" over paramilitary attacks it says were launched from Ethiopian soil, while Ethiopia rejected the charge and called for an immediate ceasefire.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "peacebuilding"
-   ]
-  },
-  {
-   "id": "e1e8572049374ecc",
-   "title": "Yemen Army Says Houthi Drone Strike on Taiz School Shelter Killed 7",
-   "link": "https://thedefensepost.com/2026/12/26/yemen-army-says-houthi-drone-strike-on-taiz-school-shelter-killed-7/",
-   "date": "2026-12-26T14:39:02Z",
-   "summary": "Yemen’s army has said a Houthi suicide drone struck a school sheltering displaced people in Taiz, killing seven civilians and injuring 60.",
-   "source": "defensepost",
-   "name": "The Defense Post",
    "group": "news",
    "topics": [
     "defence-tech"
