@@ -2,14 +2,14 @@
  "id": "2026-W52",
  "start": "2026-12-21",
  "end": "2026-12-27",
- "updated": "2026-12-29T06:00:24Z",
- "total": 183,
- "sources": 25,
+ "updated": "2026-12-29T13:17:54Z",
+ "total": 175,
+ "sources": 26,
  "topics": {
   "conventional": 8,
-  "defence-tech": 128,
-  "space-missiles": 37,
-  "ai-governance": 12,
+  "defence-tech": 120,
+  "space-missiles": 35,
+  "ai-governance": 13,
   "peacebuilding": 9,
   "nuclear": 12,
   "quantum": 2,
@@ -367,6 +367,19 @@
      "ai-governance",
      "cbw",
      "dual-use"
+    ]
+   },
+   {
+    "id": "edd0f5d4995912a3",
+    "title": "Automating AI Incident Management: The ASPIRE Framework for Standardized Response in Critical Infrastructure",
+    "link": "https://arxiv.org/abs/2612.41834v1",
+    "date": "2026-12-25T06:35:43Z",
+    "summary": "Artificial Intelligence (AI) is increasingly embedded in critical infrastructure and core organizational processes. However, most incident response mechanisms remain reactive, manual, and poorly suited to AI-specific failures. This gap creates operational, regulatory, and managerial risks for…",
+    "source": "arxiv",
+    "name": "arXiv",
+    "group": "papers",
+    "topics": [
+     "ai-governance"
     ]
    },
    {

@@ -2,19 +2,21 @@
  "id": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2026-12-29T06:00:24Z",
- "total": 60,
+ "updated": "2026-12-29T13:17:54Z",
+ "total": 84,
  "sources": 10,
  "topics": {
-  "defence-tech": 44,
-  "space-missiles": 22,
+  "space-missiles": 32,
+  "defence-tech": 61,
+  "transfers": 2,
+  "dual-use": 2,
+  "nuclear": 2,
+  "conventional": 1,
+  "sti": 3,
   "disarmament": 1,
   "law": 3,
-  "sti": 2,
   "cyber": 1,
-  "nuclear": 1,
-  "ai-governance": 3,
-  "dual-use": 1
+  "ai-governance": 3
  },
  "leading": [
   {
@@ -29,6 +31,19 @@
    "topics": [
     "ai-governance",
     "dual-use"
+   ]
+  },
+  {
+   "id": "77923393d18a8bf4",
+   "title": "Putin Admits Missile Downed Over Finland Was Russian, Blames Malfunction",
+   "link": "https://thedefensepost.com/2026/12/29/putin-missile-finland-malfunction/",
+   "date": "2026-12-29T12:04:16Z",
+   "summary": "Russia's president has acknowledged that the cruise missile Finland shot down last week was Russian and entered Finnish airspace because of a technical malfunction, Finland's presidential office said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
    ]
   },
   {
@@ -84,19 +99,6 @@
     "disarmament",
     "defence-tech"
    ]
-  },
-  {
-   "id": "13aff2b0c25a4fff",
-   "title": "Raytheon Brings In General Motors To Build Tomahawk Parts",
-   "link": "https://www.realcleardefense.com/military-technology/links/raytheon-brings-in-general-motors-to-build-tomahawk-parts-2026-12-29",
-   "date": "2026-12-29T05:13:08Z",
-   "summary": "C. Langford, UKDJ Raytheon has awarded GM Defense, a subsidiary of General Motors, a subcontract to make components for the Tomahawk cruise missile as it increases production under a recent...",
-   "source": "realcleardefense",
-   "name": "RealClearDefense",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
   }
  ],
  "sections": {
@@ -105,46 +107,6 @@
   "law": [],
   "papers": [],
   "news": [
-   {
-    "id": "f808c57996cfe3fd",
-    "title": "Cuba Strike Serves Trump’s Hemispheric Vision",
-    "link": "https://www.realcleardefense.com/western-hemisphere/links/cuba-strike-serves-trumps-hemispheric-vision-2026-12-29",
-    "date": "2026-12-29T05:13:08Z",
-    "summary": "David E. Sanger, New York Times The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”",
-    "source": "realcleardefense",
-    "name": "RealClearDefense",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "d73dd94f5b928730",
-    "title": "To Defeat Ukraine, Putin Will Try to Fracture NATO",
-    "link": "https://www.realcleardefense.com/russia/links/to-defeat-ukraine-putin-will-try-to-fracture-nato-2026-12-29",
-    "date": "2026-12-29T05:12:10Z",
-    "summary": "Andrew A. Michta, 1945 Missiles in Poland, sabotaged weapons plants, cargo ships sunk off Romania and Bulgaria — Moscow has entered the preparatory stages of shaping the battlefield for war with...",
-    "source": "realcleardefense",
-    "name": "RealClearDefense",
-    "group": "news",
-    "topics": [
-     "space-missiles"
-    ]
-   },
-   {
-    "id": "f2069d66c2959651",
-    "title": "Inside Greenland’s Role in US and NATO Defense",
-    "link": "https://thedefensepost.com/2026/12/28/inside-greenlands-role-in-us-and-nato-defense/",
-    "date": "2026-12-29T02:43:02Z",
-    "summary": "Greenland is a self-governing Danish territory in the Arctic whose location between North America and Europe makes it central to US missile warning and to NATO's defense of the North Atlantic.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles"
-    ]
-   },
    {
     "id": "d7797bf00aed0de7",
     "title": "Putin admits Russian missile strayed into Finland",
@@ -159,11 +121,11 @@
     ]
    },
    {
-    "id": "50372d14c9f238a0",
-    "title": "Why has the US attacked Cuba and what could happen next?",
-    "link": "https://ukdefencejournal.org.uk/why-has-the-us-attacked-cuba-and-what-could-happen-next/",
-    "date": "2026-12-28T19:54:40Z",
-    "summary": "The US has launched military strikes on Cuba, targeting what it says are drone and missile facilities in the capital, Havana. President Donald Trump said Cuba had been using these facilities to develop weapons that could threaten the US, and that the threat had to be removed. But many analysts…",
+    "id": "ed79a9618c2697ea",
+    "title": "British warship fires off new missile for first time",
+    "link": "https://ukdefencejournal.org.uk/british-warship-fires-off-new-missile-for-first-time/",
+    "date": "2026-12-29T13:05:08Z",
+    "summary": "HMS St Albans has come home to Devonport after a year tracking Russian submarines, during which the Type 23 fired a Sea Ceptor missile for the first time in the ship's history. The post British warship fires off new missile for first time first appeared on UK Defence Journal .",
     "source": "ukdj",
     "name": "UK Defence Journal",
     "group": "news",
@@ -173,67 +135,24 @@
     ]
    },
    {
-    "id": "c8df997cbdb32bac",
-    "title": "Ukraine reveals secret strikes on Russian Iskander launchers",
-    "link": "https://defence-blog.com/ukraine-reveals-secret-strikes-on-russian-iskander-launchers/",
-    "date": "2026-12-28T17:46:28Z",
-    "summary": "A Russian Iskander-M ballistic missile launcher sits in the center of a drone operator’s screen moments before it is hit, in combat footage released by Ukraine’s security service to celebrate the 35th anniversary of its counterintelligence department. The video from the Security Service of Ukraine…",
-    "source": "defenceblog",
-    "name": "Defence Blog",
+    "id": "025cff9a8402ae16",
+    "title": "Space Command wargames commercial role in missile defence",
+    "link": "https://ukdefencejournal.org.uk/space-command-wargames-commercial-role-in-missile-defence/",
+    "date": "2026-12-29T13:00:35Z",
+    "summary": "U.S. Space Command has completed its 2026 series of commercial integration wargames, with the final exercise focused on space support to missile defence. The post Space Command wargames commercial role in missile defence first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
     "group": "news",
     "topics": [
-     "space-missiles",
-     "defence-tech"
+     "space-missiles"
     ]
    },
    {
-    "id": "c6f9d05456bf9705",
-    "title": "U.S. offers $300,000 prizes for killing jet-powered drones",
-    "link": "https://defence-blog.com/u-s-offers-300000-prizes-for-killing-jet-powered-drones/",
-    "date": "2026-12-28T17:33:52Z",
-    "summary": "The U.S. military is offering up to $300,000 in prize money for each low-cost weapon that proves it can shoot down jet-powered attack drones flying faster than 500 km/h (310 mph), according to a notice from the Defense Innovation Unit. The unit, which helps the U.S. Department of War buy technology…",
-    "source": "defenceblog",
-    "name": "Defence Blog",
-    "group": "news",
-    "topics": [
-     "sti",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "1a0eeb174b7620df",
-    "title": "Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview",
-    "link": "https://breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview/",
-    "date": "2026-12-28T17:00:00Z",
-    "summary": "The region is also expected to test US commitment to deliver the air defense, missiles and drone platforms deals to the Arab Gulf States.",
-    "source": "breaking",
-    "name": "Breaking Defense",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "0d8e782b16f1db08",
-    "title": "US intelligence flagged Cuba’s drone program before Havana strike, DNI says",
-    "link": "https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/",
-    "date": "2026-12-28T16:46:00Z",
-    "summary": "A Monday press conference left open whether U.S. Cyber Command played a role in early-morning operation.",
-    "source": "defenseone",
-    "name": "Defense One",
-    "group": "news",
-    "topics": [
-     "cyber",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "d7a48b2adb1489f3",
-    "title": "Zelensky Says Russia Is Preparing Strike With About 70 Missiles",
-    "link": "https://thedefensepost.com/2026/12/28/zelensky-russia-70-missiles/",
-    "date": "2026-12-28T15:03:08Z",
-    "summary": "Ukraine's president has warned that Russia is preparing a massive strike with about 70 missiles of various types, citing the country's military intelligence chief.",
+    "id": "1bf764305d0811a7",
+    "title": "Turkish Ballistic Missile That Hunts Moving Targets Enters Service",
+    "link": "https://thedefensepost.com/2026/12/29/turkey-tayfun-block-3/",
+    "date": "2026-12-29T12:51:59Z",
+    "summary": "Turkey’s Tayfun ballistic missile has picked up a new habit, chasing targets that refuse to sit still. Roketsan said on Monday that the missile’s Block 3 version passed its live-fire acceptance tests, while the older Block 2 was fired in a salvo.",
     "source": "defensepost",
     "name": "The Defense Post",
     "group": "news",
@@ -242,26 +161,108 @@
     ]
    },
    {
-    "id": "5258c1b8d0f02d79",
-    "title": "Chinese Sat Weapon Test Marks ‘Sputnik Moment’ in New Space Race",
-    "link": "https://www.realcleardefense.com/china/links/chinese-sat-weapon-test-marks-sputnik-moment-in-new-space-race-2026-12-28",
-    "date": "2026-12-28T12:04:09Z",
-    "summary": "Reuters When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the...",
-    "source": "realcleardefense",
-    "name": "RealClearDefense",
+    "id": "ce5407f403975dc1",
+    "title": "Aeon says its Zeus missile was fired from an uncrewed boat",
+    "link": "https://defence-blog.com/aeon-says-its-zeus-missile-was-fired-from-an-uncrewed-boat/",
+    "date": "2026-12-29T12:00:15Z",
+    "summary": "U.S. missile maker Aeon has fitted counter-drone missiles to an uncrewed boat built by Lyntris, taking the project “from contract to firing in just weeks” under a U.S. Department of War contract, the company said on Monday. Aeon said it had “rapidly integrated Zeus CUAS missile rounds” aboard the…",
+    "source": "defenceblog",
+    "name": "Defence Blog",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "c6a7b9b22d8c0a56",
+    "title": "US Widens Arms Re-Export Exemption for NATO, Japan, South Korea, Other Allies",
+    "link": "https://thedefensepost.com/2026/12/29/us-arms-reexport-exemption/",
+    "date": "2026-12-29T11:53:18Z",
+    "summary": "The United States has widened an arms export exemption that lets foreign-made weapons containing American parts be transferred to NATO, Japan, South Korea, Australia, Israel, and New Zealand without a new US license.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "transfers"
+    ]
+   },
+   {
+    "id": "cb805f327437fdfd",
+    "title": "German Weapons Sales Approvals Jump 55 Percent to All-Time High: Report",
+    "link": "https://thedefensepost.com/2026/12/29/germany-arms-export-approvals/",
+    "date": "2026-12-29T11:28:07Z",
+    "summary": "Germany has approved a record 20.71 billion euros ($22.1 billion) of arms exports so far in 2026, beating the previous annual high by about 55 percent with Ukraine as the largest recipient.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "transfers"
+    ]
+   },
+   {
+    "id": "cb19f9a20a584931",
+    "title": "Ukraine Says It Struck Russian Plant That Builds Kh-59, Kh-101 Missiles",
+    "link": "https://thedefensepost.com/2026/12/29/ukraine-smolensk-missile-plant/",
+    "date": "2026-12-29T11:21:43Z",
+    "summary": "Ukraine says it has struck an aircraft plant in Russia's Smolensk that assembles Kh-59 cruise missiles and builds parts for the Kh-101, a day after hitting a missile components factory.",
+    "source": "defensepost",
+    "name": "The Defense Post",
     "group": "news",
     "topics": [
      "space-missiles"
     ]
    },
    {
-    "id": "886a4c7ba5dcb96e",
-    "title": "China Builds Warships, Jets & Missiles as U.S. Spends on Maintenance",
-    "link": "https://www.realcleardefense.com/china/links/china-builds-warships-jets-missiles-as-us-spends-on-maintenance-2026-12-28",
-    "date": "2026-12-28T12:04:09Z",
-    "summary": "EAT Despite the US outspending China by nearly 2.8 times, Beijing may have already surpassed Washington in one critical domain.",
-    "source": "realcleardefense",
-    "name": "RealClearDefense",
+    "id": "0aed25cdbe67eebd",
+    "title": "US Loosens Export Controls on Satellite Parts, Lists Loitering Munitions",
+    "link": "https://thedefensepost.com/2026/12/29/us-space-export-controls/",
+    "date": "2026-12-29T11:21:14Z",
+    "summary": "The United States has taken some satellite and rocket components off its munitions export list and eased rules for civil space programs, while adding loitering munitions as their own controlled weapon category.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "dual-use",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "306cb687bd057af3",
+    "title": "South Korea Seeks Separate US Deal on Nuclear Submarine Fuel",
+    "link": "https://thedefensepost.com/2026/12/29/south-korea-nuclear-submarine-fuel/",
+    "date": "2026-12-29T11:20:26Z",
+    "summary": "South Korea is seeking a swift agreement with the United States to acquire fuel for its planned nuclear-powered submarines, because the allies' existing nuclear pact covers only civilian use.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "nuclear",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "8d5433f2b3d1517e",
+    "title": "Germany restarts home production of artillery rockets",
+    "link": "https://ukdefencejournal.org.uk/germany-restarts-home-production-of-artillery-rockets/",
+    "date": "2026-12-29T11:00:51Z",
+    "summary": "Diehl Defence will build rocket artillery ammunition for the Bundeswehr's future EuroPULS launcher in Germany, resuming domestic production after more than two decades. The post Germany restarts home production of artillery rockets first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "conventional",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "39f7f77fb7cdb4b7",
+    "title": "American submarine fires Trident missiles off California",
+    "link": "https://ukdefencejournal.org.uk/american-submarine-fires-trident-missiles-off-california/",
+    "date": "2026-12-29T10:53:19Z",
+    "summary": "An Ohio-class submarine off California has fired unarmed Trident II D5 missiles in scheduled tests that take the system past two hundred successful launches. The post American submarine fires Trident missiles off California first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
     "group": "news",
     "topics": [
      "space-missiles",

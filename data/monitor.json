@@ -1,6 +1,327 @@
 {
- "updated": "2026-12-29T06:00:24Z",
+ "updated": "2026-12-29T13:17:54Z",
  "items": [
+  {
+   "id": "ed79a9618c2697ea",
+   "title": "British warship fires off new missile for first time",
+   "link": "https://ukdefencejournal.org.uk/british-warship-fires-off-new-missile-for-first-time/",
+   "date": "2026-12-29T13:05:08Z",
+   "summary": "HMS St Albans has come home to Devonport after a year tracking Russian submarines, during which the Type 23 fired a Sea Ceptor missile for the first time in the ship's history. The post British warship fires off new missile for first time first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "025cff9a8402ae16",
+   "title": "Space Command wargames commercial role in missile defence",
+   "link": "https://ukdefencejournal.org.uk/space-command-wargames-commercial-role-in-missile-defence/",
+   "date": "2026-12-29T13:00:35Z",
+   "summary": "U.S. Space Command has completed its 2026 series of commercial integration wargames, with the final exercise focused on space support to missile defence. The post Space Command wargames commercial role in missile defence first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "1bf764305d0811a7",
+   "title": "Turkish Ballistic Missile That Hunts Moving Targets Enters Service",
+   "link": "https://thedefensepost.com/2026/12/29/turkey-tayfun-block-3/",
+   "date": "2026-12-29T12:51:59Z",
+   "summary": "Turkey’s Tayfun ballistic missile has picked up a new habit, chasing targets that refuse to sit still. Roketsan said on Monday that the missile’s Block 3 version passed its live-fire acceptance tests, while the older Block 2 was fired in a salvo.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "62b3c3108906965c",
+   "title": "Ukraine Seeks Drone Defenses for Its Growing Fleet of Ground Robots",
+   "link": "https://thedefensepost.com/2026/12/29/ukraine-ground-robot-drone-defenses/",
+   "date": "2026-12-29T12:29:29Z",
+   "summary": "Ukraine is developing active protection systems for its ground robots as the platforms take on more missions and face growing threats from Russian drones.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "77923393d18a8bf4",
+   "title": "Putin Admits Missile Downed Over Finland Was Russian, Blames Malfunction",
+   "link": "https://thedefensepost.com/2026/12/29/putin-missile-finland-malfunction/",
+   "date": "2026-12-29T12:04:16Z",
+   "summary": "Russia's president has acknowledged that the cruise missile Finland shot down last week was Russian and entered Finnish airspace because of a technical malfunction, Finland's presidential office said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "ce5407f403975dc1",
+   "title": "Aeon says its Zeus missile was fired from an uncrewed boat",
+   "link": "https://defence-blog.com/aeon-says-its-zeus-missile-was-fired-from-an-uncrewed-boat/",
+   "date": "2026-12-29T12:00:15Z",
+   "summary": "U.S. missile maker Aeon has fitted counter-drone missiles to an uncrewed boat built by Lyntris, taking the project “from contract to firing in just weeks” under a U.S. Department of War contract, the company said on Monday. Aeon said it had “rapidly integrated Zeus CUAS missile rounds” aboard the…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c6a7b9b22d8c0a56",
+   "title": "US Widens Arms Re-Export Exemption for NATO, Japan, South Korea, Other Allies",
+   "link": "https://thedefensepost.com/2026/12/29/us-arms-reexport-exemption/",
+   "date": "2026-12-29T11:53:18Z",
+   "summary": "The United States has widened an arms export exemption that lets foreign-made weapons containing American parts be transferred to NATO, Japan, South Korea, Australia, Israel, and New Zealand without a new US license.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "transfers"
+   ]
+  },
+  {
+   "id": "cb805f327437fdfd",
+   "title": "German Weapons Sales Approvals Jump 55 Percent to All-Time High: Report",
+   "link": "https://thedefensepost.com/2026/12/29/germany-arms-export-approvals/",
+   "date": "2026-12-29T11:28:07Z",
+   "summary": "Germany has approved a record 20.71 billion euros ($22.1 billion) of arms exports so far in 2026, beating the previous annual high by about 55 percent with Ukraine as the largest recipient.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "transfers"
+   ]
+  },
+  {
+   "id": "cb19f9a20a584931",
+   "title": "Ukraine Says It Struck Russian Plant That Builds Kh-59, Kh-101 Missiles",
+   "link": "https://thedefensepost.com/2026/12/29/ukraine-smolensk-missile-plant/",
+   "date": "2026-12-29T11:21:43Z",
+   "summary": "Ukraine says it has struck an aircraft plant in Russia's Smolensk that assembles Kh-59 cruise missiles and builds parts for the Kh-101, a day after hitting a missile components factory.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "0aed25cdbe67eebd",
+   "title": "US Loosens Export Controls on Satellite Parts, Lists Loitering Munitions",
+   "link": "https://thedefensepost.com/2026/12/29/us-space-export-controls/",
+   "date": "2026-12-29T11:21:14Z",
+   "summary": "The United States has taken some satellite and rocket components off its munitions export list and eased rules for civil space programs, while adding loitering munitions as their own controlled weapon category.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "dual-use",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "306cb687bd057af3",
+   "title": "South Korea Seeks Separate US Deal on Nuclear Submarine Fuel",
+   "link": "https://thedefensepost.com/2026/12/29/south-korea-nuclear-submarine-fuel/",
+   "date": "2026-12-29T11:20:26Z",
+   "summary": "South Korea is seeking a swift agreement with the United States to acquire fuel for its planned nuclear-powered submarines, because the allies' existing nuclear pact covers only civilian use.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "nuclear",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "70db18dfbc975011",
+   "title": "Aselsan Signs $549 Million in Production Deals With Turkish Aerospace",
+   "link": "https://thedefensepost.com/2026/12/29/aselsan-turkish-aerospace-production/",
+   "date": "2026-12-29T11:14:27Z",
+   "summary": "Turkish defense electronics maker Aselsan has signed contracts worth $549.3 million with Turkish Aerospace for the serial production of aircraft avionics, radar, and electronic warfare systems.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "8d5433f2b3d1517e",
+   "title": "Germany restarts home production of artillery rockets",
+   "link": "https://ukdefencejournal.org.uk/germany-restarts-home-production-of-artillery-rockets/",
+   "date": "2026-12-29T11:00:51Z",
+   "summary": "Diehl Defence will build rocket artillery ammunition for the Bundeswehr's future EuroPULS launcher in Germany, resuming domestic production after more than two decades. The post Germany restarts home production of artillery rockets first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "conventional",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "bb7f52dce6117cae",
+   "title": "American aircraft blows up Iranian drone boat in Hormuz",
+   "link": "https://ukdefencejournal.org.uk/american-aircraft-blows-up-iranian-drone-boat-in-hormuz/",
+   "date": "2026-12-29T10:57:11Z",
+   "summary": "A U.S. aircraft has destroyed an Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz, the third such strike reported by CENTCOM in a month. The post American aircraft blows up Iranian drone boat in Hormuz first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "39f7f77fb7cdb4b7",
+   "title": "American submarine fires Trident missiles off California",
+   "link": "https://ukdefencejournal.org.uk/american-submarine-fires-trident-missiles-off-california/",
+   "date": "2026-12-29T10:53:19Z",
+   "summary": "An Ohio-class submarine off California has fired unarmed Trident II D5 missiles in scheduled tests that take the system past two hundred successful launches. The post American submarine fires Trident missiles off California first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ee26c106966a413e",
+   "title": "Spanish submarine sinks patrol ship in Atlantic with torpedo",
+   "link": "https://ukdefencejournal.org.uk/spanish-submarine-sinks-patrol-ship-in-atlantic-with-torpedo/",
+   "date": "2026-12-29T10:35:05Z",
+   "summary": "The Spanish submarine Isaac Peral has sunk the decommissioned patrol vessel Infanta Elena with a single torpedo during Exercise SINKEX 26 in the Atlantic, the first of the new S-80 class showing it is ready for operations. The post Spanish submarine sinks patrol ship in Atlantic with torpedo first…",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d6c4e6c4a0db1768",
+   "title": "U.S. Navy passes milestone of two hundred Trident launches",
+   "link": "https://ukdefencejournal.org.uk/u-s-navy-passes-milestone-of-two-hundred-trident-launches/",
+   "date": "2026-12-29T10:00:53Z",
+   "summary": "The U.S. Navy has passed 200 successful launches of the Trident II D5, the missile that also arms the Royal Navy's Vanguard-class submarines. The post U.S. Navy passes milestone of two hundred Trident launches first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "be6ad7325ed5cf2d",
+   "title": "Russia gets new Su-35S jets but keeps the number secret",
+   "link": "https://defence-blog.com/russia-gets-new-su-35s-jets-but-keeps-the-number-secret/",
+   "date": "2026-12-29T09:05:22Z",
+   "summary": "Russia has received its fourth and final batch of new Su-35S fighter jets this year, state defense company Rostec said Tuesday, closing out 2026 with fewer announced deliveries than the year before. The jets were built by United Aircraft Corporation, which is part of Rostec, and were handed over to…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "81e1fea122891cc8",
+   "title": "Most Read Cogs of War Articles of 2026",
+   "link": "https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/",
+   "date": "2026-12-29T09:00:28Z",
+   "summary": "2026 was billed as a proving-ground year for the defense tech industry. It was certainly a year in which underinvestment in emerging technologies and the industrial base became apparent.There were major milestones: The department finally began buying low-cost unmanned systems at scale, continued…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "sti",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "22bd83ea60093194",
+   "title": "Royal Navy trains Lithuanian sailors on underwater drones",
+   "link": "https://ukdefencejournal.org.uk/royal-navy-trains-lithuanian-sailors-on-underwater-drones/",
+   "date": "2026-12-29T09:00:25Z",
+   "summary": "Royal Navy mine warfare specialists have spent three weeks in Klaipeda qualifying Lithuanian sailors to operate the Remus 300 uncrewed underwater vehicle independently. The post Royal Navy trains Lithuanian sailors on underwater drones first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "434da3aa6f4458ec",
+   "title": "U.S. Space Force advances PEREGRINE research program",
+   "link": "https://defence-blog.com/u-s-space-force-advances-peregrine-research-program/",
+   "date": "2026-12-29T08:57:16Z",
+   "summary": "The U.S. Space Force is asking companies to build a prototype of the ground software that would help turn data from its future missile-tracking satellites into warnings for American forces. The project is called PEREGRINE Sentry, and companies have until Jan. 15 to submit their first proposals, one…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "1a9a0efeb2abe027",
+   "title": "U.S. Air Force extends production of BQM-167A target drones",
+   "link": "https://defence-blog.com/u-s-air-force-extends-production-of-bqm-167a-target-drones/",
+   "date": "2026-12-29T08:41:23Z",
+   "summary": "The U.S. Air Force has raised the ceiling on a contract with Kratos by $84.6 million, allowing the company to keep building the BQM-167A, a jet-powered drone that serves as a live target when American pilots and engineers test air-to-air missiles. The modification brings the total potential value…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "8943cc2f1e6578df",
+   "title": "Lockheed wins $100M deal to modernize F-35 maintenance software",
+   "link": "https://defence-blog.com/lockheed-wins-100m-deal-to-modernize-f-35-maintenance-software/",
+   "date": "2026-12-29T08:31:01Z",
+   "summary": "Lockheed Martin has won a contract worth up to $100 million to keep developing the computer network that maintenance crews use to keep F-35 stealth fighters flying, according to a U.S. Department of War contract announcement published Monday. The award covers “development and modernization…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ee2f40acec70e6ee",
+   "title": "Rheinmetall plans American frigate shipyard in Florida",
+   "link": "https://ukdefencejournal.org.uk/rheinmetall-plans-american-frigate-shipyard-in-florida/",
+   "date": "2026-12-29T08:00:38Z",
+   "summary": "American Rheinmetall and Port Tampa Bay have agreed to develop a dedicated shipyard for serial production of the GMF140 frigate, as the company pitches the design to the U.S. Navy. The post Rheinmetall plans American frigate shipyard in Florida first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
   {
    "id": "a928de75b32b98e9",
    "title": "Future Maritime Air Power",
@@ -1460,98 +1781,6 @@
    ]
   },
   {
-   "id": "27c662d59368cd55",
-   "title": "Russia Launches Military Satellite on Soyuz-2.1b Rocket From Plesetsk",
-   "link": "https://thedefensepost.com/2026/12/26/russia-launches-military-satellite-on-soyuz-2-1b-rocket-from-plesetsk/",
-   "date": "2026-12-26T14:39:02Z",
-   "summary": "Russia has launched a Soyuz-2.1b rocket from the Plesetsk Cosmodrome carrying a spacecraft for the Defense Ministry, which an independent space analyst believes is a missile early warning satellite.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "2657ddf6dcdd374b",
-   "title": "Finland Probes Suspected Russian Military Aircraft Airspace Violation Off Porvoo",
-   "link": "https://thedefensepost.com/2026/12/26/finland-probes-suspected-russian-military-aircraft-airspace-violation-off-porvoo/",
-   "date": "2026-12-26T14:39:02Z",
-   "summary": "Finland has reported a suspected Russian military aircraft violation of its airspace off Porvoo, two days after shooting down what it believes was a Russian cruise missile.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "398dced364073b04",
-   "title": "China’s Liaoning Carrier Group Returns After Record Two-Month Deployment",
-   "link": "https://thedefensepost.com/2026/12/26/chinas-liaoning-carrier-group-returns-after-record-two-month-deployment/",
-   "date": "2026-12-26T14:39:02Z",
-   "summary": "China's aircraft carrier Liaoning has returned to port after a record deployment of more than two months without a port call, extending how long Beijing has kept a carrier group at sea.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "8f7fed0274a6ecd6",
-   "title": "Poland Says Its Jets Intercepted Russian Il-20 Spy Plane Over Baltic Sea",
-   "link": "https://thedefensepost.com/2026/12/26/poland-says-its-jets-intercepted-russian-il-20-spy-plane-over-baltic-sea/",
-   "date": "2026-12-26T14:39:02Z",
-   "summary": "Poland has said its fighter jets intercepted a Russian Il-20 reconnaissance aircraft over international waters of the Baltic Sea, its second reported encounter with a Russian spy plane this week.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "0bb5d6dc1fba88ea",
-   "title": "Smart Glasses Let Shore Experts Help Fix US Warship at Sea",
-   "link": "https://thedefensepost.com/2026/12/26/smart-glasses-let-shore-experts-help-fix-us-warship-at-sea/",
-   "date": "2026-12-26T14:06:02Z",
-   "summary": "When a combat system breaks on a deployed warship, the person who knows how to fix it may be an ocean away.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "d65af6b199c76a53",
-   "title": "US Drone That Flaps Like a Crow Passes as Bird in Detection Test",
-   "link": "https://thedefensepost.com/2026/12/26/us-drone-that-flaps-like-a-crow-passes-as-bird-in-detection-test/",
-   "date": "2026-12-26T14:06:02Z",
-   "summary": "A US drone that flies by flapping its wings registered as a bird on counter-drone sensors in a military-sponsored test, its maker said, exposing a possible blind spot in drone defenses.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "626b3041d093603e",
-   "title": "Turkey Launches Pair of Kamikaze Drones From Frigate in Coordinated Strike",
-   "link": "https://thedefensepost.com/2026/12/26/turkey-launches-pair-of-kamikaze-drones-from-frigate-in-coordinated-strike/",
-   "date": "2026-12-26T14:06:02Z",
-   "summary": "Turkish drone maker Skydagger said its TOYCA-05 kamikaze drone struck a target after launching from the frigate TCG Kemalreis, giving a conventional warship a new strike option.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "765006fabdfa490c",
    "title": "Baykar drone takes off from a road and drops live bombs",
    "link": "https://ukdefencejournal.org.uk/baykar-drone-takes-off-from-a-road-and-drops-live-bombs/",
@@ -1678,32 +1907,6 @@
    "summary": "The U.S. Army has opened a competition for a new air defense system that can be dropped by parachute, slung under a helicopter and carried on a vehicle as small as the pickup-based Infantry Squad Vehicle, giving its light infantry their own protection against drones, helicopters and airplanes. The…",
    "source": "defenceblog",
    "name": "Defence Blog",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "4a7e0908a23b476e",
-   "title": "France Relaunches Reaper Drone From Base Without Ground Control Station",
-   "link": "https://thedefensepost.com/2026/12/26/france-relaunches-reaper-drone-from-base-without-ground-control-station/",
-   "date": "2026-12-26T12:11:02Z",
-   "summary": "The French air force has tested landing an MQ-9 Reaper drone at a base without a ground control station and relaunching it, a step toward using more airfields.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "5d94a685668036c6",
-   "title": "Hanwha Systems Wins $48.5M Contract to Jam North Korean Drones at Border",
-   "link": "https://thedefensepost.com/2026/12/26/hanwha-systems-wins-48-5m-contract-to-jam-north-korean-drones-at-border/",
-   "date": "2026-12-26T12:10:02Z",
-   "summary": "South Korea has signed Hanwha Systems to build the counter-drone network that will guard its border with North Korea, Herald Business reported.",
-   "source": "defensepost",
-   "name": "The Defense Post",
    "group": "news",
    "topics": [
     "defence-tech"
@@ -1948,6 +2151,19 @@
    "group": "news",
    "topics": [
     "space-missiles"
+   ]
+  },
+  {
+   "id": "edd0f5d4995912a3",
+   "title": "Automating AI Incident Management: The ASPIRE Framework for Standardized Response in Critical Infrastructure",
+   "link": "https://arxiv.org/abs/2612.41834v1",
+   "date": "2026-12-25T06:35:43Z",
+   "summary": "Artificial Intelligence (AI) is increasingly embedded in critical infrastructure and core organizational processes. However, most incident response mechanisms remain reactive, manual, and poorly suited to AI-specific failures. This gap creates operational, regulatory, and managerial risks for…",
+   "source": "arxiv",
+   "name": "arXiv",
+   "group": "papers",
+   "topics": [
+    "ai-governance"
    ]
   },
   {
@@ -8525,7 +8741,7 @@
   {
    "id": "14c92d7f4f6785aa",
    "title": "Convex AI Compositionality and the Governance of AI System Populations",
-   "link": "https://arxiv.org/abs/2609.24784v1",
+   "link": "https://arxiv.org/abs/2609.24784v2",
    "date": "2026-09-21T15:48:59Z",
    "summary": "AI governance increasingly requires providers and public authorities to reason about multiple AI instantiations, alternative versions, and deployment configurations of multiple AI systems. Yet current regulation remains predominantly single-system-centric, acknowledging such multiplicity only…",
    "source": "arxiv",
