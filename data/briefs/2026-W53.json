@@ -2,13 +2,14 @@
  "id": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2026-12-28T20:56:02Z",
- "total": 51,
- "sources": 9,
+ "updated": "2026-12-29T06:00:24Z",
+ "total": 60,
+ "sources": 10,
  "topics": {
-  "space-missiles": 17,
-  "defence-tech": 40,
-  "law": 1,
+  "defence-tech": 44,
+  "space-missiles": 22,
+  "disarmament": 1,
+  "law": 3,
   "sti": 2,
   "cyber": 1,
   "nuclear": 1,
@@ -31,6 +32,19 @@
    ]
   },
   {
+   "id": "463dc6b982e67db6",
+   "title": "Statement of ASIL President Oona A. Hathaway Regarding the Use of Force Against Cuba",
+   "link": "https://www.justsecurity.org/180690/asil-president-statement-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=asil-president-statement-cuba",
+   "date": "2026-12-28T23:36:56Z",
+   "summary": "The United States' Dec. 28 military attack on a Cuban naval installation outside Havana violates both international law and domestic law.",
+   "source": "justsecurity",
+   "name": "Just Security",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
+  {
    "id": "7e1053347f9293d7",
    "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
    "link": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
@@ -44,58 +58,44 @@
    ]
   },
   {
-   "id": "d7797bf00aed0de7",
-   "title": "Putin admits Russian missile strayed into Finland",
-   "link": "https://ukdefencejournal.org.uk/putin-admits-russian-missile-strayed-into-finland/",
-   "date": "2026-12-28T20:25:47Z",
-   "summary": "Vladimir Putin has admitted the cruise missile shot down over Finland last week was Russian, after pro-Kremlin commentators and accounts online insisted it was a Ukrainian provocation. The post Putin admits Russian missile strayed into Finland first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
+   "id": "2bdc57ad0aa7695f",
+   "title": "US military attack on Cuba violates international law says UN chief",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+   "date": "2026-12-28T12:00:00Z",
+   "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "cdf276651578bbb2",
+   "title": "CH-NFIRE: Space-Based Interceptor Testing and the Arms Race in Orbit",
+   "link": "https://www.realcleardefense.com/china/links/ch-nfire-space-based-interceptor-testing-and-the-arms-race-in-orbit-2026-12-29",
+   "date": "2026-12-29T05:12:10Z",
+   "summary": "FPRI ... the Chinese test seems to have gone a step further than any previous experiment, firing a projectile from an orbiting satellite towards a missile target.",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "disarmament",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "13aff2b0c25a4fff",
+   "title": "Raytheon Brings In General Motors To Build Tomahawk Parts",
+   "link": "https://www.realcleardefense.com/military-technology/links/raytheon-brings-in-general-motors-to-build-tomahawk-parts-2026-12-29",
+   "date": "2026-12-29T05:13:08Z",
+   "summary": "C. Langford, UKDJ Raytheon has awarded GM Defense, a subsidiary of General Motors, a subcontract to make components for the Tomahawk cruise missile as it increases production under a recent...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
    "group": "news",
    "topics": [
     "space-missiles"
-   ]
-  },
-  {
-   "id": "50372d14c9f238a0",
-   "title": "Why has the US attacked Cuba and what could happen next?",
-   "link": "https://ukdefencejournal.org.uk/why-has-the-us-attacked-cuba-and-what-could-happen-next/",
-   "date": "2026-12-28T19:54:40Z",
-   "summary": "The US has launched military strikes on Cuba, targeting what it says are drone and missile facilities in the capital, Havana. President Donald Trump said Cuba had been using these facilities to develop weapons that could threaten the US, and that the threat had to be removed. But many analysts…",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "c8df997cbdb32bac",
-   "title": "Ukraine reveals secret strikes on Russian Iskander launchers",
-   "link": "https://defence-blog.com/ukraine-reveals-secret-strikes-on-russian-iskander-launchers/",
-   "date": "2026-12-28T17:46:28Z",
-   "summary": "A Russian Iskander-M ballistic missile launcher sits in the center of a drone operator’s screen moments before it is hit, in combat footage released by Ukraine’s security service to celebrate the 35th anniversary of its counterintelligence department. The video from the Security Service of Ukraine…",
-   "source": "defenceblog",
-   "name": "Defence Blog",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "c6f9d05456bf9705",
-   "title": "U.S. offers $300,000 prizes for killing jet-powered drones",
-   "link": "https://defence-blog.com/u-s-offers-300000-prizes-for-killing-jet-powered-drones/",
-   "date": "2026-12-28T17:33:52Z",
-   "summary": "The U.S. military is offering up to $300,000 in prize money for each low-cost weapon that proves it can shoot down jet-powered attack drones flying faster than 500 km/h (310 mph), according to a notice from the Defense Innovation Unit. The unit, which helps the U.S. Department of War buy technology…",
-   "source": "defenceblog",
-   "name": "Defence Blog",
-   "group": "news",
-   "topics": [
-    "sti",
-    "defence-tech"
    ]
   }
  ],
@@ -105,6 +105,101 @@
   "law": [],
   "papers": [],
   "news": [
+   {
+    "id": "f808c57996cfe3fd",
+    "title": "Cuba Strike Serves Trump’s Hemispheric Vision",
+    "link": "https://www.realcleardefense.com/western-hemisphere/links/cuba-strike-serves-trumps-hemispheric-vision-2026-12-29",
+    "date": "2026-12-29T05:13:08Z",
+    "summary": "David E. Sanger, New York Times The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”",
+    "source": "realcleardefense",
+    "name": "RealClearDefense",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "d73dd94f5b928730",
+    "title": "To Defeat Ukraine, Putin Will Try to Fracture NATO",
+    "link": "https://www.realcleardefense.com/russia/links/to-defeat-ukraine-putin-will-try-to-fracture-nato-2026-12-29",
+    "date": "2026-12-29T05:12:10Z",
+    "summary": "Andrew A. Michta, 1945 Missiles in Poland, sabotaged weapons plants, cargo ships sunk off Romania and Bulgaria — Moscow has entered the preparatory stages of shaping the battlefield for war with...",
+    "source": "realcleardefense",
+    "name": "RealClearDefense",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "f2069d66c2959651",
+    "title": "Inside Greenland’s Role in US and NATO Defense",
+    "link": "https://thedefensepost.com/2026/12/28/inside-greenlands-role-in-us-and-nato-defense/",
+    "date": "2026-12-29T02:43:02Z",
+    "summary": "Greenland is a self-governing Danish territory in the Arctic whose location between North America and Europe makes it central to US missile warning and to NATO's defense of the North Atlantic.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "d7797bf00aed0de7",
+    "title": "Putin admits Russian missile strayed into Finland",
+    "link": "https://ukdefencejournal.org.uk/putin-admits-russian-missile-strayed-into-finland/",
+    "date": "2026-12-28T20:25:47Z",
+    "summary": "Vladimir Putin has admitted the cruise missile shot down over Finland last week was Russian, after pro-Kremlin commentators and accounts online insisted it was a Ukrainian provocation. The post Putin admits Russian missile strayed into Finland first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "50372d14c9f238a0",
+    "title": "Why has the US attacked Cuba and what could happen next?",
+    "link": "https://ukdefencejournal.org.uk/why-has-the-us-attacked-cuba-and-what-could-happen-next/",
+    "date": "2026-12-28T19:54:40Z",
+    "summary": "The US has launched military strikes on Cuba, targeting what it says are drone and missile facilities in the capital, Havana. President Donald Trump said Cuba had been using these facilities to develop weapons that could threaten the US, and that the threat had to be removed. But many analysts…",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "c8df997cbdb32bac",
+    "title": "Ukraine reveals secret strikes on Russian Iskander launchers",
+    "link": "https://defence-blog.com/ukraine-reveals-secret-strikes-on-russian-iskander-launchers/",
+    "date": "2026-12-28T17:46:28Z",
+    "summary": "A Russian Iskander-M ballistic missile launcher sits in the center of a drone operator’s screen moments before it is hit, in combat footage released by Ukraine’s security service to celebrate the 35th anniversary of its counterintelligence department. The video from the Security Service of Ukraine…",
+    "source": "defenceblog",
+    "name": "Defence Blog",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "c6f9d05456bf9705",
+    "title": "U.S. offers $300,000 prizes for killing jet-powered drones",
+    "link": "https://defence-blog.com/u-s-offers-300000-prizes-for-killing-jet-powered-drones/",
+    "date": "2026-12-28T17:33:52Z",
+    "summary": "The U.S. military is offering up to $300,000 in prize money for each low-cost weapon that proves it can shoot down jet-powered attack drones flying faster than 500 km/h (310 mph), according to a notice from the Defense Innovation Unit. The unit, which helps the U.S. Department of War buy technology…",
+    "source": "defenceblog",
+    "name": "Defence Blog",
+    "group": "news",
+    "topics": [
+     "sti",
+     "defence-tech"
+    ]
+   },
    {
     "id": "1a0eeb174b7620df",
     "title": "Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview",
@@ -167,101 +262,6 @@
     "summary": "EAT Despite the US outspending China by nearly 2.8 times, Beijing may have already surpassed Washington in one critical domain.",
     "source": "realcleardefense",
     "name": "RealClearDefense",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "844b96e81f8270eb",
-    "title": "America Needs a Strategy for French Forward Deterrence",
-    "link": "https://www.realcleardefense.com/europe/links/america-needs-a-strategy-for-french-forward-deterrence-2026-12-28",
-    "date": "2026-12-28T12:03:09Z",
-    "summary": "Paul Cormarie, Orbis This year’s annual NATO Steadfast Noon nuclear exercise took place, as usual, without France participating because of its voluntary exclusion from the Nuclear Planning Group...",
-    "source": "realcleardefense",
-    "name": "RealClearDefense",
-    "group": "news",
-    "topics": [
-     "nuclear"
-    ]
-   },
-   {
-    "id": "5d205134eb775106",
-    "title": "Japan Funds Hypersonic Missile That Launches From Beneath the Sea",
-    "link": "https://thedefensepost.com/2026/12/28/japan-submarine-hypersonic-missile/",
-    "date": "2026-12-28T10:17:34Z",
-    "summary": "Japan’s hypersonic missile program is heading underwater.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles"
-    ]
-   },
-   {
-    "id": "c8b7497ac71d4a99",
-    "title": "NATO to Send AWACS Radar Plane North After Finland Downs Russian Missile: Report",
-    "link": "https://thedefensepost.com/2026/12/28/nato-awacs-nordic-finland-missile/",
-    "date": "2026-12-28T09:21:46Z",
-    "summary": "NATO will station an airborne radar surveillance aircraft over its northern region in January, a senior alliance military official has told Finnish public broadcaster Yle, days after Finland shot down a Russian cruise missile.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "d714096935cbc178",
-    "title": "Fire hits Russian missile plant after Ukrainian strike",
-    "link": "https://defence-blog.com/fire-hits-russian-missile-plant-after-ukrainian-strike/",
-    "date": "2026-12-28T09:16:20Z",
-    "summary": "A large fire broke out at a Russian plant that makes cruise missiles after Ukrainian missiles reportedly struck the city of Smolensk overnight, according to monitoring channels and videos analyzed by the independent news outlet. The outlet geolocated the footage to the Smolensk Aviation Plant…",
-    "source": "defenceblog",
-    "name": "Defence Blog",
-    "group": "news",
-    "topics": [
-     "space-missiles"
-    ]
-   },
-   {
-    "id": "925c7f602b5c75a8",
-    "title": "Turkish ship-hunting ballistic missile passes key test",
-    "link": "https://defence-blog.com/turkish-ship-hunting-ballistic-missile-passes-key-test/",
-    "date": "2026-12-28T09:05:20Z",
-    "summary": "Türkiye fired Tayfun Block-2 ballistic missiles in a salvo during an acceptance test and also completed testing of the newer Block-3 version, the head of the country’s defense procurement agency said Monday. Haluk Görgün, who leads Türkiye’s Presidency of Defense Industries, announced the results…",
-    "source": "defenceblog",
-    "name": "Defence Blog",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "5c066798e2dd00f1",
-    "title": "South Korea orders more Cheongwang laser cannons",
-    "link": "https://defence-blog.com/south-korea-orders-more-cheongwang-laser-cannons/",
-    "date": "2026-12-28T08:43:20Z",
-    "summary": "South Korea has ordered additional Cheongwang laser weapons, which shoot down drones for about $1.50 per shot, under a contract worth approximately $124 million (165.3 billion won), manufacturer Hanwha Systems said Monday. The company signed the deal with South Korea’s Defense Acquisition Program…",
-    "source": "defenceblog",
-    "name": "Defence Blog",
-    "group": "news",
-    "topics": [
-     "sti",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "83eceac905baba96",
-    "title": "United States launches military strikes against Cuba",
-    "link": "https://ukdefencejournal.org.uk/united-states-launches-military-strikes-against-cuba/",
-    "date": "2026-12-28T07:47:43Z",
-    "summary": "President Trump says American forces have destroyed a military facility and naval shipyard in the Port of Havana, which he describes as the centre of Cuba's offensive drone and missile programme. The post United States launches military strikes against Cuba first appeared on UK Defence Journal .",
-    "source": "ukdj",
-    "name": "UK Defence Journal",
     "group": "news",
     "topics": [
      "space-missiles",

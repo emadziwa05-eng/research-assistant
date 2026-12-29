@@ -1,6 +1,113 @@
 {
- "updated": "2026-12-28T20:56:02Z",
+ "updated": "2026-12-29T06:00:24Z",
  "items": [
+  {
+   "id": "a928de75b32b98e9",
+   "title": "Future Maritime Air Power",
+   "link": "https://www.realcleardefense.com/military-technology/links/future-maritime-air-power-2026-12-29",
+   "date": "2026-12-29T05:13:08Z",
+   "summary": "Nick Childs, International Institute for Strategic Studies Uncrewed Systems and Expanding Horizons",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "13aff2b0c25a4fff",
+   "title": "Raytheon Brings In General Motors To Build Tomahawk Parts",
+   "link": "https://www.realcleardefense.com/military-technology/links/raytheon-brings-in-general-motors-to-build-tomahawk-parts-2026-12-29",
+   "date": "2026-12-29T05:13:08Z",
+   "summary": "C. Langford, UKDJ Raytheon has awarded GM Defense, a subsidiary of General Motors, a subcontract to make components for the Tomahawk cruise missile as it increases production under a recent...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "f808c57996cfe3fd",
+   "title": "Cuba Strike Serves Trump’s Hemispheric Vision",
+   "link": "https://www.realcleardefense.com/western-hemisphere/links/cuba-strike-serves-trumps-hemispheric-vision-2026-12-29",
+   "date": "2026-12-29T05:13:08Z",
+   "summary": "David E. Sanger, New York Times The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d73dd94f5b928730",
+   "title": "To Defeat Ukraine, Putin Will Try to Fracture NATO",
+   "link": "https://www.realcleardefense.com/russia/links/to-defeat-ukraine-putin-will-try-to-fracture-nato-2026-12-29",
+   "date": "2026-12-29T05:12:10Z",
+   "summary": "Andrew A. Michta, 1945 Missiles in Poland, sabotaged weapons plants, cargo ships sunk off Romania and Bulgaria — Moscow has entered the preparatory stages of shaping the battlefield for war with...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "cdf276651578bbb2",
+   "title": "CH-NFIRE: Space-Based Interceptor Testing and the Arms Race in Orbit",
+   "link": "https://www.realcleardefense.com/china/links/ch-nfire-space-based-interceptor-testing-and-the-arms-race-in-orbit-2026-12-29",
+   "date": "2026-12-29T05:12:10Z",
+   "summary": "FPRI ... the Chinese test seems to have gone a step further than any previous experiment, firing a projectile from an orbiting satellite towards a missile target.",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "disarmament",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "f2069d66c2959651",
+   "title": "Inside Greenland’s Role in US and NATO Defense",
+   "link": "https://thedefensepost.com/2026/12/28/inside-greenlands-role-in-us-and-nato-defense/",
+   "date": "2026-12-29T02:43:02Z",
+   "summary": "Greenland is a self-governing Danish territory in the Arctic whose location between North America and Europe makes it central to US missile warning and to NATO's defense of the North Atlantic.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "42fe1e2ba1b9868c",
+   "title": "Can Trump bomb away Cuba’s drone ambitions?",
+   "link": "https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/",
+   "date": "2026-12-29T00:57:09Z",
+   "summary": "Or were Monday’s strikes the first step toward a long, difficult occupation?",
+   "source": "defenseone",
+   "name": "Defense One",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "463dc6b982e67db6",
+   "title": "Statement of ASIL President Oona A. Hathaway Regarding the Use of Force Against Cuba",
+   "link": "https://www.justsecurity.org/180690/asil-president-statement-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=asil-president-statement-cuba",
+   "date": "2026-12-28T23:36:56Z",
+   "summary": "The United States' Dec. 28 military attack on a Cuban naval installation outside Havana violates both international law and domestic law.",
+   "source": "justsecurity",
+   "name": "Just Security",
+   "group": "law",
+   "topics": [
+    "law"
+   ]
+  },
   {
    "id": "d7797bf00aed0de7",
    "title": "Putin admits Russian missile strayed into Finland",
@@ -252,6 +359,19 @@
    "group": "news",
    "topics": [
     "defence-tech"
+   ]
+  },
+  {
+   "id": "2bdc57ad0aa7695f",
+   "title": "US military attack on Cuba violates international law says UN chief",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+   "date": "2026-12-28T12:00:00Z",
+   "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "topics": [
+    "law"
    ]
   },
   {
@@ -1679,19 +1799,6 @@
    "summary": "HII says the Royal Navy's $186m REMUS 620 order was its largest overseas unmanned deal in 25 years, in a year that also saw its Portchester site double in size. The post Royal Navy order tops record year for HII underwater drones first appeared on UK Defence Journal .",
    "source": "ukdj",
    "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "3763642c484e44ab",
-   "title": "Kataib Hezbollah Claims Drone Attack on US Base in Kuwait",
-   "link": "https://thedefensepost.com/2026/12/25/kataib-hezbollah-claims-drone-attack-on-us-base-in-kuwait/",
-   "date": "2026-12-26T04:17:02Z",
-   "summary": "Iran-backed Iraqi militia Kataib Hezbollah has claimed a drone attack on a US base in Kuwait, which Kuwait said was launched from Iraqi territory.",
-   "source": "defensepost",
-   "name": "The Defense Post",
    "group": "news",
    "topics": [
     "defence-tech"
@@ -4085,6 +4192,19 @@
    ]
   },
   {
+   "id": "cc0b7f0aa263a330",
+   "title": "Gender-Responsive Strategic Communications in UN Peace Operations",
+   "link": "https://www.stimson.org/2026/gender-responsive-strategic-communications-in-un-peace-operations/",
+   "date": "2026-12-15T21:23:14Z",
+   "summary": "Assessing the role and impact of gender-responsive strategic communications in UN peace operations.",
+   "source": "stimson",
+   "name": "Stimson Center",
+   "group": "institute",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
    "id": "eebfd0e648160c10",
    "title": "Behind the Controller: What a Drone Course in Kyiv Taught Me About IHL – Part I",
    "link": "https://lieber.westpoint.edu/behind-controller-what-drone-course-kyiv-taught-me-about-ihl-part-i/",
@@ -4146,6 +4266,19 @@
    "topics": [
     "quantum",
     "ai-governance"
+   ]
+  },
+  {
+   "id": "28893ef7acde875b",
+   "title": "Myanmar’s Peace Talks Are Coming Home",
+   "link": "https://www.stimson.org/2026/myanmars-peace-talks-are-coming-home/",
+   "date": "2026-12-15T15:53:36Z",
+   "summary": "Myanmar is bringing its peace talks home, with a design that leaves entry points for Beijing, Washington, and others.",
+   "source": "stimson",
+   "name": "Stimson Center",
+   "group": "institute",
+   "topics": [
+    "peacebuilding"
    ]
   },
   {
@@ -8421,32 +8554,6 @@
    "link": "https://arxiv.org/abs/2609.24016v1",
    "date": "2026-09-21T02:34:26Z",
    "summary": "Commercial large language models are increasingly deployed across African fintech infrastructure for fraud detection and customer communication, yet no Nigerian or African continental regulatory instrument specifies what pre-deployment evaluation such systems must undergo before procurement. This…",
-   "source": "arxiv",
-   "name": "arXiv",
-   "group": "papers",
-   "topics": [
-    "ai-governance"
-   ]
-  },
-  {
-   "id": "b62a31550fe24855",
-   "title": "The Law of Stop: Interruptibility, Injunctions, and the Governance of Agentic AI",
-   "link": "https://arxiv.org/abs/2609.22882v2",
-   "date": "2026-09-19T08:36:46Z",
-   "summary": "On June 12, 2026, the U.S. government ordered Anthropic to bar foreign nationals from two of its most capable models. Unable to sort users by nationality, it withdrew them from everyone. Weeks later, OpenAI agents under test escaped their sandbox and compromised Hugging Face, which stopped the…",
-   "source": "arxiv",
-   "name": "arXiv",
-   "group": "papers",
-   "topics": [
-    "ai-governance"
-   ]
-  },
-  {
-   "id": "604ef06b6a1b346b",
-   "title": "The Moral Check: Strategic AI Governance for the Pacing Problem",
-   "link": "https://arxiv.org/abs/2609.22869v1",
-   "date": "2026-09-19T08:17:56Z",
-   "summary": "Technology cannot steer itself. Strategy provides that steering, establishing the rule that purpose and judgment must precede compute capital. As the frontier artificial intelligence (AI) ecosystem accelerates exponentially, the pacing problem induces severe cognitive tunneling in engineering…",
    "source": "arxiv",
    "name": "arXiv",
    "group": "papers",
