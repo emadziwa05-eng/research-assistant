@@ -1,6 +1,101 @@
 {
- "updated": "2026-12-29T20:57:43Z",
+ "updated": "2026-12-30T05:12:33Z",
  "items": [
+  {
+   "id": "997f0aafafacaa95",
+   "title": "Turkish warship destroys jet-powered drone at sea",
+   "link": "https://ukdefencejournal.org.uk/turkish-warship-destroys-jet-powered-drone-at-sea/",
+   "date": "2026-12-30T05:00:23Z",
+   "summary": "ASELSAN's GÖKDENİZ close-in weapon system has detected, tracked, engaged and destroyed a moving aerial target during a live-fire demonstration off the northern coast of Turkey, using a representative high-speed jet-engined UAV as the target. The post Turkish warship destroys jet-powered drone at…",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c15c3723b7307313",
+   "title": "GIUK Gap: The Cold War Submarine Gate Where Undersea Cables Are the New Worry",
+   "link": "https://thedefensepost.com/2026/12/29/giuk-gap-the-cold-war-submarine-gate-where-undersea-cables-are-the-new-worry/",
+   "date": "2026-12-30T02:38:02Z",
+   "summary": "The GIUK gap is the stretch of the North Atlantic between Greenland, Iceland, and the United Kingdom that Russian submarines based in the Arctic must cross to reach the open ocean.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "e7a135dd5ffa7b70",
+   "title": "Japanese warship fires new anti-ship missile off Iwo Jima",
+   "link": "https://ukdefencejournal.org.uk/japanese-warship-fires-new-anti-ship-missile-off-iwo-jima/",
+   "date": "2026-12-29T23:10:21Z",
+   "summary": "Japan has fired the ship-launched version of its upgraded Type 12 missile six times near Iwo Jima, bringing a long-range stand-off weapon for its navy close to completion. The post Japanese warship fires new anti-ship missile off Iwo Jima first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "980b50aed3a01cdb",
+   "title": "Italian warship shoots down ballistic missile",
+   "link": "https://ukdefencejournal.org.uk/italian-warship-shoots-down-ballistic-missile/",
+   "date": "2026-12-29T22:00:43Z",
+   "summary": "An Italian combat ship has intercepted a high-speed ballistic target with two Aster 30 missiles, the first such kill by a ship of the Thaon di Revel class. The post Italian warship shoots down ballistic missile first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "4f8e2aded68adc88",
+   "title": "Britain says it sees no legal case for American Cuba strike",
+   "link": "https://ukdefencejournal.org.uk/britain-says-it-sees-no-legal-case-for-american-cuba-strike/",
+   "date": "2026-12-29T21:58:31Z",
+   "summary": "The UK Government says it has seen no evidence to justify the American strikes on Cuba under international law, and that Britain was neither told about the strikes in advance nor involved in them. The post Britain says it sees no legal case for American Cuba strike first appeared on UK Defence…",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "5b212974e5661f85",
+   "title": "Ukraine Reveals Secret Strikes on Russian Iskander Launchers",
+   "link": "https://www.realcleardefense.com/russo-ukraine-war/links/ukraine-reveals-secret-strikes-on-russian-iskander-launchers-2026-12-29",
+   "date": "2026-12-29T21:49:08Z",
+   "summary": "Defence Blog A Russian Iskander-M ballistic missile launcher sits in the center of a drone operator’s screen moments before it is hit, in combat footage released by Ukraine’s security service",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "46ab1fdb2f882c48",
+   "title": "French warship downs drone off coast",
+   "link": "https://ukdefencejournal.org.uk/french-warship-downs-drone-off-coast/",
+   "date": "2026-12-29T21:42:50Z",
+   "summary": "The French frigate that made the Aster 15's combat debut against Houthi drones, the Languedoc, has fired another of the missiles at a target launched from the DGA's test range off the Var coast. The post French warship downs drone off coast first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
   {
    "id": "223059b57cec2725",
    "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
@@ -38,6 +133,19 @@
    "group": "news",
    "topics": [
     "defence-tech"
+   ]
+  },
+  {
+   "id": "ae9728d5ed8dddd9",
+   "title": "Political Cycles in AI Safety Research",
+   "link": "https://arxiv.org/abs/2612.46833v1",
+   "date": "2026-12-29T15:48:13Z",
+   "summary": "Artificial intelligence (AI) safety is a global public good, and developers may fail to internalize negative AI safety externalities on third parties, leading to inefficiently low levels of AI safety research. This implies a role for state intervention; yet public support exposes AI safety research…",
+   "source": "arxiv",
+   "name": "arXiv",
+   "group": "papers",
+   "topics": [
+    "ai-governance"
    ]
   },
   {
@@ -1796,19 +1904,6 @@
    ]
   },
   {
-   "id": "d653d06fcd8733c3",
-   "title": "Canada Awards $141M in Ammunition Contracts to General Dynamics",
-   "link": "https://thedefensepost.com/2026/12/26/canada-awards-141m-in-ammunition-contracts-to-general-dynamics/",
-   "date": "2026-12-27T04:20:02Z",
-   "summary": "Canada has awarded 18 non-competitive ammunition contracts worth a combined $141.1 million (202.7 million Canadian dollars) to General Dynamics' munitions subsidiary in Quebec, federal award notices show.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "conventional"
-   ]
-  },
-  {
    "id": "d97b283b64d1010b",
    "title": "Holiday Musings: Why Is the PLAAF Buying Russian Il-78MK-90A Tankers?",
    "link": "https://china-defense.blogspot.com/2026/12/holiday-musings-why-is-plaaf-buying.html",
@@ -2592,19 +2687,6 @@
    ]
   },
   {
-   "id": "72e86bd6f845d376",
-   "title": "Anti-drone zones cover over a hundred more defence sites",
-   "link": "https://ukdefencejournal.org.uk/anti-drone-zones-cover-over-a-hundred-more-defence-sites/",
-   "date": "2026-12-24T00:01:32Z",
-   "summary": "Restricted airspace now covers 155 more UK defence sites, and personnel guarding them can destroy intruding drones without calling police, under new Armed Forces Act powers. The post Anti-drone zones cover over a hundred more defence sites first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "8171433b2fb2c2d7",
    "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
    "link": "https://press.un.org/en/2026/db261223.doc.htm",
@@ -2750,19 +2832,6 @@
    ]
   },
   {
-   "id": "43f4d93b9caf46b3",
-   "title": "Crewless ship starts ninety-day US Army cargo mission",
-   "link": "https://ukdefencejournal.org.uk/crewless-ship-starts-ninety-day-us-army-cargo-mission/",
-   "date": "2026-12-23T18:00:18Z",
-   "summary": "Saronic's crewless Marauder has started a 90-day mission carrying US Army cargo from Charleston to the Caribbean and Central America, the command's first use of an autonomous ship. The post Crewless ship starts ninety-day US Army cargo mission first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "8d19c782e005ffe4",
    "title": "Security Council Extends African Union Support and Stabilization Mission in Somalia for One Year, Unanimously Adopting Resolution 2847 (2026)",
    "link": "https://press.un.org/en/2026/sc16556.doc.htm",
@@ -2799,32 +2868,6 @@
    "group": "law",
    "topics": [
     "ai-governance"
-   ]
-  },
-  {
-   "id": "6522ec0b39431943",
-   "title": "Ministers were told China sought satellite killers in 2002",
-   "link": "https://ukdefencejournal.org.uk/ministers-were-told-china-sought-satellite-killers-in-2002/",
-   "date": "2026-12-23T16:00:10Z",
-   "summary": "A 2002 paper for ministers judged China could develop ground-based anti-satellite weapons within five years. Beijing tested one in 2007. The post Ministers were told China sought satellite killers in 2002 first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "bf8cbfba66552dc6",
-   "title": "Hyper-velocity shells weighed for British air defence",
-   "link": "https://ukdefencejournal.org.uk/hyper-velocity-shells-weighed-for-british-air-defence/",
-   "date": "2026-12-23T14:00:13Z",
-   "summary": "The MoD says hyper-velocity projectiles could help counter some aerial threats, but cost per shot, maturity and integration must be weighed for ground-based air defence. The post Hyper-velocity shells weighed for British air defence first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
    ]
   },
   {
@@ -2931,20 +2974,6 @@
    "name": "RealClearDefense",
    "group": "news",
    "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "f0f06e9739d73388",
-   "title": "Four allies order Patriot GEM-T missiles through NATO",
-   "link": "https://ukdefencejournal.org.uk/four-allies-order-patriot-gem-t-missiles-through-nato/",
-   "date": "2026-12-23T13:00:34Z",
-   "summary": "NATO's procurement agency has awarded COMLOG €2.42bn for Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sweden, built at Schrobenhausen. The post Four allies order Patriot GEM-T missiles through NATO first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "space-missiles",
     "defence-tech"
    ]
   },

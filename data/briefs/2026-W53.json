@@ -2,15 +2,15 @@
  "id": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2026-12-29T20:57:43Z",
- "total": 99,
- "sources": 10,
+ "updated": "2026-12-30T05:12:33Z",
+ "total": 107,
+ "sources": 11,
  "topics": {
+  "defence-tech": 78,
+  "space-missiles": 41,
+  "law": 5,
   "nuclear": 3,
-  "ai-governance": 4,
-  "defence-tech": 72,
-  "space-missiles": 37,
-  "law": 4,
+  "ai-governance": 5,
   "transfers": 2,
   "dual-use": 2,
   "conventional": 1,
@@ -31,6 +31,20 @@
    "topics": [
     "ai-governance",
     "dual-use"
+   ]
+  },
+  {
+   "id": "5b212974e5661f85",
+   "title": "Ukraine Reveals Secret Strikes on Russian Iskander Launchers",
+   "link": "https://www.realcleardefense.com/russo-ukraine-war/links/ukraine-reveals-secret-strikes-on-russian-iskander-launchers-2026-12-29",
+   "date": "2026-12-29T21:49:08Z",
+   "summary": "Defence Blog A Russian Iskander-M ballistic missile launcher sits in the center of a drone operator’s screen moments before it is hit, in combat footage released by Ukraine’s security service",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
    ]
   },
   {
@@ -84,23 +98,24 @@
    "topics": [
     "law"
    ]
-  },
-  {
-   "id": "2bdc57ad0aa7695f",
-   "title": "US military attack on Cuba violates international law says UN chief",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169081",
-   "date": "2026-12-28T12:00:00Z",
-   "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
-   "source": "un-news",
-   "name": "UN News: Peace and Security",
-   "group": "un",
-   "topics": [
-    "law"
-   ]
   }
  ],
  "sections": {
-  "un": [],
+  "un": [
+   {
+    "id": "2bdc57ad0aa7695f",
+    "title": "US military attack on Cuba violates international law says UN chief",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+    "date": "2026-12-28T12:00:00Z",
+    "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
+    "source": "un-news",
+    "name": "UN News: Peace and Security",
+    "group": "un",
+    "topics": [
+     "law"
+    ]
+   }
+  ],
   "institute": [],
   "law": [
    {
@@ -130,7 +145,21 @@
     ]
    }
   ],
-  "papers": [],
+  "papers": [
+   {
+    "id": "ae9728d5ed8dddd9",
+    "title": "Political Cycles in AI Safety Research",
+    "link": "https://arxiv.org/abs/2612.46833v1",
+    "date": "2026-12-29T15:48:13Z",
+    "summary": "Artificial intelligence (AI) safety is a global public good, and developers may fail to internalize negative AI safety externalities on third parties, leading to inefficiently low levels of AI safety research. This implies a role for state intervention; yet public support exposes AI safety research…",
+    "source": "arxiv",
+    "name": "arXiv",
+    "group": "papers",
+    "topics": [
+     "ai-governance"
+    ]
+   }
+  ],
   "news": [
    {
     "id": "d7797bf00aed0de7",
@@ -146,6 +175,20 @@
     ]
    },
    {
+    "id": "c8df997cbdb32bac",
+    "title": "Ukraine reveals secret strikes on Russian Iskander launchers",
+    "link": "https://defence-blog.com/ukraine-reveals-secret-strikes-on-russian-iskander-launchers/",
+    "date": "2026-12-28T17:46:28Z",
+    "summary": "A Russian Iskander-M ballistic missile launcher sits in the center of a drone operator’s screen moments before it is hit, in combat footage released by Ukraine’s security service to celebrate the 35th anniversary of its counterintelligence department. The video from the Security Service of Ukraine…",
+    "source": "defenceblog",
+    "name": "Defence Blog",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
     "id": "cdf276651578bbb2",
     "title": "CH-NFIRE: Space-Based Interceptor Testing and the Arms Race in Orbit",
     "link": "https://www.realcleardefense.com/china/links/ch-nfire-space-based-interceptor-testing-and-the-arms-race-in-orbit-2026-12-29",
@@ -157,6 +200,61 @@
     "topics": [
      "space-missiles",
      "disarmament",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "e7a135dd5ffa7b70",
+    "title": "Japanese warship fires new anti-ship missile off Iwo Jima",
+    "link": "https://ukdefencejournal.org.uk/japanese-warship-fires-new-anti-ship-missile-off-iwo-jima/",
+    "date": "2026-12-29T23:10:21Z",
+    "summary": "Japan has fired the ship-launched version of its upgraded Type 12 missile six times near Iwo Jima, bringing a long-range stand-off weapon for its navy close to completion. The post Japanese warship fires new anti-ship missile off Iwo Jima first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "980b50aed3a01cdb",
+    "title": "Italian warship shoots down ballistic missile",
+    "link": "https://ukdefencejournal.org.uk/italian-warship-shoots-down-ballistic-missile/",
+    "date": "2026-12-29T22:00:43Z",
+    "summary": "An Italian combat ship has intercepted a high-speed ballistic target with two Aster 30 missiles, the first such kill by a ship of the Thaon di Revel class. The post Italian warship shoots down ballistic missile first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "4f8e2aded68adc88",
+    "title": "Britain says it sees no legal case for American Cuba strike",
+    "link": "https://ukdefencejournal.org.uk/britain-says-it-sees-no-legal-case-for-american-cuba-strike/",
+    "date": "2026-12-29T21:58:31Z",
+    "summary": "The UK Government says it has seen no evidence to justify the American strikes on Cuba under international law, and that Britain was neither told about the strikes in advance nor involved in them. The post Britain says it sees no legal case for American Cuba strike first appeared on UK Defence…",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "law"
+    ]
+   },
+   {
+    "id": "46ab1fdb2f882c48",
+    "title": "French warship downs drone off coast",
+    "link": "https://ukdefencejournal.org.uk/french-warship-downs-drone-off-coast/",
+    "date": "2026-12-29T21:42:50Z",
+    "summary": "The French frigate that made the Aster 15's combat debut against Houthi drones, the Languedoc, has fired another of the missiles at a target launched from the DGA's test range off the Var coast. The post French warship downs drone off coast first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "space-missiles",
      "defence-tech"
     ]
    },
@@ -226,74 +324,6 @@
     "group": "news",
     "topics": [
      "space-missiles"
-    ]
-   },
-   {
-    "id": "8e39ea1298029cc1",
-    "title": "South Korea Retires Last of Its First Homebuilt Ulsan-Class Frigates",
-    "link": "https://thedefensepost.com/2026/12/29/south-korea-ulsan-frigates/",
-    "date": "2026-12-29T12:53:07Z",
-    "summary": "South Korea has retired the last two of its first generation of domestically built frigates, completing the navy's switch to newer guided-missile frigates for its regional fleets.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "ae73045ed21ddc42",
-    "title": "Zelensky Says Large NASAMS Interceptor Package for Ukraine Held Up",
-    "link": "https://thedefensepost.com/2026/12/29/zelensky-nasams-interceptor-package/",
-    "date": "2026-12-29T12:52:06Z",
-    "summary": "Ukraine's president has said a large promised package of interceptor missiles for its NASAMS air defense systems has still not arrived, as Kyiv braces for a Russian strike with about 70 missiles.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "1bf764305d0811a7",
-    "title": "Turkish Ballistic Missile That Hunts Moving Targets Enters Service",
-    "link": "https://thedefensepost.com/2026/12/29/turkey-tayfun-block-3/",
-    "date": "2026-12-29T12:51:59Z",
-    "summary": "Turkey’s Tayfun ballistic missile has picked up a new habit, chasing targets that refuse to sit still. Roketsan said on Monday that the missile’s Block 3 version passed its live-fire acceptance tests, while the older Block 2 was fired in a salvo.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles"
-    ]
-   },
-   {
-    "id": "ce5407f403975dc1",
-    "title": "Aeon says its Zeus missile was fired from an uncrewed boat",
-    "link": "https://defence-blog.com/aeon-says-its-zeus-missile-was-fired-from-an-uncrewed-boat/",
-    "date": "2026-12-29T12:00:15Z",
-    "summary": "U.S. missile maker Aeon has fitted counter-drone missiles to an uncrewed boat built by Lyntris, taking the project “from contract to firing in just weeks” under a U.S. Department of War contract, the company said on Monday. Aeon said it had “rapidly integrated Zeus CUAS missile rounds” aboard the…",
-    "source": "defenceblog",
-    "name": "Defence Blog",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "c6a7b9b22d8c0a56",
-    "title": "US Widens Arms Re-Export Exemption for NATO, Japan, South Korea, Other Allies",
-    "link": "https://thedefensepost.com/2026/12/29/us-arms-reexport-exemption/",
-    "date": "2026-12-29T11:53:18Z",
-    "summary": "The United States has widened an arms export exemption that lets foreign-made weapons containing American parts be transferred to NATO, Japan, South Korea, Australia, Israel, and New Zealand without a new US license.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "transfers"
     ]
    }
   ]

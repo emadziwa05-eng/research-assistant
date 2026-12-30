@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T20:57:43Z",
+ "checked": "2026-12-30T05:12:33Z",
  "feeds": [
   {
    "id": "sipri",
@@ -106,7 +106,7 @@
    "home": "https://www.lawfaremedia.org/",
    "ok": true,
    "feed": "https://www.lawfaremedia.org/feeds/articles",
-   "found": 2,
+   "found": 3,
    "relevant": 1
   },
   {
@@ -197,7 +197,7 @@
    "ok": true,
    "feed": "https://www.stimson.org/feed/",
    "found": 12,
-   "relevant": 6
+   "relevant": 5
   },
   {
    "id": "sas",
@@ -254,10 +254,8 @@
    "name": "38 North",
    "group": "news",
    "home": "https://www.38north.org/",
-   "ok": true,
-   "feed": "https://www.38north.org/feed/",
-   "found": 8,
-   "relevant": 2
+   "ok": false,
+   "error": "HTTP 403; home page: HTTP 403"
   },
   {
    "id": "digwatch",
@@ -287,7 +285,7 @@
    "ok": true,
    "feed": "https://thedefensepost.com/feed/",
    "found": 30,
-   "relevant": 12
+   "relevant": 13
   },
   {
    "id": "realcleardefense",
@@ -297,7 +295,7 @@
    "ok": true,
    "feed": "https://www.realcleardefense.com/index.xml",
    "found": 32,
-   "relevant": 12
+   "relevant": 13
   },
   {
    "id": "ukdj",
