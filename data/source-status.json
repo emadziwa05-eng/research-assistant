@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T05:12:33Z",
+ "checked": "2026-12-30T13:15:30Z",
  "feeds": [
   {
    "id": "sipri",
@@ -106,7 +106,7 @@
    "home": "https://www.lawfaremedia.org/",
    "ok": true,
    "feed": "https://www.lawfaremedia.org/feeds/articles",
-   "found": 3,
+   "found": 2,
    "relevant": 1
   },
   {
@@ -197,7 +197,7 @@
    "ok": true,
    "feed": "https://www.stimson.org/feed/",
    "found": 12,
-   "relevant": 5
+   "relevant": 6
   },
   {
    "id": "sas",
@@ -237,7 +237,7 @@
    "ok": true,
    "feed": "https://www.defenseone.com/rss/all/",
    "found": 23,
-   "relevant": 4
+   "relevant": 5
   },
   {
    "id": "breaking",
@@ -254,8 +254,10 @@
    "name": "38 North",
    "group": "news",
    "home": "https://www.38north.org/",
-   "ok": false,
-   "error": "HTTP 403; home page: HTTP 403"
+   "ok": true,
+   "feed": "https://www.38north.org/feed/",
+   "found": 8,
+   "relevant": 2
   },
   {
    "id": "digwatch",
@@ -285,7 +287,7 @@
    "ok": true,
    "feed": "https://thedefensepost.com/feed/",
    "found": 30,
-   "relevant": 13
+   "relevant": 14
   },
   {
    "id": "realcleardefense",
@@ -295,7 +297,7 @@
    "ok": true,
    "feed": "https://www.realcleardefense.com/index.xml",
    "found": 32,
-   "relevant": 13
+   "relevant": 10
   },
   {
    "id": "ukdj",
@@ -305,7 +307,7 @@
    "ok": true,
    "feed": "https://ukdefencejournal.org.uk/feed/",
    "found": 10,
-   "relevant": 9
+   "relevant": 7
   },
   {
    "id": "thinkdefence",
@@ -405,7 +407,7 @@
    "ok": true,
    "feed": "https://www.asser.nl/rss",
    "found": 206,
-   "relevant": 23
+   "relevant": 22
   },
   {
    "id": "genevaacademy",

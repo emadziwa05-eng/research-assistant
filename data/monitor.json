@@ -1,6 +1,351 @@
 {
- "updated": "2026-12-30T05:12:33Z",
+ "updated": "2026-12-30T13:15:30Z",
  "items": [
+  {
+   "id": "16312dd082a1477f",
+   "title": "HII brings AI-powered robot blasting to warship yard",
+   "link": "https://ukdefencejournal.org.uk/hii-brings-ai-powered-robot-blasting-to-warship-yard/",
+   "date": "2026-12-30T13:00:49Z",
+   "summary": "An AI-powered robotic blasting system has passed site acceptance testing at Ingalls Shipbuilding, the first physical AI capability deployed at an HII yard. The post HII brings AI-powered robot blasting to warship yard first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "ai-governance",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "148d52abb7a43d1a",
+   "title": "British drone boat to defeat drones before they reach shore",
+   "link": "https://ukdefencejournal.org.uk/british-drone-boat-to-defeat-drones-before-they-reach-shore/",
+   "date": "2026-12-30T12:37:17Z",
+   "summary": "Plymouth firm ACUA will fit electronic counter-drone equipment to its PIONEER uncrewed surface vessel under a MOD-funded programme, with live trials against drones planned for June 2027. The post British drone boat to defeat drones before they reach shore first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "9040589fe1fb4a84",
+   "title": "Danish warship passes gruelling Royal Navy combat training",
+   "link": "https://ukdefencejournal.org.uk/danish-warship-passes-gruelling-royal-navy-combat-training/",
+   "date": "2026-12-30T12:30:52Z",
+   "summary": "The Danish air defence frigate Peter Willemoes has passed Royal Navy Fleet Operational Standards and Training off Plymouth, clearing the ship and crew for deployments in the coming years. The post Danish warship passes gruelling Royal Navy combat training first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "e03cc1b160ce653c",
+   "title": "The Cuban Missile Non-Crisis",
+   "link": "https://www.realcleardefense.com/western-hemisphere/links/the-cuban-missile-non-crisis-2026-12-30",
+   "date": "2026-12-30T11:45:08Z",
+   "summary": "Juan David Rojas, The American Conservative The administration is pandering to a domestic constituency with specious justifications.",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "b3e78dd8df2adbea",
+   "title": "Putin Admits Russian Missile Strayed Into Finland",
+   "link": "https://www.realcleardefense.com/russia/links/putin-admits-russian-missile-strayed-into-finland-2026-12-30",
+   "date": "2026-12-30T11:44:09Z",
+   "summary": "Craig Langford, UKDJ Russian President Vladimir Putin has acknowledged that the cruise missile intercepted by the Finnish Air Force over North Ostrobothnia on 23 December was Russian",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "749374d1929cb3c3",
+   "title": "A Blueprint to Rebuild American Sea Power",
+   "link": "https://www.realcleardefense.com/us-navy/links/a-blueprint-to-rebuild-american-sea-power-2026-12-30",
+   "date": "2026-12-30T11:43:09Z",
+   "summary": "James G. Foggo, David Ganci, Defense Op. At the end of World War II, America had 55 shipyards that could build complex warships. Today we have seven.",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ba1733cf06796e08",
+   "title": "Royal Navy to buy more than twenty mine-hunting drone boats",
+   "link": "https://ukdefencejournal.org.uk/royal-navy-to-buy-more-than-twenty-mine-hunting-drone-boats/",
+   "date": "2026-12-30T11:30:03Z",
+   "summary": "The MOD plans to buy at least 21 uncrewed surface vessels and 14 towed sonars for mine hunting, with bidders required to prove their boats in the water before award. The post Royal Navy to buy more than twenty mine-hunting drone boats first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "4e36c951066726ef",
+   "title": "Fleet of French warships destroy drones off coast",
+   "link": "https://ukdefencejournal.org.uk/fleet-of-french-warships-destroy-drones-off-coast/",
+   "date": "2026-12-30T11:11:47Z",
+   "summary": "Six French warships, including a Mistral-class amphibious ship for the first time, trained against drone swarms off Toulon in Wildfire 26.2, with a Royal Navy Wildcat taking part. The post Fleet of French warships destroy drones off coast first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "ai-military",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "f895bbb1934b50fb",
+   "title": "Kim Says New North Korean ICBM Units to Go on Combat Duty in January",
+   "link": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat/",
+   "date": "2026-12-30T10:46:45Z",
+   "summary": "North Korea's leader has said two newly organized strategic missile units will put mobile intercontinental ballistic missiles on combat duty from January 2027, expanding the country's nuclear-capable missile force.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "nuclear",
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "cf3c0d048fcebe8e",
+   "title": "U.S. Navy destroyer completes voyage around Africa",
+   "link": "https://ukdefencejournal.org.uk/u-s-navy-destroyer-completes-voyage-around-africa/",
+   "date": "2026-12-30T10:37:31Z",
+   "summary": "The destroyer USS Delbert D. Black has sailed around Africa on deployment, embarking partner officers and exercising with navies from the Mozambique Channel to the Gulf of Guinea. The post U.S. Navy destroyer completes voyage around Africa first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "595c4011197455cc",
+   "title": "Interceptor Drones Among Top Orders on Ukraine’s Brave1 Market",
+   "link": "https://thedefensepost.com/2026/12/30/ukraine-brave1-interceptor-drone-orders/",
+   "date": "2026-12-30T10:32:10Z",
+   "summary": "Interceptor drones are among the most sought-after weapons on Ukraine’s military procurement platform Brave1.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "17dd8da41f0ba941",
+   "title": "Poland Buys $21 Million in Passive Radars From XY-Sensing",
+   "link": "https://thedefensepost.com/2026/12/30/poland-xy-sensing-passive-radars/",
+   "date": "2026-12-30T10:31:04Z",
+   "summary": "Poland has ordered passive location radars from domestic firm XY-Sensing, adding sensors that can track low-flying aircraft without emitting signals that give away their position.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "b5f9982342e4dcc0",
+   "title": "Russia Says It Received Fourth Su-35S Batch of 2026, Down From Seven in 2025",
+   "link": "https://thedefensepost.com/2026/12/30/russia-su-35s-fighter-batch/",
+   "date": "2026-12-30T10:30:51Z",
+   "summary": "Russia says it has received a fourth batch of Su-35S fighter jets this year, as publicly announced deliveries of the type dropped from seven batches in 2025.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d3354351312f333e",
+   "title": "Raytheon Wins $137M to Keep US Navy F/A-18 Radar Warning Receivers Flying",
+   "link": "https://thedefensepost.com/2026/12/30/raytheon-f-18-radar-warning-receiver/",
+   "date": "2026-12-30T10:29:52Z",
+   "summary": "Raytheon has won a contract worth up to $137.4 million to keep the radar warning receivers on US Navy F/A-18 fighters working through 2031.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "68eeee87d53e6771",
+   "title": "Pentagon Says China’s Nuclear Warhead Stockpile Still ‘in the 600s’",
+   "link": "https://thedefensepost.com/2026/12/30/china-nuclear-warhead-stockpile/",
+   "date": "2026-12-30T09:57:32Z",
+   "summary": "The United States has said in its annual report on Chinese military power that China's nuclear warhead stockpile remains in the 600s, with production slowing after years of rapid growth.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "nuclear"
+   ]
+  },
+  {
+   "id": "53fb6bb429157760",
+   "title": "Iran Eyes Higher Military Spending as War Strains Public Finances",
+   "link": "https://thedefensepost.com/2026/12/30/iran-eyes-higher-military-spending/",
+   "date": "2026-12-30T09:57:05Z",
+   "summary": "Iran plans to allocate nearly 13 percent of its public budget to strengthen its military capabilities next year.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "transfers"
+   ]
+  },
+  {
+   "id": "198fbb29f39b4148",
+   "title": "Belgium Clears Purchase of Brimstone Missile Launchers for MQ-9B Drones",
+   "link": "https://thedefensepost.com/2026/12/30/belgium-mq-9b-brimstone/",
+   "date": "2026-12-30T09:56:37Z",
+   "summary": "Belgium has approved the purchase of launchers for Brimstone 3 missiles, a step toward arming MQ-9B SkyGuardian drones it has so far used for surveillance.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "4ab68f340d262af1",
+   "title": "Military Innovations Shaping Ukraine’s War Effort Heading Into 2027",
+   "link": "https://thedefensepost.com/2026/12/30/military-innovations-ukraines-2027/",
+   "date": "2026-12-30T09:51:56Z",
+   "summary": "Ukraine’s defense industry reached several technological milestones this year, expanding the use of unmanned systems.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "a0ef65c55e3ae26c",
+   "title": "Turkey Says Its Russian S-400 Air Defense Systems Have Left the Country",
+   "link": "https://thedefensepost.com/2026/12/30/turkey-s-400-exit/",
+   "date": "2026-12-30T09:46:46Z",
+   "summary": "Turkey has said its Russian-made S-400 air defense systems have left the country, a step Ankara has tied to lifting US sanctions and reopening its path to the F-35 stealth fighter.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "81a9f9c92fbde022",
+   "title": "Launch and funding uncertainty loom over new White House space security strategy",
+   "link": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/",
+   "date": "2026-12-30T09:19:23Z",
+   "summary": "The strategy lays an aggressive U.S. stake in space.",
+   "source": "defenseone",
+   "name": "Defense One",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "80e49fcb859923c8",
+   "title": "General Dynamics delivers its first M1E3 Abrams to U.S. Army",
+   "link": "https://defence-blog.com/general-dynamics-delivers-its-first-m1e3-abrams-to-u-s-army/",
+   "date": "2026-12-30T07:38:43Z",
+   "summary": "The U.S. Army has accepted the first M1E3 Abrams prototype delivered by General Dynamics Land Systems, receiving an early version of its next main battle tank about a year before the full prototype vehicles are due. The Army announced the handover on Tuesday from Detroit and said formal testing is…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ee481b901de48712",
+   "title": "Two Taiwanese F-16s collide and catch fire in Arizona",
+   "link": "https://defence-blog.com/two-taiwanese-f-16s-collide-and-catch-fire-in-arizona/",
+   "date": "2026-12-30T07:35:13Z",
+   "summary": "Two Taiwanese F-16 fighter jets collided and caught fire on the ground in Arizona on Tuesday after one ran into the tail of the other while they were taxiing for a training flight, according to U.S. and Taiwanese officials. The pilots got out safely. Taiwan’s Air Force said the jets, one…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "4e6be9e60b157064",
+   "title": "South Korea Delivers New Frigate to Navy, First-Ever Vessel to Marine Corps",
+   "link": "https://thedefensepost.com/2026/12/30/south-korea-delivers-new-frigate-to-navy-first-ever-vessel-to-marine-corps/",
+   "date": "2026-12-30T06:46:02Z",
+   "summary": "South Korea has delivered a third Ulsan-class Batch-III frigate to its navy and the Marine Corps' first-ever vessel, as it replaces aging warships and bolsters island defenses.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "e4b1783519058dd1",
+   "title": "Romania Commits $60 Million to NATO Program Buying US Arms for Ukraine",
+   "link": "https://thedefensepost.com/2026/12/30/romania-commits-60-million-to-nato-program-buying-us-arms-for-ukraine/",
+   "date": "2026-12-30T06:46:02Z",
+   "summary": "Romania has committed about $60 million to a NATO-coordinated program that buys US weapons for Ukraine, money Kyiv says will go toward American interceptor missiles.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "b7f13487439a263c",
+   "title": "UN Chief Condemns US Strike on Cuba at Emergency Security Council Meeting",
+   "link": "https://thedefensepost.com/2026/12/30/un-chief-condemns-us-strike-on-cuba-at-emergency-security-council-meeting/",
+   "date": "2026-12-30T06:46:02Z",
+   "summary": "The UN secretary-general has condemned the US strike on Cuba as a violation of international law at an emergency Security Council meeting where Washington defended the attack.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "b46ab2d9530008f0",
+   "title": "Russian Strikes Before New Year Truce Leave 223 Miners Underground, Ukraine Says",
+   "link": "https://thedefensepost.com/2026/12/30/russian-strikes-before-new-year-truce-leave-223-miners-underground-ukraine-says/",
+   "date": "2026-12-30T06:46:02Z",
+   "summary": "Russia has struck Kyiv and other Ukrainian cities with ballistic missiles and drones hours before a New Year's ceasefire, blacking out Kryvyi Rih and leaving 223 miners underground, Ukrainian officials said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "peacebuilding",
+    "defence-tech"
+   ]
+  },
   {
    "id": "997f0aafafacaa95",
    "title": "Turkish warship destroys jet-powered drone at sea",
@@ -1573,59 +1918,6 @@
    ]
   },
   {
-   "id": "4d4c9d1f1b21aaae",
-   "title": "Poland Finds Signs Crashed Russian Drone Exploded, Rules Out Cruise Missile",
-   "link": "https://thedefensepost.com/2026/12/27/poland-finds-signs-crashed-russian-drone-exploded-rules-out-cruise-missile/",
-   "date": "2026-12-27T14:32:02Z",
-   "summary": "Polish prosecutors have found signs that a Russian drone exploded when it crashed near the Ukrainian border on Saturday and ruled out that it was a Kh-101 cruise missile.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "e671d996c310646b",
-   "title": "Ukraine Says It Hit Russian Missile Parts Plant Using Only Homegrown Missiles",
-   "link": "https://thedefensepost.com/2026/12/27/ukraine-says-it-hit-russian-missile-parts-plant-using-only-homegrown-missiles/",
-   "date": "2026-12-27T14:32:02Z",
-   "summary": "Ukraine has struck a Russian plant that makes parts for Iskander and Kinzhal missiles using only Ukrainian-made missiles for the first time, the country's president said.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "e36a590814dd9e8f",
-   "title": "French Jaguar Armored Vehicle Climbs to 2,642 Meters and Keeps Its Aim in Alpine Trial",
-   "link": "https://thedefensepost.com/2026/12/27/french-jaguar-armored-vehicle-climbs-to-2642-meters-and-keeps-its-aim-in-alpine-trial/",
-   "date": "2026-12-27T14:31:02Z",
-   "summary": "France’s Jaguar scout vehicle has traded the plains for snow chains and hairpin bends, and its gun still hit where it was pointed.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "754e3380fd13486b",
-   "title": "Brazil Authorizes Shootdown of Hostile Drones Over Presidential Inauguration",
-   "link": "https://thedefensepost.com/2026/12/27/brazil-authorizes-shootdown-of-hostile-drones-over-presidential-inauguration/",
-   "date": "2026-12-27T14:31:02Z",
-   "summary": "Brazil has authorized its air defenses to shoot down hostile drones over the January 5 presidential inauguration in Brasília and widened the list of officers who can give the order.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "a1d2f55063006b74",
    "title": "AI pilot flies Green Wolf radar hunting drones",
    "link": "https://ukdefencejournal.org.uk/ai-pilot-flies-green-wolf-radar-hunting-drones/",
@@ -1647,111 +1939,6 @@
    "summary": "The Ministry of Defence has said the water has been pumped out of HMS Glasgow and an investigation is under way, after the first Type 26 frigate flooded at BAE Systems' Scotstoun yard. The post Probe after new British warship takes on water in shipyard first appeared on UK Defence Journal .",
    "source": "ukdj",
    "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "676d342b76573b37",
-   "title": "NATO Proposes Joint Defense Procurement Treaty to Japan: Report",
-   "link": "https://thedefensepost.com/2026/12/27/nato-proposes-joint-defense-procurement-treaty-to-japan-report/",
-   "date": "2026-12-27T12:09:02Z",
-   "summary": "NATO has approached Japan about negotiating a treaty that would let it join the alliance's joint purchases of defense equipment, Nikkei reported, citing a senior NATO official.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "e4696423a1d344cc",
-   "title": "Iran’s President Says Armed Forces Plan Round-the-Clock Missile, Drone Production",
-   "link": "https://thedefensepost.com/2026/12/27/irans-president-says-armed-forces-plan-round-the-clock-missile-drone-production/",
-   "date": "2026-12-27T12:09:02Z",
-   "summary": "Iran's armed forces have drawn up plans to produce missiles and drones around the clock, President Masoud Pezeshkian said on Sunday, Iran International reported.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "580b5c6ec4ff379a",
-   "title": "Poland to Extend Drone Detection Network Along Entire Eastern Border",
-   "link": "https://thedefensepost.com/2026/12/27/poland-to-extend-drone-detection-network-along-entire-eastern-border/",
-   "date": "2026-12-27T12:09:02Z",
-   "summary": "Poland has signed a contract to extend a drone detection network along nearly 1,200 kilometers (746 miles) of its borders with Russia, Belarus, and Ukraine.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "fa50f7a1258a8bd8",
-   "title": "Ukrainian LITAVR Interceptor Downs Jet-Powered Geran-5 Flying at 420 Km Per Hour",
-   "link": "https://thedefensepost.com/2026/12/27/ukrainian-litavr-interceptor-downs-jet-powered-geran-5-flying-at-420-km-per-hour/",
-   "date": "2026-12-27T12:09:02Z",
-   "summary": "A Ukrainian brigade has shot down a Russian jet-powered Geran-5 attack drone with a LITAVR interceptor that guides itself in the final stage of the chase, the drone’s maker said.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "cac13e021f873c84",
-   "title": "Saudi Arabia Says Houthi Missile Debris Killed 2 Women in Riyadh",
-   "link": "https://thedefensepost.com/2026/12/27/saudi-arabia-says-houthi-missile-debris-killed-2-women-in-riyadh/",
-   "date": "2026-12-27T12:09:02Z",
-   "summary": "Debris from an intercepted Houthi cruise missile has killed two women and injured 24 people in Riyadh, Saudi Arabia's civil defense agency said.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "429d778a3b4531dc",
-   "title": "Hezbollah Confirms Its Military Chief Was Killed in Israeli Strike Near Beirut",
-   "link": "https://thedefensepost.com/2026/12/27/hezbollah-confirms-its-military-chief-was-killed-in-israeli-strike-near-beirut/",
-   "date": "2026-12-27T12:09:02Z",
-   "summary": "Hezbollah has confirmed that its military chief of staff was killed in an Israeli strike near Beirut, after the Israeli military announced his death, in Israel's first strike in the Beirut area since a US-brokered ceasefire took effect in June.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "peacebuilding"
-   ]
-  },
-  {
-   "id": "c628f53550748d28",
-   "title": "Iran’s Foreign Minister Says Nuclear Weapons Ban Remains in Force",
-   "link": "https://thedefensepost.com/2026/12/27/irans-foreign-minister-says-nuclear-weapons-ban-remains-in-force/",
-   "date": "2026-12-27T12:09:02Z",
-   "summary": "Iran's foreign minister has said the country's ban on developing nuclear weapons remains unchanged, less than three weeks after telling a US interviewer that the religious decree behind it no longer existed.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "nuclear"
-   ]
-  },
-  {
-   "id": "b7208a1491950d36",
-   "title": "Neros Ships Bandit Interceptor Drones to Ukraine, US Special Operations, Marines",
-   "link": "https://thedefensepost.com/2026/12/27/neros-ships-bandit-interceptor-drones-to-ukraine-us-special-operations-marines/",
-   "date": "2026-12-27T12:08:02Z",
-   "summary": "US drone maker Neros has started shipping its Bandit interceptor drone to Ukrainian forces, US Special Operations Command, and the US Marine Corps.",
-   "source": "defensepost",
-   "name": "The Defense Post",
    "group": "news",
    "topics": [
     "defence-tech"
@@ -1873,33 +2060,6 @@
    "group": "news",
    "topics": [
     "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "c5727834b2c5f40d",
-   "title": "Finland Sees Signs Russia Misfired Cruise Missile That Entered Its Airspace",
-   "link": "https://thedefensepost.com/2026/12/26/finland-sees-signs-russia-misfired-cruise-missile-that-entered-its-airspace/",
-   "date": "2026-12-27T04:22:02Z",
-   "summary": "Finland's defense minister has said there are signs Russia bungled or misaimed the cruise missile Finnish fighter jets shot down, as police found strong indications it carried explosives.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "81d5aacf6fb91a43",
-   "title": "Japan to Raise Coast Guard Budget by $1.2 Billion by 2031",
-   "link": "https://thedefensepost.com/2026/12/26/japan-to-raise-coast-guard-budget-by-1-2-billion-by-2031/",
-   "date": "2026-12-27T04:22:02Z",
-   "summary": "Japan has adopted a new plan to strengthen its coast guard, raising its budget by about $1.2 billion (200 billion yen) by 2031 and expanding its use of uncrewed ships and aircraft.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
     "defence-tech"
    ]
   },
@@ -2447,34 +2607,6 @@
    ]
   },
   {
-   "id": "5cb85511660817dd",
-   "title": "STARK to open electronic warfare centre in Germany",
-   "link": "https://ukdefencejournal.org.uk/stark-to-open-electronic-warfare-centre-in-germany/",
-   "date": "2026-12-24T13:00:36Z",
-   "summary": "German drone maker STARK has gone public with its electronic warfare work and will open a €14m development centre in Germany with 100 specialists by the end of 2027. The post STARK to open electronic warfare centre in Germany first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "15ab09d94e8a690d",
-   "title": "Poland buys Vector reconnaissance drones used in Ukraine",
-   "link": "https://ukdefencejournal.org.uk/poland-buys-vector-reconnaissance-drones-used-in-ukraine/",
-   "date": "2026-12-24T12:00:24Z",
-   "summary": "Poland has bought Quantum Systems' Vector AI reconnaissance drones after trials, the German firm's first sale into the Polish market, for use including border surveillance. The post Poland buys Vector reconnaissance drones used in Ukraine first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "quantum",
-    "ai-governance",
-    "defence-tech"
-   ]
-  },
-  {
    "id": "52caab5205536eec",
    "title": "Finnish F/A-18s Shoot Down Unidentified Aerial Threat Over Finland",
    "link": "https://www.realcleardefense.com/europe/links/finnish-fa-18s-shoot-down-unidentified-aerial-threat-over-finland-2026-12-24",
@@ -2528,32 +2660,6 @@
    ]
   },
   {
-   "id": "c72d85b7736c133b",
-   "title": "Rocket Lab to launch Lockheed missile defence test",
-   "link": "https://ukdefencejournal.org.uk/rocket-lab-to-launch-lockheed-missile-defence-test/",
-   "date": "2026-12-24T10:00:07Z",
-   "summary": "Rocket Lab will launch a Lockheed Martin exo-atmospheric missile defence demonstration on a HASTE rocket from Wallops Island in February, gathering flight data for future defences. The post Rocket Lab to launch Lockheed missile defence test first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "b100b5cc54e93dbb",
-   "title": "Shield signs Dutch industrial deal on drones",
-   "link": "https://ukdefencejournal.org.uk/shield-signs-dutch-industrial-deal-on-drones/",
-   "date": "2026-12-24T09:00:59Z",
-   "summary": "Shield has signed its first formal industrial participation agreement with the Netherlands, sourcing V-BAT parts locally and starting X-BAT research with Dutch institutes. The post Shield signs Dutch industrial deal on drones first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "85b2a19336416c3c",
    "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
    "link": "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/",
@@ -2577,19 +2683,6 @@
    "group": "papers",
    "topics": [
     "ai-governance"
-   ]
-  },
-  {
-   "id": "9bafe4b24b9dbdb5",
-   "title": "UK won’t say where Lakenheath drones came from",
-   "link": "https://ukdefencejournal.org.uk/uk-wont-say-where-lakenheath-drones-came-from/",
-   "date": "2026-12-24T08:00:32Z",
-   "summary": "The MoD will not say where the drones reportedly seen over RAF Lakenheath came from or why they were not tracked or brought down, citing ongoing investigations. The post UK won’t say where Lakenheath drones came from first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
    ]
   },
   {
@@ -2656,20 +2749,6 @@
    "name": "Defence Blog",
    "group": "news",
    "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "d48a7ef8cf9aa1b0",
-   "title": "Germany orders missile warning satellites from Airbus",
-   "link": "https://ukdefencejournal.org.uk/germany-orders-missile-warning-satellites-from-airbus/",
-   "date": "2026-12-24T07:00:22Z",
-   "summary": "Germany has awarded Airbus Defence and Space a contract for two geostationary infrared early-warning satellites to detect ballistic missile launches, giving Europe its first sovereign space-based missile detection capability. The post Germany orders missile warning satellites from Airbus first…",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "space-missiles",
     "defence-tech"
    ]
   },
@@ -3430,20 +3509,6 @@
    "group": "institute",
    "topics": [
     "conventional"
-   ]
-  },
-  {
-   "id": "a243805a0421009e",
-   "title": "Saildrone and six other firms to collect ocean data for NOAA",
-   "link": "https://defence-blog.com/saildrone-and-six-other-firms-to-collect-ocean-data-for-noaa/",
-   "date": "2026-12-21T20:27:40Z",
-   "summary": "The National Oceanic and Atmospheric Administration has picked seven companies, among them Saildrone, XOCEAN and Jaia Robotics, to provide uncrewed maritime systems and the data they collect under a new support services contract run by its Uncrewed Systems Operations Center, according to award…",
-   "source": "defenceblog",
-   "name": "Defence Blog",
-   "group": "news",
-   "topics": [
-    "sti",
-    "defence-tech"
    ]
   },
   {

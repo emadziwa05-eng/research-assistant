@@ -2,16 +2,18 @@
  "id": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2026-12-30T05:12:33Z",
- "total": 107,
+ "updated": "2026-12-30T13:15:30Z",
+ "total": 133,
  "sources": 11,
  "topics": {
-  "defence-tech": 78,
-  "space-missiles": 41,
-  "law": 5,
-  "nuclear": 3,
-  "ai-governance": 5,
-  "transfers": 2,
+  "ai-governance": 6,
+  "defence-tech": 97,
+  "space-missiles": 48,
+  "ai-military": 1,
+  "nuclear": 5,
+  "transfers": 3,
+  "law": 6,
+  "peacebuilding": 1,
   "dual-use": 2,
   "conventional": 1,
   "sti": 3,
@@ -19,6 +21,46 @@
   "cyber": 1
  },
  "leading": [
+  {
+   "id": "b3e78dd8df2adbea",
+   "title": "Putin Admits Russian Missile Strayed Into Finland",
+   "link": "https://www.realcleardefense.com/russia/links/putin-admits-russian-missile-strayed-into-finland-2026-12-30",
+   "date": "2026-12-30T11:44:09Z",
+   "summary": "Craig Langford, UKDJ Russian President Vladimir Putin has acknowledged that the cruise missile intercepted by the Finnish Air Force over North Ostrobothnia on 23 December was Russian",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "4e36c951066726ef",
+   "title": "Fleet of French warships destroy drones off coast",
+   "link": "https://ukdefencejournal.org.uk/fleet-of-french-warships-destroy-drones-off-coast/",
+   "date": "2026-12-30T11:11:47Z",
+   "summary": "Six French warships, including a Mistral-class amphibious ship for the first time, trained against drone swarms off Toulon in Wildfire 26.2, with a Royal Navy Wildcat taking part. The post Fleet of French warships destroy drones off coast first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "ai-military",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "76d4b89b98b73eb3",
+   "title": "Security Council LIVE: US attack on Cuba",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+   "date": "2026-12-29T12:00:00Z",
+   "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "topics": [
+    "space-missiles"
+   ]
+  },
   {
    "id": "3595768a69f4815f",
    "title": "Lawfare Daily: Ryan Fedasiuk on AI, China, and Export Controls",
@@ -59,45 +101,6 @@
    "topics": [
     "law"
    ]
-  },
-  {
-   "id": "77923393d18a8bf4",
-   "title": "Putin Admits Missile Downed Over Finland Was Russian, Blames Malfunction",
-   "link": "https://thedefensepost.com/2026/12/29/putin-missile-finland-malfunction/",
-   "date": "2026-12-29T12:04:16Z",
-   "summary": "Russia's president has acknowledged that the cruise missile Finland shot down last week was Russian and entered Finnish airspace because of a technical malfunction, Finland's presidential office said.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "76d4b89b98b73eb3",
-   "title": "Security Council LIVE: US attack on Cuba",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169085",
-   "date": "2026-12-29T12:00:00Z",
-   "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
-   "source": "un-news",
-   "name": "UN News: Peace and Security",
-   "group": "un",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "7e1053347f9293d7",
-   "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
-   "link": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
-   "date": "2026-12-28T18:38:07Z",
-   "summary": "Expert Q&A on why U.S. strikes against Cuba violate international law and the law governing what comes next.",
-   "source": "justsecurity",
-   "name": "Just Security",
-   "group": "law",
-   "topics": [
-    "law"
-   ]
   }
  ],
  "sections": {
@@ -118,6 +121,19 @@
   ],
   "institute": [],
   "law": [
+   {
+    "id": "7e1053347f9293d7",
+    "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
+    "link": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
+    "date": "2026-12-28T18:38:07Z",
+    "summary": "Expert Q&A on why U.S. strikes against Cuba violate international law and the law governing what comes next.",
+    "source": "justsecurity",
+    "name": "Just Security",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
    {
     "id": "463dc6b982e67db6",
     "title": "Statement of ASIL President Oona A. Hathaway Regarding the Use of Force Against Cuba",
@@ -162,6 +178,19 @@
   ],
   "news": [
    {
+    "id": "77923393d18a8bf4",
+    "title": "Putin Admits Missile Downed Over Finland Was Russian, Blames Malfunction",
+    "link": "https://thedefensepost.com/2026/12/29/putin-missile-finland-malfunction/",
+    "date": "2026-12-29T12:04:16Z",
+    "summary": "Russia's president has acknowledged that the cruise missile Finland shot down last week was Russian and entered Finnish airspace because of a technical malfunction, Finland's presidential office said.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
     "id": "d7797bf00aed0de7",
     "title": "Putin admits Russian missile strayed into Finland",
     "link": "https://ukdefencejournal.org.uk/putin-admits-russian-missile-strayed-into-finland/",
@@ -175,6 +204,19 @@
     ]
    },
    {
+    "id": "b7f13487439a263c",
+    "title": "UN Chief Condemns US Strike on Cuba at Emergency Security Council Meeting",
+    "link": "https://thedefensepost.com/2026/12/30/un-chief-condemns-us-strike-on-cuba-at-emergency-security-council-meeting/",
+    "date": "2026-12-30T06:46:02Z",
+    "summary": "The UN secretary-general has condemned the US strike on Cuba as a violation of international law at an emergency Security Council meeting where Washington defended the attack.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "law"
+    ]
+   },
+   {
     "id": "c8df997cbdb32bac",
     "title": "Ukraine reveals secret strikes on Russian Iskander launchers",
     "link": "https://defence-blog.com/ukraine-reveals-secret-strikes-on-russian-iskander-launchers/",
@@ -185,6 +227,35 @@
     "group": "news",
     "topics": [
      "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "f895bbb1934b50fb",
+    "title": "Kim Says New North Korean ICBM Units to Go on Combat Duty in January",
+    "link": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat/",
+    "date": "2026-12-30T10:46:45Z",
+    "summary": "North Korea's leader has said two newly organized strategic missile units will put mobile intercontinental ballistic missiles on combat duty from January 2027, expanding the country's nuclear-capable missile force.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "nuclear",
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "b46ab2d9530008f0",
+    "title": "Russian Strikes Before New Year Truce Leave 223 Miners Underground, Ukraine Says",
+    "link": "https://thedefensepost.com/2026/12/30/russian-strikes-before-new-year-truce-leave-223-miners-underground-ukraine-says/",
+    "date": "2026-12-30T06:46:02Z",
+    "summary": "Russia has struck Kyiv and other Ukrainian cities with ballistic missiles and drones hours before a New Year's ceasefire, blacking out Kryvyi Rih and leaving 223 miners underground, Ukrainian officials said.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "peacebuilding",
      "defence-tech"
     ]
    },
@@ -204,79 +275,50 @@
     ]
    },
    {
-    "id": "e7a135dd5ffa7b70",
-    "title": "Japanese warship fires new anti-ship missile off Iwo Jima",
-    "link": "https://ukdefencejournal.org.uk/japanese-warship-fires-new-anti-ship-missile-off-iwo-jima/",
-    "date": "2026-12-29T23:10:21Z",
-    "summary": "Japan has fired the ship-launched version of its upgraded Type 12 missile six times near Iwo Jima, bringing a long-range stand-off weapon for its navy close to completion. The post Japanese warship fires new anti-ship missile off Iwo Jima first appeared on UK Defence Journal .",
-    "source": "ukdj",
-    "name": "UK Defence Journal",
+    "id": "e03cc1b160ce653c",
+    "title": "The Cuban Missile Non-Crisis",
+    "link": "https://www.realcleardefense.com/western-hemisphere/links/the-cuban-missile-non-crisis-2026-12-30",
+    "date": "2026-12-30T11:45:08Z",
+    "summary": "Juan David Rojas, The American Conservative The administration is pandering to a domestic constituency with specious justifications.",
+    "source": "realcleardefense",
+    "name": "RealClearDefense",
     "group": "news",
     "topics": [
-     "space-missiles",
-     "defence-tech"
+     "space-missiles"
     ]
    },
    {
-    "id": "980b50aed3a01cdb",
-    "title": "Italian warship shoots down ballistic missile",
-    "link": "https://ukdefencejournal.org.uk/italian-warship-shoots-down-ballistic-missile/",
-    "date": "2026-12-29T22:00:43Z",
-    "summary": "An Italian combat ship has intercepted a high-speed ballistic target with two Aster 30 missiles, the first such kill by a ship of the Thaon di Revel class. The post Italian warship shoots down ballistic missile first appeared on UK Defence Journal .",
-    "source": "ukdj",
-    "name": "UK Defence Journal",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "4f8e2aded68adc88",
-    "title": "Britain says it sees no legal case for American Cuba strike",
-    "link": "https://ukdefencejournal.org.uk/britain-says-it-sees-no-legal-case-for-american-cuba-strike/",
-    "date": "2026-12-29T21:58:31Z",
-    "summary": "The UK Government says it has seen no evidence to justify the American strikes on Cuba under international law, and that Britain was neither told about the strikes in advance nor involved in them. The post Britain says it sees no legal case for American Cuba strike first appeared on UK Defence…",
-    "source": "ukdj",
-    "name": "UK Defence Journal",
-    "group": "news",
-    "topics": [
-     "law"
-    ]
-   },
-   {
-    "id": "46ab1fdb2f882c48",
-    "title": "French warship downs drone off coast",
-    "link": "https://ukdefencejournal.org.uk/french-warship-downs-drone-off-coast/",
-    "date": "2026-12-29T21:42:50Z",
-    "summary": "The French frigate that made the Aster 15's combat debut against Houthi drones, the Languedoc, has fired another of the missiles at a target launched from the DGA's test range off the Var coast. The post French warship downs drone off coast first appeared on UK Defence Journal .",
-    "source": "ukdj",
-    "name": "UK Defence Journal",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "223059b57cec2725",
-    "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
-    "link": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
-    "date": "2026-12-29T18:30:15Z",
-    "summary": "In early 2026, Johannes Kibsgaard wrote “Is it Time for a Nordic Nuke?” in which he argued the Nordic countries should consider building a shared, NATO-integrated nuclear deterrent. A year later, we asked Johannes to revisit his argument.Image: Nano BananaA year after your original article was…",
-    "source": "wotr",
-    "name": "War on the Rocks",
+    "id": "68eeee87d53e6771",
+    "title": "Pentagon Says China’s Nuclear Warhead Stockpile Still ‘in the 600s’",
+    "link": "https://thedefensepost.com/2026/12/30/china-nuclear-warhead-stockpile/",
+    "date": "2026-12-30T09:57:32Z",
+    "summary": "The United States has said in its annual report on Chinese military power that China's nuclear warhead stockpile remains in the 600s, with production slowing after years of rapid growth.",
+    "source": "defensepost",
+    "name": "The Defense Post",
     "group": "news",
     "topics": [
      "nuclear"
     ]
    },
    {
-    "id": "1518d330a4bbba86",
-    "title": "Poland’s Tusk Warns Russia Trying to Divide NATO Over Drone, Missile Incursions",
-    "link": "https://thedefensepost.com/2026/12/29/poland-russia-divide-nato/",
-    "date": "2026-12-29T14:13:44Z",
-    "summary": "Poland has warned Russia is trying to split NATO by treating allies differently, after Moscow acknowledged that a missile that entered Finland was Russian but denied a drone that crashed in Poland was.",
+    "id": "53fb6bb429157760",
+    "title": "Iran Eyes Higher Military Spending as War Strains Public Finances",
+    "link": "https://thedefensepost.com/2026/12/30/iran-eyes-higher-military-spending/",
+    "date": "2026-12-30T09:57:05Z",
+    "summary": "Iran plans to allocate nearly 13 percent of its public budget to strengthen its military capabilities next year.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "transfers"
+    ]
+   },
+   {
+    "id": "198fbb29f39b4148",
+    "title": "Belgium Clears Purchase of Brimstone Missile Launchers for MQ-9B Drones",
+    "link": "https://thedefensepost.com/2026/12/30/belgium-mq-9b-brimstone/",
+    "date": "2026-12-30T09:56:37Z",
+    "summary": "Belgium has approved the purchase of launchers for Brimstone 3 missiles, a step toward arming MQ-9B SkyGuardian drones it has so far used for surveillance.",
     "source": "defensepost",
     "name": "The Defense Post",
     "group": "news",
@@ -286,41 +328,13 @@
     ]
    },
    {
-    "id": "8a94aade26927123",
-    "title": "American warship downs twelve drones and four missiles",
-    "link": "https://ukdefencejournal.org.uk/american-warship-downs-twelve-drones-and-four-missiles/",
-    "date": "2026-12-29T13:25:23Z",
-    "summary": "USS Spruance has returned to San Diego after a year-long deployment in which it shot down 12 drones and four anti-ship cruise missiles and fired dozens of Tomahawks at Iran. The post American warship downs twelve drones and four missiles first appeared on UK Defence Journal .",
-    "source": "ukdj",
-    "name": "UK Defence Journal",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "ed79a9618c2697ea",
-    "title": "British warship fires off new missile for first time",
-    "link": "https://ukdefencejournal.org.uk/british-warship-fires-off-new-missile-for-first-time/",
-    "date": "2026-12-29T13:05:08Z",
-    "summary": "HMS St Albans has come home to Devonport after a year tracking Russian submarines, during which the Type 23 fired a Sea Ceptor missile for the first time in the ship's history. The post British warship fires off new missile for first time first appeared on UK Defence Journal .",
-    "source": "ukdj",
-    "name": "UK Defence Journal",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "025cff9a8402ae16",
-    "title": "Space Command wargames commercial role in missile defence",
-    "link": "https://ukdefencejournal.org.uk/space-command-wargames-commercial-role-in-missile-defence/",
-    "date": "2026-12-29T13:00:35Z",
-    "summary": "U.S. Space Command has completed its 2026 series of commercial integration wargames, with the final exercise focused on space support to missile defence. The post Space Command wargames commercial role in missile defence first appeared on UK Defence Journal .",
-    "source": "ukdj",
-    "name": "UK Defence Journal",
+    "id": "81a9f9c92fbde022",
+    "title": "Launch and funding uncertainty loom over new White House space security strategy",
+    "link": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/",
+    "date": "2026-12-30T09:19:23Z",
+    "summary": "The strategy lays an aggressive U.S. stake in space.",
+    "source": "defenseone",
+    "name": "Defense One",
     "group": "news",
     "topics": [
      "space-missiles"
