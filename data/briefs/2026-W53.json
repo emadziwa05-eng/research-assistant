@@ -2,16 +2,17 @@
  "id": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2026-12-30T13:15:30Z",
- "total": 133,
+ "updated": "2026-12-30T20:57:00Z",
+ "total": 142,
  "sources": 11,
  "topics": {
+  "space-missiles": 50,
+  "nuclear": 6,
+  "transfers": 4,
+  "defence-tech": 102,
+  "cbw": 1,
   "ai-governance": 6,
-  "defence-tech": 97,
-  "space-missiles": 48,
   "ai-military": 1,
-  "nuclear": 5,
-  "transfers": 3,
   "law": 6,
   "peacebuilding": 1,
   "dual-use": 2,
@@ -231,6 +232,20 @@
     ]
    },
    {
+    "id": "87e0efe43410449e",
+    "title": "American nuclear missile flies four thousand miles in test",
+    "link": "https://ukdefencejournal.org.uk/american-nuclear-missile-flies-four-thousand-miles-in-test/",
+    "date": "2026-12-30T19:00:23Z",
+    "summary": "The unarmed Minuteman III fired from California in November came from the 91st Missile Wing at Minot, whose Airmen helped move the missile more than 1,800 miles to Vandenberg for the launch. The post American nuclear missile flies four thousand miles in test first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "nuclear",
+     "space-missiles"
+    ]
+   },
+   {
     "id": "f895bbb1934b50fb",
     "title": "Kim Says New North Korean ICBM Units to Go on Combat Duty in January",
     "link": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat/",
@@ -275,6 +290,45 @@
     ]
    },
    {
+    "id": "38f0798f8d83817d",
+    "title": "Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond",
+    "link": "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond/",
+    "date": "2026-12-30T20:19:19Z",
+    "summary": "Some former US government officials and outside experts expressed concerns about the document’s assertion of US “manifest destiny” in space and rhetoric that seems to be extending President Donald Trump’s “America First” mantra to the heavens.",
+    "source": "breaking",
+    "name": "Breaking Defense",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
+    "id": "ded61f316a2b051a",
+    "title": "China poised to ‘overtake’ Russia in arms exports, as Moscow bleeds customers abroad: Pentagon",
+    "link": "https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon/",
+    "date": "2026-12-30T18:09:34Z",
+    "summary": "The new Defense Department report also says Chinese military exercises have focused on integrating joint warfighting and putting “pressure” on Taiwan.",
+    "source": "breaking",
+    "name": "Breaking Defense",
+    "group": "news",
+    "topics": [
+     "transfers"
+    ]
+   },
+   {
+    "id": "e7fcdd50b8afd6d6",
+    "title": "Britain seeks support for biological weapons detection kit",
+    "link": "https://ukdefencejournal.org.uk/britain-seeks-support-for-biological-weapons-detection-kit/",
+    "date": "2026-12-30T16:30:14Z",
+    "summary": "The MOD is sounding out industry for a ten-year support deal worth up to £38.7 million to maintain the kit British forces use to detect chemical and biological threats. The post Britain seeks support for biological weapons detection kit first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "cbw"
+    ]
+   },
+   {
     "id": "e03cc1b160ce653c",
     "title": "The Cuban Missile Non-Crisis",
     "link": "https://www.realcleardefense.com/western-hemisphere/links/the-cuban-missile-non-crisis-2026-12-30",
@@ -282,59 +336,6 @@
     "summary": "Juan David Rojas, The American Conservative The administration is pandering to a domestic constituency with specious justifications.",
     "source": "realcleardefense",
     "name": "RealClearDefense",
-    "group": "news",
-    "topics": [
-     "space-missiles"
-    ]
-   },
-   {
-    "id": "68eeee87d53e6771",
-    "title": "Pentagon Says China’s Nuclear Warhead Stockpile Still ‘in the 600s’",
-    "link": "https://thedefensepost.com/2026/12/30/china-nuclear-warhead-stockpile/",
-    "date": "2026-12-30T09:57:32Z",
-    "summary": "The United States has said in its annual report on Chinese military power that China's nuclear warhead stockpile remains in the 600s, with production slowing after years of rapid growth.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "nuclear"
-    ]
-   },
-   {
-    "id": "53fb6bb429157760",
-    "title": "Iran Eyes Higher Military Spending as War Strains Public Finances",
-    "link": "https://thedefensepost.com/2026/12/30/iran-eyes-higher-military-spending/",
-    "date": "2026-12-30T09:57:05Z",
-    "summary": "Iran plans to allocate nearly 13 percent of its public budget to strengthen its military capabilities next year.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "transfers"
-    ]
-   },
-   {
-    "id": "198fbb29f39b4148",
-    "title": "Belgium Clears Purchase of Brimstone Missile Launchers for MQ-9B Drones",
-    "link": "https://thedefensepost.com/2026/12/30/belgium-mq-9b-brimstone/",
-    "date": "2026-12-30T09:56:37Z",
-    "summary": "Belgium has approved the purchase of launchers for Brimstone 3 missiles, a step toward arming MQ-9B SkyGuardian drones it has so far used for surveillance.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "81a9f9c92fbde022",
-    "title": "Launch and funding uncertainty loom over new White House space security strategy",
-    "link": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/",
-    "date": "2026-12-30T09:19:23Z",
-    "summary": "The strategy lays an aggressive U.S. stake in space.",
-    "source": "defenseone",
-    "name": "Defense One",
     "group": "news",
     "topics": [
      "space-missiles"

@@ -1,6 +1,135 @@
 {
- "updated": "2026-12-30T13:15:30Z",
+ "updated": "2026-12-30T20:57:00Z",
  "items": [
+  {
+   "id": "38f0798f8d83817d",
+   "title": "Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond",
+   "link": "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond/",
+   "date": "2026-12-30T20:19:19Z",
+   "summary": "Some former US government officials and outside experts expressed concerns about the document’s assertion of US “manifest destiny” in space and rhetoric that seems to be extending President Donald Trump’s “America First” mantra to the heavens.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "87e0efe43410449e",
+   "title": "American nuclear missile flies four thousand miles in test",
+   "link": "https://ukdefencejournal.org.uk/american-nuclear-missile-flies-four-thousand-miles-in-test/",
+   "date": "2026-12-30T19:00:23Z",
+   "summary": "The unarmed Minuteman III fired from California in November came from the 91st Missile Wing at Minot, whose Airmen helped move the missile more than 1,800 miles to Vandenberg for the launch. The post American nuclear missile flies four thousand miles in test first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "nuclear",
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "ded61f316a2b051a",
+   "title": "China poised to ‘overtake’ Russia in arms exports, as Moscow bleeds customers abroad: Pentagon",
+   "link": "https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon/",
+   "date": "2026-12-30T18:09:34Z",
+   "summary": "The new Defense Department report also says Chinese military exercises have focused on integrating joint warfighting and putting “pressure” on Taiwan.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "transfers"
+   ]
+  },
+  {
+   "id": "73d6777fcdcd89e3",
+   "title": "Belgium hands over Baltic air defence role to Italy",
+   "link": "https://ukdefencejournal.org.uk/belgium-hands-over-baltic-air-defence-role-to-italy/",
+   "date": "2026-12-30T17:00:41Z",
+   "summary": "Belgian airmen have completed their stint reinforcing NATO's Air Defence Mission in the Baltic states, with Italy's detachment at Šiauliai continuing operations. The post Belgium hands over Baltic air defence role to Italy first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c62973d3612c14c2",
+   "title": "China’s military muscle, Japan’s currency crunch and Russia’s Asian outreach: 2027 preview",
+   "link": "https://breakingdefense.com/2026/12/chinas-military-muscle-japans-currency-crunch-and-russias-asian-outreach-2027-preview/",
+   "date": "2026-12-30T17:00:00Z",
+   "summary": "Next year we could see China announce its fourth aircraft carrier, while Russia is likely to continue to seek to influence regional affairs.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "e7fcdd50b8afd6d6",
+   "title": "Britain seeks support for biological weapons detection kit",
+   "link": "https://ukdefencejournal.org.uk/britain-seeks-support-for-biological-weapons-detection-kit/",
+   "date": "2026-12-30T16:30:14Z",
+   "summary": "The MOD is sounding out industry for a ten-year support deal worth up to £38.7 million to maintain the kit British forces use to detect chemical and biological threats. The post Britain seeks support for biological weapons detection kit first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "cbw"
+   ]
+  },
+  {
+   "id": "aa224dd4422c974b",
+   "title": "Canada picks Kongsberg sonar for uncrewed minehunting boat",
+   "link": "https://ukdefencejournal.org.uk/canada-picks-kongsberg-sonar-for-uncrewed-minehunting-boat/",
+   "date": "2026-12-30T15:00:29Z",
+   "summary": "Kongsberg will supply HISAS synthetic aperture sonar for an uncrewed mine countermeasures boat being developed for the Royal Canadian Navy. The post Canada picks Kongsberg sonar for uncrewed minehunting boat first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "fec7e864a81314e7",
+   "title": "Statement on the United States Military Attack on Cuba",
+   "link": "https://pugwash.org/2026/12/30/statement-on-the-united-states-military-attack-on-cuba/",
+   "date": "2026-12-30T14:37:04Z",
+   "summary": "Lea la Declaración en español The Officers of the Pugwash Conferences on Science and World Affairs express profound concern and strongly condemn the United States’ unprovoked military attack on Cuba. This action represents a serious escalation of tensions, with potentially far-reaching consequences…",
+   "source": "pugwash",
+   "name": "Pugwash Conferences",
+   "group": "institute",
+   "topics": []
+  },
+  {
+   "id": "21eb6849a67b2448",
+   "title": "Royal Navy hunts remote gun turrets for ships and drones",
+   "link": "https://ukdefencejournal.org.uk/royal-navy-hunts-remote-gun-turrets-for-ships-and-drones/",
+   "date": "2026-12-30T14:30:15Z",
+   "summary": "The Royal Navy is inviting industry to demonstrate mature remote weapon stations able to carry its existing machine guns on both crewed ships and uncrewed vessels. The post Royal Navy hunts remote gun turrets for ships and drones first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "97dcbd5a544b4622",
+   "title": "Germany Widens Probe Into Suspected Russian Plot Against Drone Supplier",
+   "link": "https://thedefensepost.com/2026/12/30/germany-russia-drone-supplier/",
+   "date": "2026-12-30T14:02:30Z",
+   "summary": "German federal prosecutors have taken over a probe into two Latvians suspected of plotting an arson attack on a defense facility for Russia.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
   {
    "id": "16312dd082a1477f",
    "title": "HII brings AI-powered robot blasting to warship yard",
@@ -1905,19 +2034,6 @@
    ]
   },
   {
-   "id": "d1f19ab61948b564",
-   "title": "Italy Retires Tornado ECR Jets, Hands Air Defense Suppression to F-35A",
-   "link": "https://thedefensepost.com/2026/12/27/italy-retires-tornado-ecr-jets-hands-air-defense-suppression-to-f-35a/",
-   "date": "2026-12-27T14:32:02Z",
-   "summary": "Italy has retired its last Tornado ECR electronic combat jets after nearly 29 years in service, handing the job of suppressing enemy air defenses to its F-35A stealth fighters.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "a1d2f55063006b74",
    "title": "AI pilot flies Green Wolf radar hunting drones",
    "link": "https://ukdefencejournal.org.uk/ai-pilot-flies-green-wolf-radar-hunting-drones/",
@@ -2533,72 +2649,6 @@
    "link": "https://ukdefencejournal.org.uk/canada-buys-hundreds-of-fpv-drones-for-army-testing/",
    "date": "2026-12-24T22:00:44Z",
    "summary": "Canada has bought 840 Canadian-made FPV drones from Fredericton firm AVSS for C$7.6m, its largest drone purchase for military testing, along with a drone mothership concept. The post Canada buys hundreds of FPV drones for Army testing first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "0ecf69f66cfecd00",
-   "title": "Culdrose to help train Norway’s new Merlin crews",
-   "link": "https://ukdefencejournal.org.uk/culdrose-to-help-train-norways-new-merlin-crews/",
-   "date": "2026-12-24T20:00:58Z",
-   "summary": "RNAS Culdrose will help train Norway's anti-submarine aviators and engineers after Oslo bought Merlins for its new Type 26 frigates, the Royal Navy says. The post Culdrose to help train Norway’s new Merlin crews first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "60fb510bab62afbb",
-   "title": "American supercarrier heads in for major refit",
-   "link": "https://ukdefencejournal.org.uk/american-supercarrier-heads-in-for-major-refit/",
-   "date": "2026-12-24T19:00:37Z",
-   "summary": "USS Abraham Lincoln has arrived at Bremerton for a long-planned docking maintenance period covering her flight deck, catapults, radars and weapons, the US Navy says. The post American supercarrier heads in for major refit first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "04a5020339924d78",
-   "title": "American nuke sub back at sea after Scotland pit stop",
-   "link": "https://ukdefencejournal.org.uk/american-nuke-sub-back-at-sea-after-scotland-pit-stop/",
-   "date": "2026-12-24T16:21:52Z",
-   "summary": "The American nuclear-powered attack submarine USS Delaware has left HM Naval Base Clyde at Faslane after a scheduled stop for maintenance and supplies, according to the US Navy. The Virginia-class boat departed on 22 December. Its crew carried out routine maintenance and took on stores while…",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "nuclear",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "2567ea8edb01c0c4",
-   "title": "UK declines to comment on Estonian landmine plans",
-   "link": "https://ukdefencejournal.org.uk/uk-declines-to-comment-on-estonian-landmine-plans/",
-   "date": "2026-12-24T16:00:09Z",
-   "summary": "The MoD will not comment on whether Estonia plans to use landmines to defend its territory alongside British troops, restating UK commitment to the Ottawa treaty. The post UK declines to comment on Estonian landmine plans first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "conventional"
-   ]
-  },
-  {
-   "id": "06879c3731b74cbd",
-   "title": "Sweden orders more upgrades for its older Gripen fighters",
-   "link": "https://ukdefencejournal.org.uk/sweden-orders-more-upgrades-for-its-older-gripen-fighters/",
-   "date": "2026-12-24T14:00:51Z",
-   "summary": "Sweden has ordered around SEK 1.1bn of further Gripen C/D development from Saab, adding weapons integration work and more radars to the jet's block upgrade. The post Sweden orders more upgrades for its older Gripen fighters first appeared on UK Defence Journal .",
    "source": "ukdj",
    "name": "UK Defence Journal",
    "group": "news",
