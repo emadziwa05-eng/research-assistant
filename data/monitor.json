@@ -1,6 +1,320 @@
 {
- "updated": "2026-12-31T05:11:54Z",
+ "updated": "2026-12-31T13:13:36Z",
  "items": [
+  {
+   "id": "bd224c660e36db0f",
+   "title": "British shipbuilder rules out sabotage in HMS Glasgow flood",
+   "link": "https://ukdefencejournal.org.uk/british-shipbuilder-rules-out-sabotage-in-hms-glasgow-flood/",
+   "date": "2026-12-31T12:18:14Z",
+   "summary": "BAE Systems has completely ruled out sabotage as the cause of flooding aboard HMS Glasgow and says claims that the incident will delay the frigate are purely speculative. The post British shipbuilder rules out sabotage in HMS Glasgow flood first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "cbb9335ca8f8007f",
+   "title": "Italian warship downs ballistic missile over Mediterranean",
+   "link": "https://ukdefencejournal.org.uk/italian-warship-downs-ballistic-missile-over-mediterranean/",
+   "date": "2026-12-31T11:55:53Z",
+   "summary": "An Italian Navy multi-purpose combat ship has intercepted a high-speed ballistic target with two Aster 30 missiles, the first such kill by a ship of the Thaon di Revel class. The post Italian warship downs ballistic missile over Mediterranean first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "b2561e1a6539e6ee",
+   "title": "Why China’s Aircraft Carrier Sailed Through the Philippines – Twice",
+   "link": "https://www.realcleardefense.com/indo-pacific-asia/links/why-chinas-aircraft-carrier-sailed-through-the-philippines-twice-2026-12-31",
+   "date": "2026-12-31T11:32:09Z",
+   "summary": "The Diplomat The Liaoning’s repeated passage through Basilan Strait highlights an emerging southern route through the First Island Chain and Beijing’s growing capacity to sustain prolonged...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "e34b64fbb6cc9589",
+   "title": "Electronic Warfare: The Pursuit of Force Multiplicity in Modern Warfare",
+   "link": "https://www.realcleardefense.com/military-technology/links/electronic-warfare-the-pursuit-of-force-multiplicity-in-modern-warfare-2026-12-31",
+   "date": "2026-12-31T11:31:09Z",
+   "summary": "GSR War is as old as humanity, yet the means and methods of waging it never stops evolving.",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ebfc4793fae6268e",
+   "title": "AUTOWARCOM Is Fueling Fears of New Bureaucracy, Friction",
+   "link": "https://www.realcleardefense.com/pentagon/links/autowarcom-is-fueling-fears-of-new-bureaucracy-friction-2026-12-31",
+   "date": "2026-12-31T11:31:09Z",
+   "summary": "Washington Times The Trump administration's proposed Autonomous Warfare Command, designed to coordinate attack drones, unmanned boats and other cutting-edge systems across the armed forces,...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "6b6e7e77d8f6fcc8",
+   "title": "Navy Eyes Silent Anvil for Airborne Stand-Off ASW Weapon Delivery",
+   "link": "https://www.realcleardefense.com/us-navy/links/navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery-2026-12-31",
+   "date": "2026-12-31T11:31:09Z",
+   "summary": "Naval News Dubbed the Silent Anvil Air-Launched Torpedo (SAA-LT), the new capability is designed to operate as a highly manoeuvrable precision glide weapon able to ‘quietly’ engage submarines...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "e6b8966e40b8a64e",
+   "title": "Satellite images confirm Ukrainian strike on Su-34 base",
+   "link": "https://defence-blog.com/satellite-images-confirm-ukrainian-strike-on-su-34-base/",
+   "date": "2026-12-31T11:20:33Z",
+   "summary": "Satellite images show damage at Russia’s Khanskaya air base after a Ukrainian strike on December 30 that probably destroyed a Su-34 fighter-bomber, according to AviVector, a Ukrainian channel that monitors Russian military airfields. The channel published its assessment on Thursday and said the…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "9cdf7b576224b0e1",
+   "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+   "link": "http://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine-0",
+   "date": "2026-12-31T11:14:06Z",
+   "summary": "",
+   "source": "iaea",
+   "name": "IAEA",
+   "group": "un",
+   "topics": [
+    "nuclear"
+   ]
+  },
+  {
+   "id": "754ddebca0527a1d",
+   "title": "U.S. Navy P-8 flies from Sicily to Riyadh on unusual mission",
+   "link": "https://defence-blog.com/u-s-navy-p-8-flies-from-sicily-to-riyadh-on-unusual-mission/",
+   "date": "2026-12-31T11:08:12Z",
+   "summary": "A U.S. Navy P-8A Poseidon, a jet built to hunt submarines and watch ships, flew from Sicily to Saudi Arabia overnight, spent several hours in Riyadh and headed back Thursday morning, according to the flight-tracking group ItaMilRadar. The aircraft left Naval Air Station Sigonella on Wednesday…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "13591af27c810149",
+   "title": "U.S. Army sets up $150M for WWII-era ammunition plant in Virginia",
+   "link": "https://defence-blog.com/u-s-army-sets-up-150m-for-wwii-era-ammunition-plant-in-virginia/",
+   "date": "2026-12-31T11:01:45Z",
+   "summary": "The U.S. Army has awarded BAE Systems a contract worth up to $150 million for services and upgrades at the Radford Army Ammunition Plant in Virginia, the site that makes propellant for much of the American military’s ammunition. The agreement runs through December 31, 2027. It was signed on…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "conventional"
+   ]
+  },
+  {
+   "id": "193ff5baca1f1ee1",
+   "title": "U.S. sub hunter spends nearly 7 hours on Taiwan flight",
+   "link": "https://defence-blog.com/u-s-sub-hunter-spends-nearly-7-hours-on-taiwan-flight/",
+   "date": "2026-12-31T10:53:13Z",
+   "summary": "A U.S. Navy P-8A Poseidon flew a mission toward Taiwan on Thursday, but the route recorded by public flight trackers cannot fully match where the submarine-hunting jet actually was. Some of the recorded positions would have required the aircraft to fly far beyond its top speed. Near the Taiwanese…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "a71d2c059cfdc6f8",
+   "title": "Israel uses war lessons to sharpen Iron Dome in new test",
+   "link": "https://defence-blog.com/israel-uses-war-lessons-to-sharpen-iron-dome-in-new-test/",
+   "date": "2026-12-31T10:38:36Z",
+   "summary": "Israel has tested its Iron Dome air defense system against scenarios simulating rockets, cruise missiles and drones, using the trial to try out new technology and changes drawn from the war, the country’s Defense Ministry said Thursday. The ministry’s Missile Defense Organization carried out the…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "50bb5d968d75284d",
+   "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+   "link": "http://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine",
+   "date": "2026-12-31T10:34:04Z",
+   "summary": "",
+   "source": "iaea",
+   "name": "IAEA",
+   "group": "un",
+   "topics": [
+    "nuclear"
+   ]
+  },
+  {
+   "id": "a1c9bd74925a31f8",
+   "title": "Ukraine, Russia Begin US-Brokered 48-Hour New Year Ceasefire",
+   "link": "https://thedefensepost.com/2026/12/31/ukraine-russia-new-year-ceasefire/",
+   "date": "2026-12-31T10:18:42Z",
+   "summary": "Ukraine and Russia have begun a 48-hour New Year ceasefire agreed with US involvement, with Ukraine's armed forces saying it covers all of the country and the Black Sea.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "f089348539f3b512",
+   "title": "Lithuania Receives First Polish Piorun Air Defense Systems Under $127M Deal",
+   "link": "https://thedefensepost.com/2026/12/31/lithuania-piorun-air-defense-systems/",
+   "date": "2026-12-31T10:17:54Z",
+   "summary": "Lithuania has received its first Polish-made Piorun shoulder-fired air defense systems, less than a month after signing the contract for them.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "3c18ed5ee4199f1a",
+   "title": "UN Peacekeepers Begin Withdrawal From Lebanon After 48 Years",
+   "link": "https://thedefensepost.com/2026/12/31/un-peacekeepers-withdrawal-lebanon/",
+   "date": "2026-12-31T10:17:19Z",
+   "summary": "The UN peacekeeping force in Lebanon has begun withdrawing as its mandate expires, ending nearly five decades of patrols along the border with Israel with no successor force agreed.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "b52e21e1dfb06a6e",
+   "title": "US Space Security Strategy Reserves Right to Answer Satellite Attacks With Force",
+   "link": "https://thedefensepost.com/2026/12/31/us-space-security-strategy-force/",
+   "date": "2026-12-31T10:15:56Z",
+   "summary": "The United States has issued a National Space Security Strategy that reserves the right to use armed force in response to attacks on its satellites and supporting infrastructure.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "bb0217040ba4e94f",
+   "title": "Israel Strikes Bus in Lebanon’s Tripoli, Says It Carried Hezbollah Arms",
+   "link": "https://thedefensepost.com/2026/12/31/israel-strikes-bus-tripoli/",
+   "date": "2026-12-31T10:11:27Z",
+   "summary": "Israel has struck a Syrian-registered bus in the northern Lebanese city of Tripoli with a drone, saying it carried a weapons shipment for Hezbollah, a claim Lebanon's army disputed.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d17572f0a0ead4f5",
+   "title": "Raytheon Wins $548M US Navy Deal for 12 Growler Jammer Shipsets",
+   "link": "https://thedefensepost.com/2026/12/31/raytheon-navy-growler-jammer/",
+   "date": "2026-12-31T10:08:03Z",
+   "summary": "The US Navy has awarded Raytheon a $548.5-million contract for 12 Next Generation Jammer Mid-Band Extended shipsets for its EA-18G Growler electronic attack jets, including two for Australia.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "385a98d1ae01e2f8",
+   "title": "Ukraine Says Arms Exports Have Exceeded Prewar Levels in Value",
+   "link": "https://thedefensepost.com/2026/12/31/ukraine-arms-exports-prewar-levels/",
+   "date": "2026-12-31T10:06:18Z",
+   "summary": "Ukraine's arms exports have exceeded prewar levels in financial terms in the first year since Kyiv resumed controlled military sales, its National Security and Defense Council said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "transfers"
+   ]
+  },
+  {
+   "id": "d2a3bf46202ee979",
+   "title": "Saudi-Led Coalition Says It Intercepted Houthi Missile Fired at Riyadh",
+   "link": "https://thedefensepost.com/2026/12/31/saudi-houthi-missile-riyadh/",
+   "date": "2026-12-31T10:05:33Z",
+   "summary": "The Saudi-led coalition has said it intercepted a Houthi ballistic missile fired toward Riyadh after the Yemeni group declared a skyscraper in the Saudi capital a target.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "312c3592db5fb214",
+   "title": "Ukraine Says Drone Active Protection System Scored First Combat Intercepts",
+   "link": "https://thedefensepost.com/2026/12/31/ukraine-drone-active-protection/",
+   "date": "2026-12-31T09:57:23Z",
+   "summary": "A Ukrainian active protection system that automatically detects and destroys nearby drones has scored its first confirmed intercepts in combat, Ukraine’s Defense Ministry said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "be33273b67637013",
+   "title": "A Bomber Task Force Trades Guam’s Permanent Bombers for Surprise Visits Around the World",
+   "link": "https://thedefensepost.com/2026/12/31/bomber-task-force-guide/",
+   "date": "2026-12-31T09:56:08Z",
+   "summary": "Bomber Task Force is the US Air Force practice of sending small groups of long-range bombers overseas for weeks or months at a time to deter rivals, reassure allies, and train crews.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c39581b8a2b0bff5",
+   "title": "U.S. Navy orders new Growler jamming pods in $548M Raytheon deal",
+   "link": "https://defence-blog.com/u-s-navy-orders-new-growler-jamming-pods-in-548m-raytheon-deal/",
+   "date": "2026-12-31T08:50:06Z",
+   "summary": "The U.S. Navy has awarded Raytheon a $548.5 million contract to build 12 shipsets of an extended-frequency version of its newest radar-jamming pod for the EA-18G Growler, with two of the sets going to Australia, the U.S. Department of War said on Wednesday. The order covers full-rate production Lot…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
   {
    "id": "8c3e1c338186d2b0",
    "title": "U.S. Navy fires SeaSparrow missile from new launcher",
@@ -202,6 +516,19 @@
    "group": "news",
    "topics": [
     "cbw"
+   ]
+  },
+  {
+   "id": "f658f7574ee001e6",
+   "title": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+   "link": "https://arxiv.org/abs/2612.48724v1",
+   "date": "2026-12-30T16:02:44Z",
+   "summary": "Recent artificial intelligence regulations increasingly set legal obligations on governance-relevant properties of machine learning workloads. Determining these properties is particularly challenging in cloud and high-performance computing infrastructures, where virtual machines and containers…",
+   "source": "arxiv",
+   "name": "arXiv",
+   "group": "papers",
+   "topics": [
+    "ai-governance"
    ]
   },
   {
@@ -529,6 +856,33 @@
    "group": "news",
    "topics": [
     "space-missiles"
+   ]
+  },
+  {
+   "id": "ee926aa8eb2e4a8c",
+   "title": "Quantum-Inspired Optimization for Heterogeneous Drone Swarm Allocation in Complex Mountainous Terrain",
+   "link": "https://arxiv.org/abs/2612.48063v1",
+   "date": "2026-12-30T09:16:42Z",
+   "summary": "Coordinated deployment of heterogeneous uncrewed aerial vehicle (UAV) swarms for suppression of enemy air defenses (SEAD) requires solving two tightly coupled problems: generating terrain-masked flight trajectories through mountainous topography and allocating differentiated weapon payloads under…",
+   "source": "arxiv-emerging",
+   "name": "arXiv: emerging technology",
+   "group": "papers",
+   "topics": [
+    "ai-military",
+    "quantum"
+   ]
+  },
+  {
+   "id": "560c21a330db7248",
+   "title": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
+   "link": "https://arxiv.org/abs/2612.48044v1",
+   "date": "2026-12-30T09:06:44Z",
+   "summary": "Representation-level probes are a candidate complement to similarity-based biosecurity screening of protein sequences, for example as monitors in agentic protein-design workflows, and deploying such a monitor requires evidence that its flags track harm rather than ordinary functional or…",
+   "source": "arxiv-emerging",
+   "name": "arXiv: emerging technology",
+   "group": "papers",
+   "topics": [
+    "cbw"
    ]
   },
   {
@@ -1745,33 +2099,6 @@
    ]
   },
   {
-   "id": "c8b7497ac71d4a99",
-   "title": "NATO to Send AWACS Radar Plane North After Finland Downs Russian Missile: Report",
-   "link": "https://thedefensepost.com/2026/12/28/nato-awacs-nordic-finland-missile/",
-   "date": "2026-12-28T09:21:46Z",
-   "summary": "NATO will station an airborne radar surveillance aircraft over its northern region in January, a senior alliance military official has told Finnish public broadcaster Yle, days after Finland shot down a Russian cruise missile.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "bb3e3ca3b18754ad",
-   "title": "South Korea Launches Four More Patrol Boats With Upgraded Anti-Jamming Gear",
-   "link": "https://thedefensepost.com/2026/12/28/south-korea-patrol-boats-launch/",
-   "date": "2026-12-28T09:21:14Z",
-   "summary": "South Korea has launched four more homebuilt patrol boats with stronger defenses against jamming, as its navy replaces aging fast attack craft guarding front-line coastal waters.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "d714096935cbc178",
    "title": "Fire hits Russian missile plant after Ukrainian strike",
    "link": "https://defence-blog.com/fire-hits-russian-missile-plant-after-ukrainian-strike/",
@@ -1877,111 +2204,6 @@
    "group": "news",
    "topics": [
     "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "f4c78f26a5a16b0e",
-   "title": "Romania Reviews Merops Interceptor Drone System at Danube Mouths",
-   "link": "https://thedefensepost.com/2026/12/27/romania-reviews-merops-interceptor-drone-system-at-danube-mouths/",
-   "date": "2026-12-28T04:31:02Z",
-   "summary": "Romania’s military reviewed the Merops interceptor drone system at the mouths of the Danube on Sunday, as radar contacts near its border sent fighter jets up three times.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "ca8b0a39a9f85e8c",
-   "title": "Poland Orders Border Residents to Shelter as Russian Drone Hits 10 Kilometers Away",
-   "link": "https://thedefensepost.com/2026/12/27/poland-orders-border-residents-to-shelter-as-russian-drone-hits-10-kilometers-away/",
-   "date": "2026-12-28T04:31:02Z",
-   "summary": "Poland told residents of two border provinces to take shelter on Sunday as a Russian drone hit about 10 kilometers (6 miles) from its frontier with Ukraine, Interia reported.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "92e4f950a30adf42",
-   "title": "Shield’s Hivemind AI Pilot Flew Green Wolf Drones in Hunt for Mock Enemy Radar",
-   "link": "https://thedefensepost.com/2026/12/27/shields-hivemind-ai-pilot-flew-green-wolf-drones-in-hunt-for-mock-enemy-radar/",
-   "date": "2026-12-28T04:30:12Z",
-   "summary": "Shield, formerly Shield AI, said its Hivemind autonomy software flew two L3Harris Green Wolf electronic warfare drones in a live search for a simulated enemy air defense radar.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "ai-governance",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "bb6b440f87a545b1",
-   "title": "German State of Bavaria Drafts Law Letting Arms Plants Down Drones Themselves",
-   "link": "https://thedefensepost.com/2026/12/27/german-state-of-bavaria-drafts-law-letting-arms-plants-down-drones-themselves/",
-   "date": "2026-12-28T04:30:12Z",
-   "summary": "Arms makers, refineries, and data centers in Bavaria would be allowed to take down drones over their own sites under a draft law the German state’s cabinet approved on Tuesday.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "671c0c8d6c5feb75",
-   "title": "US Exempts British Windracers Cargo Drones From Foreign Drone Ban",
-   "link": "https://thedefensepost.com/2026/12/27/us-exempts-british-windracers-cargo-drones-from-foreign-drone-ban/",
-   "date": "2026-12-28T04:30:12Z",
-   "summary": "The United States has exempted British firm Windracers’ ULTRA heavy-lift drones from its restrictions on foreign-made uncrewed aircraft, clearing a cargo drone already used by Ukraine.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "adf6283b75dfca8b",
-   "title": "Lithuania’s Army Buys First Homegrown Ground Drones for Resupply, Evacuation",
-   "link": "https://thedefensepost.com/2026/12/27/lithuanias-army-buys-first-homegrown-ground-drones-for-resupply-evacuation/",
-   "date": "2026-12-28T04:30:12Z",
-   "summary": "Lithuania’s army has bought its first ground drones made in the country, wheeled vehicles meant to carry supplies to troops and bring wounded soldiers back at less risk to others.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "731650cd8d4b0ac7",
-   "title": "Ukraine Says Russia Broke Christmas Truce 7,383 Times Before Second Stage",
-   "link": "https://thedefensepost.com/2026/12/27/ukraine-says-russia-broke-christmas-truce-7383-times-before-second-stage/",
-   "date": "2026-12-28T04:29:02Z",
-   "summary": "Ukraine has said Russian forces violated the first 48-hour stage of the Christmas truce 7,383 times, mostly with drone strikes, days before a second stage is due to begin.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "3aac76e6d34b8774",
-   "title": "South Korea Orders K2 Tanks for Its Marine Corps in $279M Deal",
-   "link": "https://thedefensepost.com/2026/12/27/south-korea-orders-k2-tanks-for-its-marine-corps-in-279m-deal/",
-   "date": "2026-12-28T04:29:02Z",
-   "summary": "South Korea has signed a $279.4-million (372.9 billion won) contract with Hyundai Rotem to build K2 Black Panther main battle tanks for its Marine Corps.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
     "defence-tech"
    ]
   },
@@ -2527,32 +2749,6 @@
    "group": "news",
    "topics": [
     "defence-tech"
-   ]
-  },
-  {
-   "id": "dc51b93aa15782d8",
-   "title": "Royal Navy order tops record year for HII underwater drones",
-   "link": "https://ukdefencejournal.org.uk/royal-navy-order-tops-record-year-for-hii-underwater-drones/",
-   "date": "2026-12-26T06:00:07Z",
-   "summary": "HII says the Royal Navy's $186m REMUS 620 order was its largest overseas unmanned deal in 25 years, in a year that also saw its Portchester site double in size. The post Royal Navy order tops record year for HII underwater drones first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "23a78113ddad4648",
-   "title": "Finnish jets shot down likely Russian cruise missile",
-   "link": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile/",
-   "date": "2026-12-25T12:33:28Z",
-   "summary": "President Alexander Stubb said there was no evidence so far that the explosive-carrying missile had been deliberately aimed at Finland. The post Finnish jets shot down likely Russian cruise missile first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "space-missiles"
    ]
   },
   {
@@ -3365,32 +3561,6 @@
    ]
   },
   {
-   "id": "dee20145fe7cccbe",
-   "title": "Germany to get 75 more Leopard 2 A8 tanks with Trophy defense",
-   "link": "https://defence-blog.com/germany-to-get-75-more-leopard-2-a8-tanks-with-trophy-defense/",
-   "date": "2026-12-22T15:20:44Z",
-   "summary": "Germany has ordered 75 more Leopard 2 A8 tanks in a deal worth about €2 billion ($2.1 billion), bringing its total order for the newest version of the country’s main battle tank to 198. The German military’s procurement office placed the order on Tuesday with KNDS Deutschland, the Munich-based…",
-   "source": "defenceblog",
-   "name": "Defence Blog",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "5a08a019d8d5d161",
-   "title": "Ukrainian Humvee-sized Protector UGV gets a rocket launcher",
-   "link": "https://defence-blog.com/ukrainian-humvee-sized-protector-ugv-gets-a-rocket-launcher/",
-   "date": "2026-12-22T15:09:07Z",
-   "summary": "Ukrainian Armor has fitted its Protector unmanned ground vehicle, a Humvee-sized platform built to haul supplies to the front, with a rocket launcher that has automatic aiming, the company announced Tuesday. The manufacturer said it worked with the launcher’s developer to mount the Sivalka VM7 on…",
-   "source": "defenceblog",
-   "name": "Defence Blog",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "97434e530c96d1a6",
    "title": "Before the Next Humanitarian Reform, Test the Last Ones",
    "link": "https://theglobalobservatory.org/2026/12/test-past-humanitarian-reforms/",
@@ -3478,33 +3648,6 @@
    ]
   },
   {
-   "id": "9583ac402f3fe7e0",
-   "title": "Rheinmetall wins Swiss order for 32 truck-mounted Skyrangers",
-   "link": "https://defence-blog.com/rheinmetall-wins-swiss-order-for-32-truck-mounted-skyrangers/",
-   "date": "2026-12-22T10:51:27Z",
-   "summary": "Switzerland has ordered 32 truck-mounted Skyranger 35 anti-aircraft guns to protect power plants, airfields and military supply centers from drones and cruise missiles, the country’s defense procurement agency announced Tuesday. The agency, armasuisse, said it signed the contract with Rheinmetall…",
-   "source": "defenceblog",
-   "name": "Defence Blog",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "5e172f9932da0f33",
-   "title": "Ukraine confirms first successful FP-7 ballistic missile strike",
-   "link": "https://defence-blog.com/ukraine-confirms-first-successful-fp-7-ballistic-missile-strike/",
-   "date": "2026-12-22T10:43:40Z",
-   "summary": "Ukraine has struck a Russian military target with its own FP-7 ballistic missile, President Volodymyr Zelenskyy said Tuesday, calling it the first fully effective hit by a ballistic missile built in the country. Zelenskyy released video of the strike and thanked the missile’s developers, its…",
-   "source": "defenceblog",
-   "name": "Defence Blog",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
    "id": "bddf8dc919338d66",
    "title": "Leaving Is Not Enough: Sustaining Exit from Boko Haram (ACCORD, South Africa)",
    "link": "https://unidir.org/leaving-is-not-enough-sustaining-exit-from-boko-haram-accord-south-africa/",
@@ -3514,32 +3657,6 @@
    "name": "UNIDIR",
    "group": "un",
    "topics": []
-  },
-  {
-   "id": "0fca15163df4e44c",
-   "title": "Lithuania seeks 936 Patria 6x6s to replace aging M113 carriers",
-   "link": "https://defence-blog.com/lithuania-seeks-936-patria-6x6s-to-replace-aging-m113-carriers/",
-   "date": "2026-12-22T08:44:54Z",
-   "summary": "Lithuania has joined the Finnish-led program behind the Patria 6×6 armored vehicle, becoming part of a nine-nation group as it prepares to buy 936 of the six-wheeled troop carriers, Finnish and Lithuanian defense officials announced Tuesday. Finland’s Ministry of Defense said in a statement that…",
-   "source": "defenceblog",
-   "name": "Defence Blog",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "ef045393b35b7b31",
-   "title": "Egypt orders four NASAMS fire units in $692 million Raytheon deal",
-   "link": "https://defence-blog.com/egypt-orders-four-nasams-fire-units-in-692-million-raytheon-deal/",
-   "date": "2026-12-22T08:35:45Z",
-   "summary": "Raytheon has won a $692.4 million contract to build four National Advanced Surface-to-Air Missile System fire units for Egypt, moving the North African country’s planned NASAMS purchase from congressional approval to production, according to a U.S. Department of War contract announcement on Dec…",
-   "source": "defenceblog",
-   "name": "Defence Blog",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
   },
   {
    "id": "3a7edf29d8bc232c",
