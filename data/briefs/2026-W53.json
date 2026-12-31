@@ -2,23 +2,23 @@
  "id": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2026-12-30T20:57:00Z",
- "total": 142,
- "sources": 11,
+ "updated": "2026-12-31T05:11:54Z",
+ "total": 148,
+ "sources": 12,
  "topics": {
   "space-missiles": 50,
-  "nuclear": 6,
+  "law": 7,
+  "defence-tech": 109,
+  "peacebuilding": 3,
+  "nuclear": 7,
+  "disarmament": 2,
   "transfers": 4,
-  "defence-tech": 102,
   "cbw": 1,
   "ai-governance": 6,
   "ai-military": 1,
-  "law": 6,
-  "peacebuilding": 1,
   "dual-use": 2,
   "conventional": 1,
   "sti": 3,
-  "disarmament": 1,
   "cyber": 1
  },
  "leading": [
@@ -77,6 +77,19 @@
    ]
   },
   {
+   "id": "052a73b138a4f2da",
+   "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+   "date": "2026-12-30T12:00:00Z",
+   "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
    "id": "5b212974e5661f85",
    "title": "Ukraine Reveals Secret Strikes on Russian Iskander Launchers",
    "link": "https://www.realcleardefense.com/russo-ukraine-war/links/ukraine-reveals-secret-strikes-on-russian-iskander-launchers-2026-12-29",
@@ -88,19 +101,6 @@
    "topics": [
     "space-missiles",
     "defence-tech"
-   ]
-  },
-  {
-   "id": "000ce26d44409dbe",
-   "title": "Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful",
-   "link": "https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=100-internatonal-law-experts-cuba",
-   "date": "2026-12-29T12:21:47Z",
-   "summary": "Over 100 US-based international law experts sign a letter calling U.S. attack on Cuba manifestly unlawful.",
-   "source": "justsecurity",
-   "name": "Just Security",
-   "group": "law",
-   "topics": [
-    "law"
    ]
   }
  ],
@@ -122,6 +122,19 @@
   ],
   "institute": [],
   "law": [
+   {
+    "id": "000ce26d44409dbe",
+    "title": "Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful",
+    "link": "https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=100-internatonal-law-experts-cuba",
+    "date": "2026-12-29T12:21:47Z",
+    "summary": "Over 100 US-based international law experts sign a letter calling U.S. attack on Cuba manifestly unlawful.",
+    "source": "justsecurity",
+    "name": "Just Security",
+    "group": "law",
+    "topics": [
+     "law"
+    ]
+   },
    {
     "id": "7e1053347f9293d7",
     "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
@@ -232,6 +245,50 @@
     ]
    },
    {
+    "id": "8c3e1c338186d2b0",
+    "title": "U.S. Navy fires SeaSparrow missile from new launcher",
+    "link": "https://ukdefencejournal.org.uk/u-s-navy-fires-seasparrow-missile-from-new-launcher/",
+    "date": "2026-12-31T05:00:13Z",
+    "summary": "The U.S. Navy has live-fired an Evolved SeaSparrow Missile from a new deck-mounted launcher designed to double the self-defence missile load of aircraft carriers and amphibious assault ships. The post U.S. Navy fires SeaSparrow missile from new launcher first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "law",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "740bb2377132dc46",
+    "title": "Ukraine Says Russia Fired 55 Missiles, 350 Drones at Grid Before New Year Truce",
+    "link": "https://thedefensepost.com/2026/12/30/ukraine-says-russia-fired-55-missiles-350-drones-at-grid-before-new-year-truce/",
+    "date": "2026-12-30T22:03:02Z",
+    "summary": "Russia has fired 55 missiles and 350 drones at Ukraine before the New Year ceasefire, Ukraine's Air Force said, in an attack Kyiv said targeted the power grid.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "peacebuilding",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "52ccc69d931fc21c",
+    "title": "UK Defense Secretary Warns Against Nuclear Arms Race in Space: Report",
+    "link": "https://thedefensepost.com/2026/12/30/uk-defense-secretary-warns-against-nuclear-arms-race-in-space-report/",
+    "date": "2026-12-30T22:03:02Z",
+    "summary": "Britain's defense secretary has warned that weaponizing space is in no one's interest, amid reports that Russia is preparing to launch a nuclear-armed satellite.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "nuclear",
+     "disarmament"
+    ]
+   },
+   {
     "id": "87e0efe43410449e",
     "title": "American nuclear missile flies four thousand miles in test",
     "link": "https://ukdefencejournal.org.uk/american-nuclear-missile-flies-four-thousand-miles-in-test/",
@@ -290,55 +347,17 @@
     ]
    },
    {
-    "id": "38f0798f8d83817d",
-    "title": "Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond",
-    "link": "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond/",
-    "date": "2026-12-30T20:19:19Z",
-    "summary": "Some former US government officials and outside experts expressed concerns about the document’s assertion of US “manifest destiny” in space and rhetoric that seems to be extending President Donald Trump’s “America First” mantra to the heavens.",
-    "source": "breaking",
-    "name": "Breaking Defense",
+    "id": "87a889cd46b47850",
+    "title": "Shield of the Americas Leaders Back US Security Concerns Over Cuba",
+    "link": "https://thedefensepost.com/2026/12/30/shield-of-the-americas-leaders-back-us-security-concerns-over-cuba/",
+    "date": "2026-12-30T22:03:02Z",
+    "summary": "The US president and Shield of the Americas leaders have signed a declaration recognizing Washington's concerns over Cuba's reported drone and missile development, after US strikes on Havana.",
+    "source": "defensepost",
+    "name": "The Defense Post",
     "group": "news",
     "topics": [
-     "space-missiles"
-    ]
-   },
-   {
-    "id": "ded61f316a2b051a",
-    "title": "China poised to ‘overtake’ Russia in arms exports, as Moscow bleeds customers abroad: Pentagon",
-    "link": "https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon/",
-    "date": "2026-12-30T18:09:34Z",
-    "summary": "The new Defense Department report also says Chinese military exercises have focused on integrating joint warfighting and putting “pressure” on Taiwan.",
-    "source": "breaking",
-    "name": "Breaking Defense",
-    "group": "news",
-    "topics": [
-     "transfers"
-    ]
-   },
-   {
-    "id": "e7fcdd50b8afd6d6",
-    "title": "Britain seeks support for biological weapons detection kit",
-    "link": "https://ukdefencejournal.org.uk/britain-seeks-support-for-biological-weapons-detection-kit/",
-    "date": "2026-12-30T16:30:14Z",
-    "summary": "The MOD is sounding out industry for a ten-year support deal worth up to £38.7 million to maintain the kit British forces use to detect chemical and biological threats. The post Britain seeks support for biological weapons detection kit first appeared on UK Defence Journal .",
-    "source": "ukdj",
-    "name": "UK Defence Journal",
-    "group": "news",
-    "topics": [
-     "cbw"
-    ]
-   },
-   {
-    "id": "e03cc1b160ce653c",
-    "title": "The Cuban Missile Non-Crisis",
-    "link": "https://www.realcleardefense.com/western-hemisphere/links/the-cuban-missile-non-crisis-2026-12-30",
-    "date": "2026-12-30T11:45:08Z",
-    "summary": "Juan David Rojas, The American Conservative The administration is pandering to a domestic constituency with specious justifications.",
-    "source": "realcleardefense",
-    "name": "RealClearDefense",
-    "group": "news",
-    "topics": [
-     "space-missiles"
+     "space-missiles",
+     "defence-tech"
     ]
    }
   ]
