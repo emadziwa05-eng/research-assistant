@@ -1,6 +1,268 @@
 {
- "updated": "2026-12-31T13:13:36Z",
+ "updated": "2026-12-31T20:54:38Z",
  "items": [
+  {
+   "id": "7ff657127dff1abe",
+   "title": "American destroyer downs twelve drones and four missiles",
+   "link": "https://ukdefencejournal.org.uk/american-destroyer-downs-twelve-drones-and-four-missiles/",
+   "date": "2026-12-31T19:10:28Z",
+   "summary": "USS Spruance has returned to San Diego after a year-long deployment in which it shot down 12 drones and four anti-ship cruise missiles and fired dozens of Tomahawks at Iran. The post American destroyer downs twelve drones and four missiles first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "6cf738cabd10f629",
+   "title": "Sweden receives first of new generation combat boats",
+   "link": "https://ukdefencejournal.org.uk/sweden-receives-first-of-new-generation-combat-boats/",
+   "date": "2026-12-31T19:00:32Z",
+   "summary": "Saab has handed over the first Combat Boat 90 CX to Sweden, a larger, optionally uncrewed successor to the CB90 that will equip the Swedish Amphibious Corps. The post Sweden receives first of new generation combat boats first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "daaf1e086536fbac",
+   "title": "Submarine sinks American warship in Pacific",
+   "link": "https://ukdefencejournal.org.uk/submarine-sinks-american-warship-in-pacific/",
+   "date": "2026-12-31T18:44:31Z",
+   "summary": "The decommissioned US Navy guided-missile cruiser USS Mobile Bay was sunk during a live-fire exercise at RIMPAC 2026 in the Pacific, the US Navy stated. The post Submarine sinks American warship in Pacific first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "4f19418f39074ce4",
+   "title": "American aircraft destroys second Iranian drone boat",
+   "link": "https://ukdefencejournal.org.uk/american-aircraft-destroys-second-iranian-drone-boat/",
+   "date": "2026-12-31T18:00:25Z",
+   "summary": "CENTCOM says it destroyed a second Iranian mine-laying sea drone in a week, as it insists the main shipping lanes through Hormuz remain clear of mines. The post American aircraft destroys second Iranian drone boat first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "521ddc86efcdce4f",
+   "title": "Turkey Presses US to Lift Sanctions After Shipping Out Its S-400s",
+   "link": "https://thedefensepost.com/2026/12/31/turkey-presses-us-to-lift-sanctions-after-shipping-out-its-s-400s/",
+   "date": "2026-12-31T17:35:02Z",
+   "summary": "Turkey has called on the United States to move quickly to lift sanctions and restrictions on Ankara now that its Russian-made S-400 air defense systems have been shipped abroad.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "46e607b5cb8aa5b0",
+   "title": "Rwanda Reinforced Troops in Eastern Congo Despite Peace Deal, UN Experts Say",
+   "link": "https://thedefensepost.com/2026/12/31/rwanda-reinforced-troops-in-eastern-congo-despite-peace-deal-un-experts-say/",
+   "date": "2026-12-31T17:35:02Z",
+   "summary": "Rwanda has reinforced its troops in eastern Democratic Republic of the Congo instead of withdrawing under a US-brokered peace deal, UN sanctions investigators said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "6f86ab7c53d13077",
+   "title": "Brazil’s Defense Export Authorizations Hit Record $3.42 Billion in 2026",
+   "link": "https://thedefensepost.com/2026/12/31/brazils-defense-export-authorizations-hit-record-3-42-billion-in-2026/",
+   "date": "2026-12-31T17:35:02Z",
+   "summary": "Brazil has authorized a record $3.42 billion in defense exports in 2026, extending four straight years of growth for the country's defense industry.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "71e6b19574417336",
+   "title": "Iran’s Tasnim Blames Israel for Car Bomb That Killed Reported Chemical Weapons Chief",
+   "link": "https://thedefensepost.com/2026/12/31/irans-tasnim-blames-israel-for-car-bomb-that-killed-reported-chemical-weapons-chief/",
+   "date": "2026-12-31T17:35:02Z",
+   "summary": "Iran's Revolutionary Guards-linked Tasnim news agency has blamed Israel for a car bomb near Tehran that killed two men, including a chemist reported to have led Iran's chemical weapons program.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "cbw"
+   ]
+  },
+  {
+   "id": "8214e4fdc8761fe0",
+   "title": "Ukraine Says 37 of 87 Identified Parts in Russia’s Kh-69 Missile Are US-Made",
+   "link": "https://thedefensepost.com/2026/12/31/ukraine-says-37-of-87-identified-parts-in-russias-kh-69-missile-are-us-made/",
+   "date": "2026-12-31T17:35:02Z",
+   "summary": "Ukraine has said more of the identified parts in Russia's new Kh-69 cruise missile come from US manufacturers than from Russian ones, in a teardown by its military intelligence agency.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "49a1212c898f9e5d",
+   "title": "Will Europe’s CCA push instill industry confidence? 2027 preview",
+   "link": "https://breakingdefense.com/2026/12/will-europes-cca-push-instill-industry-confidence-2027-preview/",
+   "date": "2026-12-31T17:00:00Z",
+   "summary": "Like the US, European nations are gearing up for the great drone wingman race.",
+   "source": "breaking",
+   "name": "Breaking Defense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "53cdfc626571b372",
+   "title": "NATO agency orders Patriot interceptors for four Allies",
+   "link": "https://ukdefencejournal.org.uk/nato-agency-orders-patriot-interceptors-for-four-allies/",
+   "date": "2026-12-31T16:45:30Z",
+   "summary": "The NATO Support and Procurement Agency has awarded COMLOG a €2.42 billion contract for Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sweden. The post NATO agency orders Patriot interceptors for four Allies first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "197506b93d23f8c6",
+   "title": "American aircraft blows up Iranian drone boat in Hormuz",
+   "link": "https://ukdefencejournal.org.uk/american-aircraft-blows-up-iranian-drone-boat-in-hormuz-2/",
+   "date": "2026-12-31T16:24:32Z",
+   "summary": "A U.S. aircraft has destroyed an Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz, the third such strike reported by CENTCOM in a month. The post American aircraft blows up Iranian drone boat in Hormuz first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "cc28e1187bf1cf63",
+   "title": "Trump Signs Law Putting Taiwan on Fast Track for US Arms Sales",
+   "link": "https://thedefensepost.com/2026/12/31/us-taiwan-arms-sales-law/",
+   "date": "2026-12-31T15:13:25Z",
+   "summary": "The United States has given Taiwan the faster congressional review for arms sales that NATO members and close US allies receive, after the president signed the PORCUPINE Act.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "transfers"
+   ]
+  },
+  {
+   "id": "a9d5a6e28d235eb2",
+   "title": "Pentagon Signs $250 Million Conditional Loan for Forge Nano Battery Plant",
+   "link": "https://thedefensepost.com/2026/12/31/pentagon-forge-nano-loan/",
+   "date": "2026-12-31T15:06:30Z",
+   "summary": "The United States has signed a $250-million conditional loan commitment with Forge Nano to expand a North Carolina lithium-ion battery cell factory that the company says could power military drones, radios, and vehicles.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "bea663f6b951b27e",
+   "title": "South Korea Receives Eighth Production KF-21 Fighter Jet",
+   "link": "https://thedefensepost.com/2026/12/31/south-korea-kf-21-delivery/",
+   "date": "2026-12-31T15:05:59Z",
+   "summary": "South Korea has taken delivery of its eighth production KF-21 Boramae fighter jet, meeting its delivery target for the homegrown jet's first year of production.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "3bd05be3fabbd965",
+   "title": "Ukraine Says Occupied Zaporizhzhia Nuclear Plant Lost Outside Power Twice in a Day",
+   "link": "https://thedefensepost.com/2026/12/31/ukraine-zaporizhzhia-nuclear-plant-power/",
+   "date": "2026-12-31T15:05:51Z",
+   "summary": "Ukraine has said the Russian-occupied Zaporizhzhia nuclear power plant lost all external power twice in one day, leaving emergency diesel generators to run its safety systems.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "nuclear"
+   ]
+  },
+  {
+   "id": "f633db60bdf37124",
+   "title": "China Gives No Details on J-35 Stealth Fighter Sale to Pakistan",
+   "link": "https://thedefensepost.com/2026/12/31/china-j-35-pakistan/",
+   "date": "2026-12-31T15:02:32Z",
+   "summary": "China has declined to give details on any sale of its J-35 stealth fighter to Pakistan, after Pakistan's defense minister said the country would receive the jet.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "5dfbecacf9e07a70",
+   "title": "BAE Systems Rules Out Sabotage in Flooding of First UK Type 26 Frigate",
+   "link": "https://thedefensepost.com/2026/12/31/bae-hms-glasgow-sabotage/",
+   "date": "2026-12-31T15:02:19Z",
+   "summary": "BAE Systems has ruled out sabotage in the flooding of HMS Glasgow, the Royal Navy's first Type 26 anti-submarine frigate, at its Scotstoun shipyard in Glasgow, the company told the UK Defence Journal.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c3f94cc594f69051",
+   "title": "Aselsan Delivers New Batch of Steel Dome Air Defense Systems to Turkish Military",
+   "link": "https://thedefensepost.com/2026/12/31/aselsan-steel-dome-delivery/",
+   "date": "2026-12-31T15:01:53Z",
+   "summary": "Turkey has received a new batch of long-range, medium-altitude, and low-altitude air defense systems and early warning radars from Aselsan for its layered Steel Dome network.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "b8a02159618053b1",
+   "title": "Israel Says It Deployed 1 Million Square Meters of Anti-Drone Netting in 2026",
+   "link": "https://thedefensepost.com/2026/12/31/israel-anti-drone-netting/",
+   "date": "2026-12-31T15:01:41Z",
+   "summary": "Israel’s military deployed more than 1 million square meters (about 10.8 million square feet) of protective netting to defend against drones in 2026, its annual summary shows.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
   {
    "id": "bd224c660e36db0f",
    "title": "British shipbuilder rules out sabotage in HMS Glasgow flood",
@@ -1421,19 +1683,6 @@
    ]
   },
   {
-   "id": "70db18dfbc975011",
-   "title": "Aselsan Signs $549 Million in Production Deals With Turkish Aerospace",
-   "link": "https://thedefensepost.com/2026/12/29/aselsan-turkish-aerospace-production/",
-   "date": "2026-12-29T11:14:27Z",
-   "summary": "Turkish defense electronics maker Aselsan has signed contracts worth $549.3 million with Turkish Aerospace for the serial production of aircraft avionics, radar, and electronic warfare systems.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "8d5433f2b3d1517e",
    "title": "Germany restarts home production of artillery rockets",
    "link": "https://ukdefencejournal.org.uk/germany-restarts-home-production-of-artillery-rockets/",
@@ -1663,19 +1912,6 @@
    ]
   },
   {
-   "id": "f2069d66c2959651",
-   "title": "Inside Greenland’s Role in US and NATO Defense",
-   "link": "https://thedefensepost.com/2026/12/28/inside-greenlands-role-in-us-and-nato-defense/",
-   "date": "2026-12-29T02:43:02Z",
-   "summary": "Greenland is a self-governing Danish territory in the Arctic whose location between North America and Europe makes it central to US missile warning and to NATO's defense of the North Atlantic.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
    "id": "42fe1e2ba1b9868c",
    "title": "Can Trump bomb away Cuba’s drone ambitions?",
    "link": "https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/",
@@ -1798,32 +2034,6 @@
    ]
   },
   {
-   "id": "d7a48b2adb1489f3",
-   "title": "Zelensky Says Russia Is Preparing Strike With About 70 Missiles",
-   "link": "https://thedefensepost.com/2026/12/28/zelensky-russia-70-missiles/",
-   "date": "2026-12-28T15:03:08Z",
-   "summary": "Ukraine's president has warned that Russia is preparing a massive strike with about 70 missiles of various types, citing the country's military intelligence chief.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "3d458fa59472d5a4",
-   "title": "US Marines Fly Neros Archer Attack Drones From Amphibious Ship in Pacific",
-   "link": "https://thedefensepost.com/2026/12/28/us-marines-archer-drones/",
-   "date": "2026-12-28T15:01:44Z",
-   "summary": "US Marines deployed in the Pacific have flown first-person view (FPV) attack drones from an amphibious ship at sea, taking the infantry’s newest strike weapon aboard a warship.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "912a403a029c8d9e",
    "title": "From congressional investigations to a new drone command: 2027 preview",
    "link": "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/",
@@ -1831,19 +2041,6 @@
    "summary": "The Department of Defense will also weigh options for a new homeland base in 2027.",
    "source": "breaking",
    "name": "Breaking Defense",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "36e3e7ed0b4fcd39",
-   "title": "US Eyes Turkish Shipyards to Build Warships as Defense Ties Deepen",
-   "link": "https://thedefensepost.com/2026/12/28/us-eyes-turkish-shipyards-warships/",
-   "date": "2026-12-28T13:30:05Z",
-   "summary": "The US is exploring building warships in Turkish shipyards, a potential expansion of industrial cooperation between the two NATO allies.",
-   "source": "defensepost",
-   "name": "The Defense Post",
    "group": "news",
    "topics": [
     "defence-tech"
@@ -1955,58 +2152,6 @@
    ]
   },
   {
-   "id": "2662c98948d0bda1",
-   "title": "Aurelius Advances Archimedes Laser as US Expands Anti-Drone Weapons",
-   "link": "https://thedefensepost.com/2026/12/28/aurelius-archimedes-us-anti-drone-laser/",
-   "date": "2026-12-28T11:23:01Z",
-   "summary": "Aurelius Systems has secured a $1-million Pentagon contract to advance its Archimedes high-energy laser.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "9d513cc5fc261a1a",
-   "title": "US Navy Taps Moog for Automated Runway Debris Detection Network",
-   "link": "https://thedefensepost.com/2026/12/28/moog-us-navy-runway-debris-detection/",
-   "date": "2026-12-28T11:19:29Z",
-   "summary": "The US Navy has tapped Moog to develop a network that combines radar, aircraft sensors, and ground equipment to detect debris before it can damage aircraft.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "4bb97606a020776c",
-   "title": "Norway Logs Two Russian Airspace Violations as Jet Scrambles More Than Double",
-   "link": "https://thedefensepost.com/2026/12/28/norway-russian-airspace-violations/",
-   "date": "2026-12-28T11:14:21Z",
-   "summary": "Norway has recorded two Russian violations of its airspace in 2026 as its fighter jet scrambles more than doubled from last year, Armed Forces figures published by Forsvarets forum show.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "d692872fbb7f4175",
-   "title": "UK Probes Flooding of First Type 26 Frigate HMS Glasgow at Shipyard",
-   "link": "https://thedefensepost.com/2026/12/28/uk-hms-glasgow-frigate-flooding/",
-   "date": "2026-12-28T11:14:10Z",
-   "summary": "The UK has opened an investigation after HMS Glasgow, the Royal Navy's first Type 26 anti-submarine frigate, took on water at the shipyard where it is being fitted out, the Ministry of Defence told the UK Defence Journal.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "3595768a69f4815f",
    "title": "Lawfare Daily: Ryan Fedasiuk on AI, China, and Export Controls",
    "link": "https://www.lawfaremedia.org/article/lawfare-daily--ryan-fedasiuk-on-ai--china--and-export-controls",
@@ -2031,58 +2176,6 @@
    "group": "law",
    "topics": [
     "law"
-   ]
-  },
-  {
-   "id": "6bfc9f6b317f55dc",
-   "title": "Spain Trains Mauritanian Commandos to Fly Fixed-Wing Drones in the Desert",
-   "link": "https://thedefensepost.com/2026/12/28/spain-mauritania-drone-training/",
-   "date": "2026-12-28T10:18:27Z",
-   "summary": "Spanish special operations instructors have taught Mauritanian commandos to fly fixed-wing drones near Atar, Spain’s Defence Staff said, widening a program that began with rotary-wing models.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "b96e7947dbaa9097",
-   "title": "US Strikes Havana Port Facility It Says Built Cuban Attack Drones",
-   "link": "https://thedefensepost.com/2026/12/28/us-cuba-havana-strike/",
-   "date": "2026-12-28T10:17:46Z",
-   "summary": "The United States has struck a military facility and naval shipyard in the Port of Havana, President Donald Trump said, in its first military attack on Cuba after months of pressure on the communist-run island.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "5d205134eb775106",
-   "title": "Japan Funds Hypersonic Missile That Launches From Beneath the Sea",
-   "link": "https://thedefensepost.com/2026/12/28/japan-submarine-hypersonic-missile/",
-   "date": "2026-12-28T10:17:34Z",
-   "summary": "Japan’s hypersonic missile program is heading underwater.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "415c5e4033a5dadd",
-   "title": "Taiwan Sees Drone Output Topping $600M in 2026, Plans to Buy 50,000 Drones",
-   "link": "https://thedefensepost.com/2026/12/28/taiwan-drone-output-purchases/",
-   "date": "2026-12-28T10:17:07Z",
-   "summary": "Taiwan expects drone industry output to pass $605 million (NT$20 billion) this year and plans public purchases of about 50,000 drones, Economic Affairs Minister Kung Ming-hsin said.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
    ]
   },
   {
@@ -2538,19 +2631,6 @@
    ]
   },
   {
-   "id": "765006fabdfa490c",
-   "title": "Baykar drone takes off from a road and drops live bombs",
-   "link": "https://ukdefencejournal.org.uk/baykar-drone-takes-off-from-a-road-and-drops-live-bombs/",
-   "date": "2026-12-26T14:00:08Z",
-   "summary": "Baykar's 850kg K2 GÖZÜKARA drone has taken off from an unprepared road in 250 metres and dropped live munitions on targets, in tests aimed at operating without runways. The post Baykar drone takes off from a road and drops live bombs first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "7d6e6eb58ef43387",
    "title": "U.S. Warship Spotted off Cuba As Fears of Military Strike Mount",
    "link": "https://www.realcleardefense.com/western-hemisphere/links/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount-2026-12-26",
@@ -2644,19 +2724,6 @@
    ]
   },
   {
-   "id": "00cef30d1ea8586e",
-   "title": "British drone boat MARS drops sonobuoy in payload trial",
-   "link": "https://ukdefencejournal.org.uk/british-drone-boat-mars-drops-sonobuoy-in-payload-trial/",
-   "date": "2026-12-26T13:00:05Z",
-   "summary": "Portsmouth firm SubSea Craft has deployed a sonobuoy from its MARS uncrewed boat, the latest payload proven in its swappable cassette system after a loitering munition. The post British drone boat MARS drops sonobuoy in payload trial first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "7fdb93718e035ce9",
    "title": "U.S. Army wants air-droppable drone defense for its light infantry",
    "link": "https://defence-blog.com/u-s-army-wants-air-droppable-drone-defense-for-its-light-infantry/",
@@ -2667,46 +2734,6 @@
    "group": "news",
    "topics": [
     "defence-tech"
-   ]
-  },
-  {
-   "id": "a84f72195c1bfba4",
-   "title": "German-Ukrainian factory finishes ten thousand drone order",
-   "link": "https://ukdefencejournal.org.uk/german-ukrainian-factory-finishes-ten-thousand-drone-order/",
-   "date": "2026-12-26T12:00:16Z",
-   "summary": "A German-Ukrainian joint venture has built 10,000 Linza 3.0 drones for Ukraine in ten months and plans to increase output fivefold in 2027. The post German-Ukrainian factory finishes ten thousand drone order first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "92a7b2c77cf3547d",
-   "title": "Finnish space intelligence project finishes two years early",
-   "link": "https://ukdefencejournal.org.uk/finnish-space-intelligence-project-finishes-two-years-early/",
-   "date": "2026-12-26T10:00:54Z",
-   "summary": "An ICEYE-led consortium has finished its project in Finland's F-35 industrial programme two years early, linking radar satellites and AI target recognition to NATO command systems. The post Finnish space intelligence project finishes two years early first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "ai-governance",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "fbb3ed3ab728e9f5",
-   "title": "Lockheed’s Stinger replacement hits target in guided test",
-   "link": "https://ukdefencejournal.org.uk/lockheeds-stinger-replacement-hits-target-in-guided-test/",
-   "date": "2026-12-26T09:00:52Z",
-   "summary": "Lockheed Martin's QuadStar missile, its bid to replace Stinger for the US Army, has hit a hot-plate target in its first guided flight test at Dugway in Utah. The post Lockheed’s Stinger replacement hits target in guided test first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "space-missiles"
    ]
   },
   {
@@ -2721,20 +2748,6 @@
    "topics": [
     "nuclear",
     "peacebuilding",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "171af3d7f4cbbfe2",
-   "title": "NATO agency opens route for allies to buy Twister drones",
-   "link": "https://ukdefencejournal.org.uk/nato-agency-opens-route-for-allies-to-buy-twister-drones/",
-   "date": "2026-12-26T08:00:28Z",
-   "summary": "NATO's procurement agency has awarded Quantum Systems a multi-year framework for its Twister short-range reconnaissance drone, letting allies buy it through NSPA. The post NATO agency opens route for allies to buy Twister drones first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "quantum",
     "defence-tech"
    ]
   },
