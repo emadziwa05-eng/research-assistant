@@ -1,6 +1,204 @@
 {
- "updated": "2027-01-01T05:15:19Z",
+ "updated": "2027-01-01T13:13:16Z",
  "items": [
+  {
+   "id": "70c8a3ec84d1722c",
+   "title": "USS John F. Kennedy Nearing Delivery to U.S. Navy",
+   "link": "https://www.realcleardefense.com/us-navy/links/uss-john-f-kennedy-nearing-delivery-to-us-navy-2027-01-01",
+   "date": "2027-01-01T12:49:10Z",
+   "summary": "Alain Servaes, Global Defense The U.S. Navy is moving closer to receiving its second Gerald R. Ford-class aircraft carrier, the future USS John F. Kennedy (CVN 79), following Aircraft...",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "0df9514aa73c6847",
+   "title": "One Million Drones?",
+   "link": "https://www.realcleardefense.com/military-technology/links/one-million-drones-2027-01-01",
+   "date": "2027-01-01T12:49:09Z",
+   "summary": "Anna Ahronheim, The Jerusalem Post The IDF may be thinking too small about robotic warfare - analysis",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "aa2f992e53d074b6",
+   "title": "U.S. Army Sets Up $150M for WWII-Era Ammunition Plant in Virginia",
+   "link": "https://www.realcleardefense.com/us-army/links/us-army-sets-up-150m-for-wwii-era-ammunition-plant-in-virginia-2027-01-01",
+   "date": "2027-01-01T12:49:09Z",
+   "summary": "Defence Blog The U.S. Army awarded BAE Systems a contract worth up to $150 million for services and modernization at Virginia's Radford Army Ammunition Plant.",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "conventional"
+   ]
+  },
+  {
+   "id": "7dac45c657512dd9",
+   "title": "Ukrainian drone maker teases what may be a new interceptor",
+   "link": "https://defence-blog.com/ukrainian-drone-maker-teases-what-may-be-a-new-interceptor/",
+   "date": "2027-01-01T12:46:49Z",
+   "summary": "The founder of Ukrainian drone maker SkyFall has shown the public a new missile-like weapon for the first time, posting a photo of it just before New Year with a two-word caption that left everyone guessing about its purpose. “Coming soon…” was all Ihor Rybakov wrote on X alongside the image. It…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "87ff39be5a6ab51a",
+   "title": "Danish pilots drop bombs from Norwegian stealth jets",
+   "link": "https://ukdefencejournal.org.uk/danish-pilots-drop-bombs-from-norwegian-stealth-jets/",
+   "date": "2027-01-01T12:17:22Z",
+   "summary": "Danish pilots flew Norwegian F-35s and dropped Danish bombs on the Weapons Instructor Course, testing a European deal to share jets, weapons and ground crews. The post Danish pilots drop bombs from Norwegian stealth jets first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "4938865c09124aee",
+   "title": "Rocket Kick Frees Turkish Attack Drone From the Runway",
+   "link": "https://thedefensepost.com/2027/01/01/rocket-kick-frees-turkish-attack-drone-from-the-runway/",
+   "date": "2027-01-01T11:35:02Z",
+   "summary": "Turkey’s MIZRAK attack drone no longer needs a runway to get off the ground.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ea230d61d5a25722",
+   "title": "South Korea Finishes Developing Unmanned Scout Vehicle to Lead Armored Units",
+   "link": "https://thedefensepost.com/2027/01/01/south-korea-finishes-developing-unmanned-scout-vehicle-to-lead-armored-units/",
+   "date": "2027-01-01T11:35:02Z",
+   "summary": "South Korea has completed development of an unmanned reconnaissance vehicle designed to scout ahead of tanks and other maneuver forces in mechanized units, the Defense Acquisition Program Administration said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "9d67eb716cd33bca",
+   "title": "Israel Puts Upgraded Iron Dome Through Drone, Cruise Missile Test",
+   "link": "https://thedefensepost.com/2027/01/01/israel-puts-upgraded-iron-dome-through-drone-cruise-missile-test/",
+   "date": "2027-01-01T11:35:02Z",
+   "summary": "Israel’s Defense Ministry and Rafael Advanced Defense Systems have tested an upgraded Iron Dome against simulated drones, cruise missiles, and rockets, adding capabilities drawn from lessons of the war, the ministry said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "6ac392803b317af9",
+   "title": "India Says Drone Intrusions From Pakistan Border Reached 1,394 in 2026",
+   "link": "https://thedefensepost.com/2027/01/01/india-says-drone-intrusions-from-pakistan-border-reached-1394-in-2026/",
+   "date": "2027-01-01T11:35:02Z",
+   "summary": "India has recorded 1,394 drone intrusions along its western border with Pakistan in 2026 and brought down 261 of them, its Defense Ministry said in its annual review.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c00f409357753173",
+   "title": "Moog test-fires light drone-killer system for U.S. Army",
+   "link": "https://defence-blog.com/moog-test-fires-light-drone-killer-system-for-u-s-army/",
+   "date": "2027-01-01T09:44:56Z",
+   "summary": "American defense company Moog has test-fired a new air defense system that can switch between three different guns and ride on one of the U.S. Army’s lightest trucks, aiming to protect infantry from drones. The system, called MR SLED, fired an M240 machine gun, a .50-caliber M2 machine gun and a 30…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "9a44e1783929bf85",
+   "title": "Zelenskyy: Ukraine negotiating for 100 new F-16 fighter jets",
+   "link": "https://defence-blog.com/zelenskyy-ukraine-negotiating-for-100-new-f-16-fighter-jets/",
+   "date": "2027-01-01T09:36:42Z",
+   "summary": "Ukraine is negotiating with the United States for 100 new F-16 fighter jets and expects its first Swedish Gripens to arrive in February, President Volodymyr Zelenskyy said in his New Year’s address. Zelenskyy mentioned the talks while describing how Ukrainian soldiers freed from Russian captivity…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "4bf3945a51838cc2",
+   "title": "Ukraine extends FP-7 ballistic missile range to 400 km",
+   "link": "https://defence-blog.com/ukraine-extends-fp-7-ballistic-missile-range-to-400-km/",
+   "date": "2027-01-01T09:32:25Z",
+   "summary": "Ukraine’s Fire Point has extended the range of its FP-7 ballistic missile to 400 km (250 miles) and is now testing the longer-reaching version, company CEO Iryna Terekh said in a new interview. The figure is a sharp increase for a missile that Fire Point has until now listed with a range of up to…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "a3032a827aa1967f",
+   "title": "Ukraine says Russia broke New Year truce more than 5,700 times",
+   "link": "https://defence-blog.com/ukraine-says-russia-broke-new-year-truce-more-than-5700-times/",
+   "date": "2027-01-01T09:26:04Z",
+   "summary": "Russian forces have killed six civilians and wounded 15 others since a New Year ceasefire took effect, Ukraine’s General Staff said Friday, counting 5,726 violations in the first 33 hours of a truce that was meant to silence the front for two days. The tally runs through 8 a.m. on January 1 and…",
+   "source": "defenceblog",
+   "name": "Defence Blog",
+   "group": "news",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
+   "id": "6dac956d078d6f9b",
+   "title": "Old Advice on Technology for a New Year",
+   "link": "https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/",
+   "date": "2027-01-01T09:00:09Z",
+   "summary": "Editor’s Note: Cogs of War proudly deals in the specifics of defense technology and the defense industrial base. Our authors dive into legislation, technical specifications, engineering challenges, funding lines, finance, trade regulations, and more. We believe that these details, and the tensions…",
+   "source": "wotr",
+   "name": "War on the Rocks",
+   "group": "news",
+   "topics": [
+    "sti",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "a1ff3473359ead0e",
+   "title": "American aircraft destroys Iranian mine-laying drone boat",
+   "link": "https://ukdefencejournal.org.uk/american-aircraft-destroys-iranian-mine-laying-drone-boat/",
+   "date": "2027-01-01T06:00:24Z",
+   "summary": "U.S. forces watched the IRGC launch a sea drone into the Strait of Hormuz and destroyed it from the air before it could lay any mines, according to CENTCOM. The post American aircraft destroys Iranian mine-laying drone boat first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
   {
    "id": "155f1feee3de14ac",
    "title": "Turkey Orders More Tayfun Ballistic Missiles From Roketsan",
@@ -1534,58 +1732,6 @@
    ]
   },
   {
-   "id": "d1fdd12fa25b4cc8",
-   "title": "Canada Weighs Enlarging River-Class Destroyer Hull: Report",
-   "link": "https://thedefensepost.com/2026/12/29/canada-river-class-destroyer-hull/",
-   "date": "2026-12-29T14:43:49Z",
-   "summary": "Canada's navy chief has said the country's new River-class destroyers could end up longer and wider than planned, as the navy and its industry partners review a design already in production.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "42f805f3a9f45f59",
-   "title": "Ukraine Overhauls Defense Industry Reviews to Speed Up Production Planning",
-   "link": "https://thedefensepost.com/2026/12/29/ukraine-overhauls-defense-industry-review/",
-   "date": "2026-12-29T14:16:32Z",
-   "summary": "Ukraine has approved a new framework for assessing its domestic defense industry, seeking to accelerate wartime decision-making.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "34cf804bdeda59c2",
-   "title": "Chinese Military Drone Flies Around Taiwan in Seven-Hour Flight, Map Shows",
-   "link": "https://thedefensepost.com/2026/12/29/taiwan-chinese-military-drone/",
-   "date": "2026-12-29T14:15:24Z",
-   "summary": "A Chinese military drone flew most of the way around Taiwan on Monday, a map released by the island’s defense ministry shows.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "032065b3cb35dbd7",
-   "title": "US Navy Pulls First Legacy Radar Array From Destroyer in SPY-6 Backfit",
-   "link": "https://thedefensepost.com/2026/12/29/us-navy-spy-6-backfit/",
-   "date": "2026-12-29T14:15:20Z",
-   "summary": "The US Navy has removed the first of four legacy radar arrays from destroyer USS Pinckney, starting the first refit of an in-service Arleigh Burke-class ship with Raytheon's SPY-6 radar.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "239bdb5b0ce74446",
    "title": "U.S. Navy flies Stingray drone tanker to Patuxent River",
    "link": "https://ukdefencejournal.org.uk/u-s-navy-flies-stingray-drone-tanker-to-patuxent-river/",
@@ -2602,32 +2748,6 @@
    ]
   },
   {
-   "id": "892e8715b0d47ef1",
-   "title": "Swiss sensors track drone in three dimensions by sound",
-   "link": "https://ukdefencejournal.org.uk/swiss-sensors-track-drone-in-three-dimensions-by-sound/",
-   "date": "2026-12-26T19:00:00Z",
-   "summary": "Swiss start-up Askalon Industries has released footage of four JUNO acoustic sensors tracking an FPV drone in 3D to within about 5 metres of its GPS position using sound alone. The post Swiss sensors track drone in three dimensions by sound first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "bb50f07190c79140",
-   "title": "British frigate takes on ‘some water’ at Glasgow shipyard",
-   "link": "https://ukdefencejournal.org.uk/british-frigate-takes-on-some-water-at-glasgow-shipyard/",
-   "date": "2026-12-26T18:05:03Z",
-   "summary": "Fire crews were called to BAE Systems' Scotstoun yard on Boxing Day after the first of the Type 26 frigates took on water overnight, as first reported by Craig Williams of The Herald. The post British frigate takes on ‘some water’ at Glasgow shipyard first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "7d6e6eb58ef43387",
    "title": "U.S. Warship Spotted off Cuba As Fears of Military Strike Mount",
    "link": "https://www.realcleardefense.com/western-hemisphere/links/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount-2026-12-26",
@@ -3412,32 +3532,6 @@
    ]
   },
   {
-   "id": "95c3fb9b7cacc8ca",
-   "title": "10 companies to compete for U.S. order of 60,000 attack drones",
-   "link": "https://defence-blog.com/10-companies-to-compete-for-u-s-order-of-60000-attack-drones/",
-   "date": "2026-12-23T08:40:24Z",
-   "summary": "Ten companies will compete at a military base in Virginia next year for a U.S. order of about 60,000 small attack drones, with four of them entering both parts of the contest, according to the U.S. Department of War’s Drone Dominance Program. The list of competitors for the program’s third round…",
-   "source": "defenceblog",
-   "name": "Defence Blog",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "c4f146ce262b0ed8",
-   "title": "Mission Master UGV clears safety test for U.S. Army program",
-   "link": "https://defence-blog.com/mission-master-ugv-clears-safety-test-for-u-s-army-program/",
-   "date": "2026-12-23T08:32:32Z",
-   "summary": "American Rheinmetall says its Mission Master SP, an unmanned ground vehicle built to carry supplies to frontline troops and bring wounded soldiers back, has completed a “successful safety evaluation” in a U.S. Army competition. The company announced the result on social media on Tuesday, saying the…",
-   "source": "defenceblog",
-   "name": "Defence Blog",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "69a98bd243c7830d",
    "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
    "link": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
@@ -3521,32 +3615,6 @@
    ]
   },
   {
-   "id": "b3933401b61fdd3a",
-   "title": "Pentagon seeks more suppliers for armor on C-130 Hercules aircraft",
-   "link": "https://defence-blog.com/pentagon-seeks-more-suppliers-for-armor-on-c-130-hercules-aircraft/",
-   "date": "2026-12-22T15:49:59Z",
-   "summary": "The U.S. military is looking for more companies that can supply armor for the C-130 Hercules, asking industry on Tuesday who else could make a panel that protects the transport plane from small arms fire and fragments. The Defense Logistics Agency, which buys spare parts for all the services…",
-   "source": "defenceblog",
-   "name": "Defence Blog",
-   "group": "news",
-   "topics": [
-    "conventional"
-   ]
-  },
-  {
-   "id": "b11388972e15c407",
-   "title": "U.S. Navy destroyer USS Mustin returns to Japan after 252-day patrol",
-   "link": "https://defence-blog.com/u-s-navy-destroyer-uss-mustin-returns-to-japan-after-252-day-patrol/",
-   "date": "2026-12-22T15:42:40Z",
-   "summary": "The U.S. Navy destroyer USS Mustin (DDG 89) returned to its base in Yokosuka, Japan, on Tuesday after a 252-day patrol that covered more than 40,000 nautical miles (74,000 km, or 46,000 miles), a distance equal to nearly two trips around the world. The ship left on April 14, only three weeks after…",
-   "source": "defenceblog",
-   "name": "Defence Blog",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "2e89d02e56362a92",
    "title": "SIPRI co-hosts event on EU–UN cooperation in civilian crisis management",
    "link": "https://www.sipri.org/news/2026/sipri-co-hosts-event-eu-un-cooperation-civilian-crisis-management",
@@ -3556,19 +3624,6 @@
    "name": "SIPRI",
    "group": "institute",
    "topics": []
-  },
-  {
-   "id": "951b626a30e795f8",
-   "title": "British jet-electric drone is going to Ukraine for testing",
-   "link": "https://defence-blog.com/british-jet-electric-drone-is-going-to-ukraine-for-testing/",
-   "date": "2026-12-22T15:29:18Z",
-   "summary": "A British drone designed to lift up to 400 kg (882 pounds), enough to carry wounded soldiers or heavy supplies, will be tested in Ukraine and adapted for front-line use under a new agreement between its maker and a Ukrainian drone company. Hybrid Drones Limited and Gurzuf Defence announced the deal…",
-   "source": "defenceblog",
-   "name": "Defence Blog",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
   },
   {
    "id": "97434e530c96d1a6",

@@ -2,23 +2,23 @@
  "id": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2027-01-01T05:15:19Z",
- "total": 173,
+ "updated": "2027-01-01T13:13:16Z",
+ "total": 184,
  "sources": 14,
  "topics": {
-  "space-missiles": 51,
-  "defence-tech": 121,
+  "defence-tech": 129,
+  "conventional": 3,
+  "space-missiles": 54,
+  "peacebuilding": 7,
+  "sti": 4,
   "nuclear": 12,
-  "peacebuilding": 6,
   "cbw": 3,
   "transfers": 4,
-  "conventional": 2,
   "law": 7,
   "disarmament": 2,
   "ai-governance": 6,
   "ai-military": 2,
   "quantum": 1,
-  "sti": 3,
   "cyber": 1,
   "dual-use": 1
  },
@@ -65,6 +65,19 @@
    ]
   },
   {
+   "id": "aa2f992e53d074b6",
+   "title": "U.S. Army Sets Up $150M for WWII-Era Ammunition Plant in Virginia",
+   "link": "https://www.realcleardefense.com/us-army/links/us-army-sets-up-150m-for-wwii-era-ammunition-plant-in-virginia-2027-01-01",
+   "date": "2027-01-01T12:49:09Z",
+   "summary": "Defence Blog The U.S. Army awarded BAE Systems a contract worth up to $150 million for services and modernization at Virginia's Radford Army Ammunition Plant.",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "conventional"
+   ]
+  },
+  {
    "id": "9cdf7b576224b0e1",
    "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
    "link": "http://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine-0",
@@ -88,19 +101,6 @@
    "group": "un",
    "topics": [
     "peacebuilding"
-   ]
-  },
-  {
-   "id": "b3e78dd8df2adbea",
-   "title": "Putin Admits Russian Missile Strayed Into Finland",
-   "link": "https://www.realcleardefense.com/russia/links/putin-admits-russian-missile-strayed-into-finland-2026-12-30",
-   "date": "2026-12-30T11:44:09Z",
-   "summary": "Craig Langford, UKDJ Russian President Vladimir Putin has acknowledged that the cruise missile intercepted by the Finnish Air Force over North Ostrobothnia on 23 December was Russian",
-   "source": "realcleardefense",
-   "name": "RealClearDefense",
-   "group": "news",
-   "topics": [
-    "space-missiles"
    ]
   }
  ],
@@ -245,6 +245,32 @@
   ],
   "news": [
    {
+    "id": "13591af27c810149",
+    "title": "U.S. Army sets up $150M for WWII-era ammunition plant in Virginia",
+    "link": "https://defence-blog.com/u-s-army-sets-up-150m-for-wwii-era-ammunition-plant-in-virginia/",
+    "date": "2026-12-31T11:01:45Z",
+    "summary": "The U.S. Army has awarded BAE Systems a contract worth up to $150 million for services and upgrades at the Radford Army Ammunition Plant in Virginia, the site that makes propellant for much of the American military’s ammunition. The agreement runs through December 31, 2027. It was signed on…",
+    "source": "defenceblog",
+    "name": "Defence Blog",
+    "group": "news",
+    "topics": [
+     "conventional"
+    ]
+   },
+   {
+    "id": "b3e78dd8df2adbea",
+    "title": "Putin Admits Russian Missile Strayed Into Finland",
+    "link": "https://www.realcleardefense.com/russia/links/putin-admits-russian-missile-strayed-into-finland-2026-12-30",
+    "date": "2026-12-30T11:44:09Z",
+    "summary": "Craig Langford, UKDJ Russian President Vladimir Putin has acknowledged that the cruise missile intercepted by the Finnish Air Force over North Ostrobothnia on 23 December was Russian",
+    "source": "realcleardefense",
+    "name": "RealClearDefense",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
     "id": "b7f13487439a263c",
     "title": "UN Chief Condemns US Strike on Cuba at Emergency Security Council Meeting",
     "link": "https://thedefensepost.com/2026/12/30/un-chief-condemns-us-strike-on-cuba-at-emergency-security-council-meeting/",
@@ -382,36 +408,6 @@
     "topics": [
      "nuclear",
      "space-missiles"
-    ]
-   },
-   {
-    "id": "b46ab2d9530008f0",
-    "title": "Russian Strikes Before New Year Truce Leave 223 Miners Underground, Ukraine Says",
-    "link": "https://thedefensepost.com/2026/12/30/russian-strikes-before-new-year-truce-leave-223-miners-underground-ukraine-says/",
-    "date": "2026-12-30T06:46:02Z",
-    "summary": "Russia has struck Kyiv and other Ukrainian cities with ballistic missiles and drones hours before a New Year's ceasefire, blacking out Kryvyi Rih and leaving 223 miners underground, Ukrainian officials said.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "peacebuilding",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "cdf276651578bbb2",
-    "title": "CH-NFIRE: Space-Based Interceptor Testing and the Arms Race in Orbit",
-    "link": "https://www.realcleardefense.com/china/links/ch-nfire-space-based-interceptor-testing-and-the-arms-race-in-orbit-2026-12-29",
-    "date": "2026-12-29T05:12:10Z",
-    "summary": "FPRI ... the Chinese test seems to have gone a step further than any previous experiment, firing a projectile from an orbiting satellite towards a missile target.",
-    "source": "realcleardefense",
-    "name": "RealClearDefense",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "disarmament",
-     "defence-tech"
     ]
    }
   ]
