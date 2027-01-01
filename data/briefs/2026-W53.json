@@ -2,14 +2,14 @@
  "id": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2027-01-01T13:13:16Z",
- "total": 184,
+ "updated": "2027-01-01T20:54:34Z",
+ "total": 185,
  "sources": 14,
  "topics": {
   "defence-tech": 129,
   "conventional": 3,
   "space-missiles": 54,
-  "peacebuilding": 7,
+  "peacebuilding": 8,
   "sti": 4,
   "nuclear": 12,
   "cbw": 3,
@@ -78,6 +78,19 @@
    ]
   },
   {
+   "id": "b4b5bbd11f199546",
+   "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+   "date": "2026-12-31T12:00:00Z",
+   "summary": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+   "source": "un-news",
+   "name": "UN News: Peace and Security",
+   "group": "un",
+   "topics": [
+    "peacebuilding"
+   ]
+  },
+  {
    "id": "9cdf7b576224b0e1",
    "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
    "link": "http://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine-0",
@@ -88,19 +101,6 @@
    "group": "un",
    "topics": [
     "nuclear"
-   ]
-  },
-  {
-   "id": "052a73b138a4f2da",
-   "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
-   "date": "2026-12-30T12:00:00Z",
-   "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.",
-   "source": "un-news",
-   "name": "UN News: Peace and Security",
-   "group": "un",
-   "topics": [
-    "peacebuilding"
    ]
   }
  ],
@@ -117,6 +117,19 @@
     "group": "un",
     "topics": [
      "nuclear"
+    ]
+   },
+   {
+    "id": "052a73b138a4f2da",
+    "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+    "date": "2026-12-30T12:00:00Z",
+    "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.",
+    "source": "un-news",
+    "name": "UN News: Peace and Security",
+    "group": "un",
+    "topics": [
+     "peacebuilding"
     ]
    },
    {
