@@ -2,40 +2,27 @@
  "id": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2026-12-31T20:54:38Z",
- "total": 172,
+ "updated": "2027-01-01T05:15:19Z",
+ "total": 173,
  "sources": 14,
  "topics": {
-  "space-missiles": 53,
-  "defence-tech": 120,
+  "space-missiles": 51,
+  "defence-tech": 121,
+  "nuclear": 12,
   "peacebuilding": 6,
   "cbw": 3,
-  "transfers": 6,
-  "nuclear": 10,
+  "transfers": 4,
   "conventional": 2,
   "law": 7,
   "disarmament": 2,
   "ai-governance": 6,
   "ai-military": 2,
   "quantum": 1,
-  "dual-use": 2,
   "sti": 3,
-  "cyber": 1
+  "cyber": 1,
+  "dual-use": 1
  },
  "leading": [
-  {
-   "id": "b3e78dd8df2adbea",
-   "title": "Putin Admits Russian Missile Strayed Into Finland",
-   "link": "https://www.realcleardefense.com/russia/links/putin-admits-russian-missile-strayed-into-finland-2026-12-30",
-   "date": "2026-12-30T11:44:09Z",
-   "summary": "Craig Langford, UKDJ Russian President Vladimir Putin has acknowledged that the cruise missile intercepted by the Finnish Air Force over North Ostrobothnia on 23 December was Russian",
-   "source": "realcleardefense",
-   "name": "RealClearDefense",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
   {
    "id": "4e36c951066726ef",
    "title": "Fleet of French warships destroy drones off coast",
@@ -101,6 +88,19 @@
    "group": "un",
    "topics": [
     "peacebuilding"
+   ]
+  },
+  {
+   "id": "b3e78dd8df2adbea",
+   "title": "Putin Admits Russian Missile Strayed Into Finland",
+   "link": "https://www.realcleardefense.com/russia/links/putin-admits-russian-missile-strayed-into-finland-2026-12-30",
+   "date": "2026-12-30T11:44:09Z",
+   "summary": "Craig Langford, UKDJ Russian President Vladimir Putin has acknowledged that the cruise missile intercepted by the Finnish Air Force over North Ostrobothnia on 23 December was Russian",
+   "source": "realcleardefense",
+   "name": "RealClearDefense",
+   "group": "news",
+   "topics": [
+    "space-missiles"
    ]
   }
  ],
@@ -245,32 +245,6 @@
   ],
   "news": [
    {
-    "id": "77923393d18a8bf4",
-    "title": "Putin Admits Missile Downed Over Finland Was Russian, Blames Malfunction",
-    "link": "https://thedefensepost.com/2026/12/29/putin-missile-finland-malfunction/",
-    "date": "2026-12-29T12:04:16Z",
-    "summary": "Russia's president has acknowledged that the cruise missile Finland shot down last week was Russian and entered Finnish airspace because of a technical malfunction, Finland's presidential office said.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles"
-    ]
-   },
-   {
-    "id": "d7797bf00aed0de7",
-    "title": "Putin admits Russian missile strayed into Finland",
-    "link": "https://ukdefencejournal.org.uk/putin-admits-russian-missile-strayed-into-finland/",
-    "date": "2026-12-28T20:25:47Z",
-    "summary": "Vladimir Putin has admitted the cruise missile shot down over Finland last week was Russian, after pro-Kremlin commentators and accounts online insisted it was a Ukrainian provocation. The post Putin admits Russian missile strayed into Finland first appeared on UK Defence Journal .",
-    "source": "ukdj",
-    "name": "UK Defence Journal",
-    "group": "news",
-    "topics": [
-     "space-missiles"
-    ]
-   },
-   {
     "id": "b7f13487439a263c",
     "title": "UN Chief Condemns US Strike on Cuba at Emergency Security Council Meeting",
     "link": "https://thedefensepost.com/2026/12/30/un-chief-condemns-us-strike-on-cuba-at-emergency-security-council-meeting/",
@@ -298,6 +272,19 @@
     ]
    },
    {
+    "id": "d7797bf00aed0de7",
+    "title": "Putin admits Russian missile strayed into Finland",
+    "link": "https://ukdefencejournal.org.uk/putin-admits-russian-missile-strayed-into-finland/",
+    "date": "2026-12-28T20:25:47Z",
+    "summary": "Vladimir Putin has admitted the cruise missile shot down over Finland last week was Russian, after pro-Kremlin commentators and accounts online insisted it was a Ukrainian provocation. The post Putin admits Russian missile strayed into Finland first appeared on UK Defence Journal .",
+    "source": "ukdj",
+    "name": "UK Defence Journal",
+    "group": "news",
+    "topics": [
+     "space-missiles"
+    ]
+   },
+   {
     "id": "c8df997cbdb32bac",
     "title": "Ukraine reveals secret strikes on Russian Iskander launchers",
     "link": "https://defence-blog.com/ukraine-reveals-secret-strikes-on-russian-iskander-launchers/",
@@ -309,6 +296,20 @@
     "topics": [
      "space-missiles",
      "defence-tech"
+    ]
+   },
+   {
+    "id": "70c9ed28abff32a2",
+    "title": "Outer Space Treaty: The Ban on Nuclear Weapons in Orbit That Comes With No Inspectors",
+    "link": "https://thedefensepost.com/2026/12/31/outer-space-treaty-the-ban-on-nuclear-weapons-in-orbit-that-comes-with-no-inspectors/",
+    "date": "2027-01-01T02:30:02Z",
+    "summary": "The Outer Space Treaty is the 1967 agreement that bans nuclear weapons and other weapons of mass destruction from orbit, and it remains the basic law for everything countries do in space.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "nuclear",
+     "space-missiles"
     ]
    },
    {

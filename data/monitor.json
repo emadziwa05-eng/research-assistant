@@ -1,6 +1,164 @@
 {
- "updated": "2026-12-31T20:54:38Z",
+ "updated": "2027-01-01T05:15:19Z",
  "items": [
+  {
+   "id": "155f1feee3de14ac",
+   "title": "Turkey Orders More Tayfun Ballistic Missiles From Roketsan",
+   "link": "https://thedefensepost.com/2026/12/31/turkey-orders-more-tayfun-ballistic-missiles-from-roketsan/",
+   "date": "2027-01-01T04:26:02Z",
+   "summary": "Turkey has signed a second serial production contract with Roketsan for its Tayfun ballistic missile, with the aim of building the missile in larger numbers.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "fb93112ee4a31958",
+   "title": "Kim Says North Korea’s New Air Defense Missiles Intercepted Ballistic Missiles",
+   "link": "https://thedefensepost.com/2026/12/31/kim-says-north-koreas-new-air-defense-missiles-intercepted-ballistic-missiles/",
+   "date": "2027-01-01T04:20:02Z",
+   "summary": "North Korea’s leader has claimed a breakthrough in missile defense, saying new air defense missiles intercepted various ballistic missiles with “very high accuracy” in a recent test, state media said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "0dc6bed5b3c083ff",
+   "title": "Pakistan Says Drone-Backed Militant Assault Left 18 Soldiers Dead in Balochistan",
+   "link": "https://thedefensepost.com/2026/12/31/pakistan-says-drone-backed-militant-assault-left-18-soldiers-dead-in-balochistan/",
+   "date": "2027-01-01T04:20:02Z",
+   "summary": "Pakistan’s military has said 18 soldiers were killed when militants using armed quadcopters attacked a border post in Balochistan province near the Afghan frontier.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ceb85785a9e5660a",
+   "title": "General Atomics Wins $29.7M US Navy Deal for Carrier Enterprise Launch, Arresting Gear",
+   "link": "https://thedefensepost.com/2026/12/31/general-atomics-wins-29-7m-us-navy-deal-for-carrier-enterprise-launch-arresting-gear/",
+   "date": "2027-01-01T04:14:02Z",
+   "summary": "General Atomics has received a $29.7-million US Navy contract modification to store launch and recovery equipment for the future aircraft carrier USS Enterprise and replace obsolete parts.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "b08c9e29e6cc2b7a",
+   "title": "Poland Starts Delivering FlyEye Recon Drones to K2 Tank Battalions",
+   "link": "https://thedefensepost.com/2026/12/31/poland-starts-delivering-flyeye-recon-drones-to-k2-tank-battalions/",
+   "date": "2027-01-01T04:08:02Z",
+   "summary": "Poland has begun delivering FlyEye reconnaissance drones to the scout platoons of its K2 Black Panther tank battalions, the country’s Armament Agency said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "1b77237fda2b37ac",
+   "title": "Turkey’s Bayraktar TB3 Naval Drone Fires TOLUN F Guided Munition for First Time",
+   "link": "https://thedefensepost.com/2026/12/31/turkeys-bayraktar-tb3-naval-drone-fires-tolun-f-guided-munition-for-first-time/",
+   "date": "2027-01-01T04:08:02Z",
+   "summary": "Turkey’s Bayraktar TB3, a drone built for naval operations, has fired Aselsan‘s TOLUN F guided munition for the first time and hit its target, the company said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d784c19f3f09a5fe",
+   "title": "Automated K9A2 Howitzer Clears Combat Trials, Needing 40% Fewer Soldiers",
+   "link": "https://thedefensepost.com/2026/12/31/automated-k9a2-howitzer-clears-combat-trials-needing-40-fewer-soldiers/",
+   "date": "2027-01-01T04:08:02Z",
+   "summary": "South Korea’s newest howitzer is built to do more of the work by itself.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ca6f74aaaa3fa5de",
+   "title": "Turkey’s KAAN Tucks In Its Wheels for the First Time, Then Flies Higher and Faster",
+   "link": "https://thedefensepost.com/2026/12/31/turkeys-kaan-tucks-in-its-wheels-for-the-first-time-then-flies-higher-and-faster/",
+   "date": "2027-01-01T04:08:02Z",
+   "summary": "Turkey’s newest KAAN stealth fighter has pulled up its landing gear.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "70c9ed28abff32a2",
+   "title": "Outer Space Treaty: The Ban on Nuclear Weapons in Orbit That Comes With No Inspectors",
+   "link": "https://thedefensepost.com/2026/12/31/outer-space-treaty-the-ban-on-nuclear-weapons-in-orbit-that-comes-with-no-inspectors/",
+   "date": "2027-01-01T02:30:02Z",
+   "summary": "The Outer Space Treaty is the 1967 agreement that bans nuclear weapons and other weapons of mass destruction from orbit, and it remains the basic law for everything countries do in space.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "nuclear",
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "78472318bcea1271",
+   "title": "NATO Nuclear Sharing: Allies Fly the Jets, but Only a US President Can Release the Bombs",
+   "link": "https://thedefensepost.com/2026/12/31/nato-nuclear-sharing-allies-fly-the-jets-but-only-a-us-president-can-release-the-bombs/",
+   "date": "2027-01-01T02:21:02Z",
+   "summary": "NATO nuclear sharing is the arrangement under which the United States keeps nuclear bombs at air bases in Europe and some allies provide the jets and crews trained to drop them in a war.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "nuclear"
+   ]
+  },
+  {
+   "id": "4f0df1d781cf475a",
+   "title": "Czech Republic buys new missiles for its Gripen fighters",
+   "link": "https://ukdefencejournal.org.uk/czech-republic-buys-new-missiles-for-its-gripen-fighters/",
+   "date": "2026-12-31T23:00:19Z",
+   "summary": "The Czech Republic has signed a contract with Diehl Defence for IRIS-T air-to-air missiles to arm its Gripen fighters. The post Czech Republic buys new missiles for its Gripen fighters first appeared on UK Defence Journal .",
+   "source": "ukdj",
+   "name": "UK Defence Journal",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "106161e7a7c61e85",
+   "title": "Saudi-Pakistan Defense Pact: The Nuclear Question Riyadh and Islamabad Leave Open",
+   "link": "https://thedefensepost.com/2026/12/31/saudi-pakistan-defense-pact-the-nuclear-question-riyadh-and-islamabad-leave-open/",
+   "date": "2026-12-31T21:48:02Z",
+   "summary": "The Saudi-Pakistan defense pact is the Strategic Mutual Defense Agreement that Saudi Arabia and Pakistan signed in Riyadh in September 2025, pledging that aggression against either country would be treated as aggression against both.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "nuclear"
+   ]
+  },
   {
    "id": "7ff657127dff1abe",
    "title": "American destroyer downs twelve drones and four missiles",
@@ -1428,20 +1586,6 @@
    ]
   },
   {
-   "id": "1518d330a4bbba86",
-   "title": "Poland’s Tusk Warns Russia Trying to Divide NATO Over Drone, Missile Incursions",
-   "link": "https://thedefensepost.com/2026/12/29/poland-russia-divide-nato/",
-   "date": "2026-12-29T14:13:44Z",
-   "summary": "Poland has warned Russia is trying to split NATO by treating allies differently, after Moscow acknowledged that a missile that entered Finland was Russian but denied a drone that crashed in Poland was.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
    "id": "239bdb5b0ce74446",
    "title": "U.S. Navy flies Stingray drone tanker to Patuxent River",
    "link": "https://ukdefencejournal.org.uk/u-s-navy-flies-stingray-drone-tanker-to-patuxent-river/",
@@ -1509,60 +1653,6 @@
    ]
   },
   {
-   "id": "8e39ea1298029cc1",
-   "title": "South Korea Retires Last of Its First Homebuilt Ulsan-Class Frigates",
-   "link": "https://thedefensepost.com/2026/12/29/south-korea-ulsan-frigates/",
-   "date": "2026-12-29T12:53:07Z",
-   "summary": "South Korea has retired the last two of its first generation of domestically built frigates, completing the navy's switch to newer guided-missile frigates for its regional fleets.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "ae73045ed21ddc42",
-   "title": "Zelensky Says Large NASAMS Interceptor Package for Ukraine Held Up",
-   "link": "https://thedefensepost.com/2026/12/29/zelensky-nasams-interceptor-package/",
-   "date": "2026-12-29T12:52:06Z",
-   "summary": "Ukraine's president has said a large promised package of interceptor missiles for its NASAMS air defense systems has still not arrived, as Kyiv braces for a Russian strike with about 70 missiles.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "1bf764305d0811a7",
-   "title": "Turkish Ballistic Missile That Hunts Moving Targets Enters Service",
-   "link": "https://thedefensepost.com/2026/12/29/turkey-tayfun-block-3/",
-   "date": "2026-12-29T12:51:59Z",
-   "summary": "Turkey’s Tayfun ballistic missile has picked up a new habit, chasing targets that refuse to sit still. Roketsan said on Monday that the missile’s Block 3 version passed its live-fire acceptance tests, while the older Block 2 was fired in a salvo.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "62b3c3108906965c",
-   "title": "Ukraine Seeks Drone Defenses for Its Growing Fleet of Ground Robots",
-   "link": "https://thedefensepost.com/2026/12/29/ukraine-ground-robot-drone-defenses/",
-   "date": "2026-12-29T12:29:29Z",
-   "summary": "Ukraine is developing active protection systems for its ground robots as the platforms take on more missions and face growing threats from Russian drones.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "000ce26d44409dbe",
    "title": "Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful",
    "link": "https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=100-internatonal-law-experts-cuba",
@@ -1573,19 +1663,6 @@
    "group": "law",
    "topics": [
     "law"
-   ]
-  },
-  {
-   "id": "77923393d18a8bf4",
-   "title": "Putin Admits Missile Downed Over Finland Was Russian, Blames Malfunction",
-   "link": "https://thedefensepost.com/2026/12/29/putin-missile-finland-malfunction/",
-   "date": "2026-12-29T12:04:16Z",
-   "summary": "Russia's president has acknowledged that the cruise missile Finland shot down last week was Russian and entered Finnish airspace because of a technical malfunction, Finland's presidential office said.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
    ]
   },
   {
@@ -1613,73 +1690,6 @@
    "group": "un",
    "topics": [
     "space-missiles"
-   ]
-  },
-  {
-   "id": "c6a7b9b22d8c0a56",
-   "title": "US Widens Arms Re-Export Exemption for NATO, Japan, South Korea, Other Allies",
-   "link": "https://thedefensepost.com/2026/12/29/us-arms-reexport-exemption/",
-   "date": "2026-12-29T11:53:18Z",
-   "summary": "The United States has widened an arms export exemption that lets foreign-made weapons containing American parts be transferred to NATO, Japan, South Korea, Australia, Israel, and New Zealand without a new US license.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "transfers"
-   ]
-  },
-  {
-   "id": "cb805f327437fdfd",
-   "title": "German Weapons Sales Approvals Jump 55 Percent to All-Time High: Report",
-   "link": "https://thedefensepost.com/2026/12/29/germany-arms-export-approvals/",
-   "date": "2026-12-29T11:28:07Z",
-   "summary": "Germany has approved a record 20.71 billion euros ($22.1 billion) of arms exports so far in 2026, beating the previous annual high by about 55 percent with Ukraine as the largest recipient.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "transfers"
-   ]
-  },
-  {
-   "id": "cb19f9a20a584931",
-   "title": "Ukraine Says It Struck Russian Plant That Builds Kh-59, Kh-101 Missiles",
-   "link": "https://thedefensepost.com/2026/12/29/ukraine-smolensk-missile-plant/",
-   "date": "2026-12-29T11:21:43Z",
-   "summary": "Ukraine says it has struck an aircraft plant in Russia's Smolensk that assembles Kh-59 cruise missiles and builds parts for the Kh-101, a day after hitting a missile components factory.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles"
-   ]
-  },
-  {
-   "id": "0aed25cdbe67eebd",
-   "title": "US Loosens Export Controls on Satellite Parts, Lists Loitering Munitions",
-   "link": "https://thedefensepost.com/2026/12/29/us-space-export-controls/",
-   "date": "2026-12-29T11:21:14Z",
-   "summary": "The United States has taken some satellite and rocket components off its munitions export list and eased rules for civil space programs, while adding loitering munitions as their own controlled weapon category.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "dual-use",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "306cb687bd057af3",
-   "title": "South Korea Seeks Separate US Deal on Nuclear Submarine Fuel",
-   "link": "https://thedefensepost.com/2026/12/29/south-korea-nuclear-submarine-fuel/",
-   "date": "2026-12-29T11:20:26Z",
-   "summary": "South Korea is seeking a swift agreement with the United States to acquire fuel for its planned nuclear-powered submarines, because the allies' existing nuclear pact covers only civilian use.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "nuclear",
-    "defence-tech"
    ]
   },
   {
@@ -2610,19 +2620,6 @@
    "link": "https://ukdefencejournal.org.uk/british-frigate-takes-on-some-water-at-glasgow-shipyard/",
    "date": "2026-12-26T18:05:03Z",
    "summary": "Fire crews were called to BAE Systems' Scotstoun yard on Boxing Day after the first of the Type 26 frigates took on water overnight, as first reported by Craig Williams of The Herald. The post British frigate takes on ‘some water’ at Glasgow shipyard first appeared on UK Defence Journal .",
-   "source": "ukdj",
-   "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "0a4bfa7d96a49b96",
-   "title": "Ukraine more than doubles drone orders in a year",
-   "link": "https://ukdefencejournal.org.uk/ukraine-more-than-doubles-drone-orders-in-a-year/",
-   "date": "2026-12-26T18:00:55Z",
-   "summary": "Ukraine's Defence Procurement Agency contracted 2.3 times as many drones in 2026 as the year before. Interceptor drone orders rose fivefold and deep strike drones by half. The post Ukraine more than doubles drone orders in a year first appeared on UK Defence Journal .",
    "source": "ukdj",
    "name": "UK Defence Journal",
    "group": "news",
@@ -9117,32 +9114,6 @@
    "link": "https://arxiv.org/abs/2609.28137v1",
    "date": "2026-09-23T13:59:37Z",
    "summary": "Educational technology (EdTech) platforms collect highly sensitive student data, including behavioral logs, disability records, and academic histories. However, privacy considerations are often postponed rather than treated as a foundational design requirement. We present a mixed-methods study…",
-   "source": "arxiv",
-   "name": "arXiv",
-   "group": "papers",
-   "topics": [
-    "ai-governance"
-   ]
-  },
-  {
-   "id": "90c16be330c3990f",
-   "title": "[New short course] Countering hybrid attacks: when an attack doesn't look like one",
-   "link": "https://www.asser.nl/news/new-short-course-countering-hybrid-attacks-when-an-attack-doesnt-look-like-one/",
-   "date": "2026-09-22T12:00:00Z",
-   "summary": "Hybrid threats are becoming harder to identify and respond to, as cyberattacks; information manipulation, military threats and other tactics increasingly overlap. A new short course on countering hybrid threats (2–3 December 2026, The Hague) brings together legal, policy and security perspectives…",
-   "source": "asser",
-   "name": "Asser Institute",
-   "group": "law",
-   "topics": [
-    "cyber"
-   ]
-  },
-  {
-   "id": "2f7bae02641f2e84",
-   "title": "Seeing Is Not Perceiving: When Synthetic Consumers Can and Cannot Pretest Visual Marketing",
-   "link": "https://arxiv.org/abs/2609.25677v1",
-   "date": "2026-09-22T04:29:13Z",
-   "summary": "Marketers now deploy generative AI agents as synthetic consumers to pretest visual assets such as logos, packaging, and advertising at a fraction of human-panel cost. However, this procedure assumes that a model seeing a visual cue can also perceive its consumer meaning, which is largely untested…",
    "source": "arxiv",
    "name": "arXiv",
    "group": "papers",
