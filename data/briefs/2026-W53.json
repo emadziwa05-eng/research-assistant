@@ -2,27 +2,40 @@
  "id": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2027-01-02T04:59:40Z",
- "total": 185,
- "sources": 14,
+ "updated": "2027-01-02T13:04:19Z",
+ "total": 195,
+ "sources": 15,
  "topics": {
-  "nuclear": 13,
-  "defence-tech": 128,
-  "space-missiles": 52,
-  "ai-military": 3,
+  "transfers": 3,
+  "space-missiles": 54,
+  "defence-tech": 133,
+  "ai-military": 4,
+  "conventional": 4,
+  "nuclear": 16,
+  "peacebuilding": 6,
   "ai-governance": 7,
-  "conventional": 3,
-  "peacebuilding": 7,
   "sti": 4,
   "cbw": 3,
-  "transfers": 3,
   "law": 6,
-  "disarmament": 2,
   "quantum": 1,
+  "disarmament": 1,
   "cyber": 1,
   "dual-use": 1
  },
  "leading": [
+  {
+   "id": "74677f2ef3440151",
+   "title": "US Bill Requiring Human Judgment in Autonomous Weapons Set to Expire Sunday",
+   "link": "https://thedefensepost.com/2027/01/02/us-bill-requiring-human-judgment-in-autonomous-weapons-set-to-expire-sunday/",
+   "date": "2027-01-02T12:08:02Z",
+   "summary": "A US measure that would have written human judgment over autonomous weapons into law is set to expire on Sunday, when the current Congress ends without passing its annual defense policy bill.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "ai-military"
+   ]
+  },
   {
    "id": "ed8ea48a2c995cfd",
    "title": "US Special Operations Command in Europe Buys AI-Enabled Hornet, Bumblebee Drones",
@@ -91,23 +104,23 @@
    "topics": [
     "peacebuilding"
    ]
-  },
-  {
-   "id": "9cdf7b576224b0e1",
-   "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
-   "link": "http://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine-0",
-   "date": "2026-12-31T11:14:06Z",
-   "summary": "",
-   "source": "iaea",
-   "name": "IAEA",
-   "group": "un",
-   "topics": [
-    "nuclear"
-   ]
   }
  ],
  "sections": {
   "un": [
+   {
+    "id": "9cdf7b576224b0e1",
+    "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+    "link": "http://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine-0",
+    "date": "2026-12-31T11:14:06Z",
+    "summary": "",
+    "source": "iaea",
+    "name": "IAEA",
+    "group": "un",
+    "topics": [
+     "nuclear"
+    ]
+   },
    {
     "id": "50bb5d968d75284d",
     "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
@@ -369,35 +382,6 @@
     ]
    },
    {
-    "id": "740bb2377132dc46",
-    "title": "Ukraine Says Russia Fired 55 Missiles, 350 Drones at Grid Before New Year Truce",
-    "link": "https://thedefensepost.com/2026/12/30/ukraine-says-russia-fired-55-missiles-350-drones-at-grid-before-new-year-truce/",
-    "date": "2026-12-30T22:03:02Z",
-    "summary": "Russia has fired 55 missiles and 350 drones at Ukraine before the New Year ceasefire, Ukraine's Air Force said, in an attack Kyiv said targeted the power grid.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "space-missiles",
-     "peacebuilding",
-     "defence-tech"
-    ]
-   },
-   {
-    "id": "52ccc69d931fc21c",
-    "title": "UK Defense Secretary Warns Against Nuclear Arms Race in Space: Report",
-    "link": "https://thedefensepost.com/2026/12/30/uk-defense-secretary-warns-against-nuclear-arms-race-in-space-report/",
-    "date": "2026-12-30T22:03:02Z",
-    "summary": "Britain's defense secretary has warned that weaponizing space is in no one's interest, amid reports that Russia is preparing to launch a nuclear-armed satellite.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "nuclear",
-     "disarmament"
-    ]
-   },
-   {
     "id": "87e0efe43410449e",
     "title": "American nuclear missile flies four thousand miles in test",
     "link": "https://ukdefencejournal.org.uk/american-nuclear-missile-flies-four-thousand-miles-in-test/",
@@ -427,16 +411,43 @@
     ]
    },
    {
-    "id": "b8dbc29e3a83ff8a",
-    "title": "Northwood Declaration: About 515 Warheads, Two Decision-Makers, No Guarantee for Europe",
-    "link": "https://thedefensepost.com/2027/01/01/northwood-declaration-about-515-warheads-two-decision-makers-no-guarantee-for-europe/",
-    "date": "2027-01-02T02:28:02Z",
-    "summary": "The Northwood Declaration is a July 2025 statement in which the United Kingdom and France said their nuclear forces, while independent, can be coordinated, and that no extreme threat to Europe would go without a response from both.",
+    "id": "9a671c697e04ad2c",
+    "title": "Congo Enacts Four-Year Military Spending Law Weighted Toward Equipment",
+    "link": "https://thedefensepost.com/2027/01/02/congo-enacts-four-year-military-spending-law-weighted-toward-equipment/",
+    "date": "2027-01-02T12:10:02Z",
+    "summary": "The Democratic Republic of Congo has enacted a four-year military spending law that reserves the largest share of the money for new equipment as the army fights rebels in the east.",
     "source": "defensepost",
     "name": "The Defense Post",
     "group": "news",
     "topics": [
-     "nuclear"
+     "transfers"
+    ]
+   },
+   {
+    "id": "302b565318624cd3",
+    "title": "China Reveals Latest 64-Cell Guided Missile Destroyer After Yellow Sea Drills",
+    "link": "https://thedefensepost.com/2027/01/02/china-reveals-latest-64-cell-guided-missile-destroyer-after-yellow-sea-drills/",
+    "date": "2027-01-02T12:09:02Z",
+    "summary": "China has revealed another Type 052D destroyer, a class its navy says can carry a hypersonic anti-ship missile.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "c2f5263242272b51",
+    "title": "Ukraine to Use Homegrown Ballistic Missile Regularly This Year, Zelensky Says",
+    "link": "https://thedefensepost.com/2027/01/02/ukraine-to-use-homegrown-ballistic-missile-regularly-this-year-zelensky-says/",
+    "date": "2027-01-02T12:09:02Z",
+    "summary": "Ukraine plans to begin regular use of a domestically built ballistic missile this year, its president has said, adding to the long-range weapons it uses against Russia.",
+    "source": "defensepost",
+    "name": "The Defense Post",
+    "group": "news",
+    "topics": [
+     "space-missiles"
     ]
    }
   ]

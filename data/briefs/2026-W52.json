@@ -2,24 +2,24 @@
  "id": "2026-W52",
  "start": "2026-12-21",
  "end": "2026-12-27",
- "updated": "2027-01-02T04:59:40Z",
- "total": 109,
- "sources": 25,
+ "updated": "2027-01-02T13:04:19Z",
+ "total": 105,
+ "sources": 26,
  "topics": {
   "conventional": 5,
-  "defence-tech": 69,
-  "space-missiles": 19,
+  "defence-tech": 65,
+  "space-missiles": 18,
   "ai-governance": 11,
   "nuclear": 9,
-  "peacebuilding": 7,
+  "peacebuilding": 8,
   "sti": 2,
+  "ihl": 3,
   "dual-use": 4,
   "disarmament": 4,
-  "cbw": 3,
+  "cbw": 2,
   "transfers": 2,
   "law": 4,
   "neurotech": 1,
-  "ihl": 2,
   "ai-military": 1
  },
  "leading": [
@@ -180,6 +180,20 @@
    }
   ],
   "institute": [
+   {
+    "id": "a675336bca1f723e",
+    "title": "Prioritizing Protection of Civilians Across the Future Peace Operations Spectrum",
+    "link": "https://www.stimson.org/2026/prioritizing-protection-of-civilians-across-the-future-peace-operations-spectrum/",
+    "date": "2026-12-24T16:03:34Z",
+    "summary": "Examining the potential of different models of peace operations to protect civilians",
+    "source": "stimson",
+    "name": "Stimson Center",
+    "group": "institute",
+    "topics": [
+     "ihl",
+     "peacebuilding"
+    ]
+   },
    {
     "id": "e0b2f07245244c33",
     "title": "Assessment of the Impact of Brain-Computer Interfaces for Military Applications",
