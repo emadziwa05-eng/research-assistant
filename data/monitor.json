@@ -1,6 +1,256 @@
 {
- "updated": "2027-01-01T20:54:34Z",
+ "updated": "2027-01-02T04:59:40Z",
  "items": [
+  {
+   "id": "b8dbc29e3a83ff8a",
+   "title": "Northwood Declaration: About 515 Warheads, Two Decision-Makers, No Guarantee for Europe",
+   "link": "https://thedefensepost.com/2027/01/01/northwood-declaration-about-515-warheads-two-decision-makers-no-guarantee-for-europe/",
+   "date": "2027-01-02T02:28:02Z",
+   "summary": "The Northwood Declaration is a July 2025 statement in which the United Kingdom and France said their nuclear forces, while independent, can be coordinated, and that no extreme threat to Europe would go without a response from both.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "nuclear"
+   ]
+  },
+  {
+   "id": "ba3677c0bd10e6df",
+   "title": "CAATSA Sanctions on Turkey: Lifting Them Would Not Unlock a Single F-35",
+   "link": "https://thedefensepost.com/2027/01/01/caatsa-sanctions-on-turkey-lifting-them-would-not-unlock-a-single-f-35/",
+   "date": "2027-01-02T02:28:02Z",
+   "summary": "The CAATSA sanctions on Turkey are a set of US penalties on the country’s defense procurement agency, imposed in December 2020 because Turkey bought the Russian S-400 air defense system.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "268f62db96a5462a",
+   "title": "India-Pakistan Nuclear Pact: The Secret Site Lists That Survived a Four-Day Conflict",
+   "link": "https://thedefensepost.com/2027/01/01/india-pakistan-nuclear-pact-the-secret-site-lists-that-survived-a-four-day-conflict/",
+   "date": "2027-01-02T02:28:02Z",
+   "summary": "The India-Pakistan nuclear facilities agreement is a 1988 treaty in which the two rivals promise not to attack each other’s nuclear sites and swap lists of those sites every January 1.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "nuclear"
+   ]
+  },
+  {
+   "id": "17ec5afc3f1a7aea",
+   "title": "Ukraine Reports Ballistic Missile, Drones as New Year Truce With Russia Expires",
+   "link": "https://thedefensepost.com/2027/01/01/ukraine-reports-ballistic-missile-drones-as-new-year-truce-with-russia-expires/",
+   "date": "2027-01-02T00:16:02Z",
+   "summary": "Ukraine has reported a Russian ballistic missile over its northern Chernihiv region as a 48-hour New Year truce between the two countries ran out.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "4190a0cf05d3d602",
+   "title": "Bosnia Receives Six Turkish Bayraktar Drones After Long Delay",
+   "link": "https://thedefensepost.com/2027/01/01/bosnia-receives-six-turkish-bayraktar-drones-after-long-delay/",
+   "date": "2027-01-02T00:15:02Z",
+   "summary": "Bosnia and Herzegovina has received six Bayraktar drones from Turkey, a delivery its defense minister says puts the country ahead of neighboring Serbia in one class of aircraft.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "71883e820855c003",
+   "title": "South Korea Begins Fielding Armed Version of Its Homegrown Reaper-Class Drone",
+   "link": "https://thedefensepost.com/2027/01/01/south-korea-begins-fielding-armed-version-of-its-homegrown-reaper-class-drone/",
+   "date": "2027-01-02T00:15:02Z",
+   "summary": "South Korea has started deploying the armed version of its first large domestically built drone, giving its air force a homegrown counterpart to the US MQ-9 Reaper.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "bc3cd5debb537345",
+   "title": "Taiwan Shows First Interceptor Drones Meant to Guard Bases Out to 50 Kilometers",
+   "link": "https://thedefensepost.com/2027/01/01/taiwan-shows-first-interceptor-drones-meant-to-guard-bases-out-to-50-kilometers/",
+   "date": "2027-01-02T00:15:02Z",
+   "summary": "Taiwan has put two interceptor drones on public display for the first time, hardware meant to ram hostile drones up to 50 kilometers (31 miles) from the bases they protect.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "12208816979a622e",
+   "title": "Iran Launches Missiles at Israel After US, Israeli Strikes, IDF Says",
+   "link": "https://thedefensepost.com/2027/01/01/iran-launches-missiles-at-israel-after-us-israeli-strikes-idf-says/",
+   "date": "2027-01-02T00:15:02Z",
+   "summary": "Iran has launched missiles toward Israel, the Israeli military said, shortly after the United States and Israel resumed major strikes on the country.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
+  {
+   "id": "22a2db66d0991dca",
+   "title": "North Korea Orders Drone Overhaul After Losses in Ukraine, US Intelligence Says",
+   "link": "https://thedefensepost.com/2027/01/01/north-korea-orders-drone-overhaul-after-losses-in-ukraine-us-intelligence-says/",
+   "date": "2027-01-02T00:15:02Z",
+   "summary": "North Korea has ordered the modernization of its drone program after its troops suffered heavy losses fighting for Russia against Ukraine, according to a declassified US intelligence assessment.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "b04ea2c7ab34cff5",
+   "title": "New Delhi, Islamabad Share Atomic Facility Lists Under No-Attack Pact",
+   "link": "https://thedefensepost.com/2027/01/01/new-delhi-islamabad-share-atomic-facility-lists-under-no-attack-pact/",
+   "date": "2027-01-02T00:15:02Z",
+   "summary": "India and Pakistan have exchanged lists of the nuclear sites they are barred from attacking, an annual practice that has continued despite a deep freeze in relations.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "nuclear"
+   ]
+  },
+  {
+   "id": "8e9acbdca2278140",
+   "title": "Iran Calls Claim It Armed Cuba With Drones an ‘Absolute Lie’",
+   "link": "https://thedefensepost.com/2027/01/01/iran-calls-claim-it-armed-cuba-with-drones-an-absolute-lie/",
+   "date": "2027-01-02T00:15:02Z",
+   "summary": "Iran has denied supplying Cuba with drones and other offensive weapons, rejecting an allegation that has been used to support the US case for striking Havana.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "93730b9b18e5a2ec",
+   "title": "South Korean Defense Minister Checks Front-Line Units From Cockpit of KF-21",
+   "link": "https://thedefensepost.com/2027/01/01/south-korean-defense-minister-checks-front-line-units-from-cockpit-of-kf-21/",
+   "date": "2027-01-02T00:14:02Z",
+   "summary": "South Korea’s defense minister has checked the military’s readiness from the back seat of a homegrown KF-21 fighter, a command flight usually made in a radar plane.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "d7bd64360c64c184",
+   "title": "Cuba Acknowledges Drone Production at US-Bombed Plant, Says It Was Defensive",
+   "link": "https://thedefensepost.com/2027/01/01/cuba-acknowledges-drone-production-at-us-bombed-plant-says-it-was-defensive/",
+   "date": "2027-01-02T00:14:02Z",
+   "summary": "Cuba has acknowledged that a military plant bombed by the United States was working on dozens of aerial and naval drones, but insisted they were only for defense.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ae4127ce0e2b870f",
+   "title": "Zelensky Discloses Negotiations Over 100 F-16s for Ukraine’s Air Force",
+   "link": "https://thedefensepost.com/2027/01/01/zelensky-discloses-negotiations-over-100-f-16s-for-ukraines-air-force/",
+   "date": "2027-01-02T00:14:02Z",
+   "summary": "Ukraine is negotiating with the United States for 100 new F-16 fighter jets and expects to have Swedish Gripens in February, its president has said.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "ed8ea48a2c995cfd",
+   "title": "US Special Operations Command in Europe Buys AI-Enabled Hornet, Bumblebee Drones",
+   "link": "https://thedefensepost.com/2027/01/01/us-special-operations-command-in-europe-buys-ai-enabled-hornet-bumblebee-drones/",
+   "date": "2027-01-02T00:14:02Z",
+   "summary": "US special operations forces in Europe have bought $2 million worth of Hornet strike drones and Bumblebee quadcopters, both of which use artificial intelligence.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "ai-military",
+    "ai-governance",
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "c22a8117771d545f",
+   "title": "US Navy Strips Paint Inside Submarine With Plasma for First Time",
+   "link": "https://thedefensepost.com/2027/01/01/us-navy-strips-paint-inside-submarine-with-plasma-for-first-time/",
+   "date": "2027-01-02T00:14:02Z",
+   "summary": "The US Navy has a new way to peel paint off submarine parts, and it does not involve scraping.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "fe7faab0afc1541a",
+   "title": "Container-Sized Factory Prints and Flies Two Drones It Had Never Seen",
+   "link": "https://thedefensepost.com/2027/01/01/container-sized-factory-prints-and-flies-two-drones-it-had-never-seen/",
+   "date": "2027-01-02T00:14:02Z",
+   "summary": "A drone factory that fits in shipping containers has passed a pop quiz. It built two aircraft it had never made before, then flew them.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "b9ba40b3be876f4a",
+   "title": "Lithuania Clears Purchase of Magura Drone Boats That Ram, Shoot, and Launch FPVs",
+   "link": "https://thedefensepost.com/2027/01/01/lithuania-clears-purchase-of-magura-drone-boats-that-ram-shoot-and-launch-fpvs/",
+   "date": "2027-01-02T00:14:02Z",
+   "summary": "Lithuania’s government has cleared the military to buy 10 Ukrainian-developed Magura drone boats in five different versions, including one meant to fight enemy drones.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "defence-tech"
+   ]
+  },
+  {
+   "id": "5999089f8516f748",
+   "title": "US, Israel Resume Major Strikes on Iran as Tehran Fires Missiles at Israel",
+   "link": "https://thedefensepost.com/2027/01/01/us-israel-resume-major-strikes-on-iran-in-joint-operation-true-alliance/",
+   "date": "2027-01-01T23:27:02Z",
+   "summary": "The United States and Israel have resumed major strikes on Iran in a joint operation, ending months of stalemate in the war.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "space-missiles"
+   ]
+  },
   {
    "id": "70c8a3ec84d1722c",
    "title": "USS John F. Kennedy Nearing Delivery to U.S. Navy",
@@ -1018,46 +1268,6 @@
    ]
   },
   {
-   "id": "456accadf8a75014",
-   "title": "Drone Attack Kills Indian Sailor on Cargo Ship in Strait of Hormuz, India Says",
-   "link": "https://thedefensepost.com/2026/12/30/drone-attack-kills-indian-sailor-on-cargo-ship-in-strait-of-hormuz-india-says/",
-   "date": "2026-12-30T22:03:02Z",
-   "summary": "An Indian sailor has died after a drone hit a commercial ship in the Strait of Hormuz, India’s shipping minister said.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "54b6453a3dbd54c4",
-   "title": "Japan Plans 80 Wingman Drones in Place of About 30 More Crewed Fighters",
-   "link": "https://thedefensepost.com/2026/12/30/japan-plans-80-wingman-drones-in-place-of-about-30-more-crewed-fighters/",
-   "date": "2026-12-30T22:03:02Z",
-   "summary": "Japan will buy 80 wingman drones instead of about 30 more crewed fighters under its new five-year defense buildup plan, a Ministry of Defense summary shows.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "c62cca6f4f517d04",
-   "title": "Turkey’s GÖKSUR Air Defense Missile Fires Straight Up in the Dark for Night Test",
-   "link": "https://thedefensepost.com/2026/12/30/turkeys-goksur-air-defense-missile-fires-straight-up-in-the-dark-for-night-test/",
-   "date": "2026-12-30T22:03:02Z",
-   "summary": "Turkey’s GÖKSUR close-in air defense system has carried out a vertical launch at night, the country’s defense industry agency said on Monday in its weekly roundup.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
    "id": "3f8af765fd6e4adb",
    "title": "Sweden and Finland turn joint planning into operations",
    "link": "https://ukdefencejournal.org.uk/sweden-and-finland-turn-joint-planning-into-operations/",
@@ -1200,19 +1410,6 @@
    ]
   },
   {
-   "id": "97dcbd5a544b4622",
-   "title": "Germany Widens Probe Into Suspected Russian Plot Against Drone Supplier",
-   "link": "https://thedefensepost.com/2026/12/30/germany-russia-drone-supplier/",
-   "date": "2026-12-30T14:02:30Z",
-   "summary": "German federal prosecutors have taken over a probe into two Latvians suspected of plotting an arson attack on a defense facility for Russia.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
    "id": "16312dd082a1477f",
    "title": "HII brings AI-powered robot blasting to warship yard",
    "link": "https://ukdefencejournal.org.uk/hii-brings-ai-powered-robot-blasting-to-warship-yard/",
@@ -1332,20 +1529,6 @@
    ]
   },
   {
-   "id": "f895bbb1934b50fb",
-   "title": "Kim Says New North Korean ICBM Units to Go on Combat Duty in January",
-   "link": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat/",
-   "date": "2026-12-30T10:46:45Z",
-   "summary": "North Korea's leader has said two newly organized strategic missile units will put mobile intercontinental ballistic missiles on combat duty from January 2027, expanding the country's nuclear-capable missile force.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "nuclear",
-    "space-missiles"
-   ]
-  },
-  {
    "id": "cf3c0d048fcebe8e",
    "title": "U.S. Navy destroyer completes voyage around Africa",
    "link": "https://ukdefencejournal.org.uk/u-s-navy-destroyer-completes-voyage-around-africa/",
@@ -1353,124 +1536,6 @@
    "summary": "The destroyer USS Delbert D. Black has sailed around Africa on deployment, embarking partner officers and exercising with navies from the Mozambique Channel to the Gulf of Guinea. The post U.S. Navy destroyer completes voyage around Africa first appeared on UK Defence Journal .",
    "source": "ukdj",
    "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "595c4011197455cc",
-   "title": "Interceptor Drones Among Top Orders on Ukraine’s Brave1 Market",
-   "link": "https://thedefensepost.com/2026/12/30/ukraine-brave1-interceptor-drone-orders/",
-   "date": "2026-12-30T10:32:10Z",
-   "summary": "Interceptor drones are among the most sought-after weapons on Ukraine’s military procurement platform Brave1.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "17dd8da41f0ba941",
-   "title": "Poland Buys $21 Million in Passive Radars From XY-Sensing",
-   "link": "https://thedefensepost.com/2026/12/30/poland-xy-sensing-passive-radars/",
-   "date": "2026-12-30T10:31:04Z",
-   "summary": "Poland has ordered passive location radars from domestic firm XY-Sensing, adding sensors that can track low-flying aircraft without emitting signals that give away their position.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "b5f9982342e4dcc0",
-   "title": "Russia Says It Received Fourth Su-35S Batch of 2026, Down From Seven in 2025",
-   "link": "https://thedefensepost.com/2026/12/30/russia-su-35s-fighter-batch/",
-   "date": "2026-12-30T10:30:51Z",
-   "summary": "Russia says it has received a fourth batch of Su-35S fighter jets this year, as publicly announced deliveries of the type dropped from seven batches in 2025.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "d3354351312f333e",
-   "title": "Raytheon Wins $137M to Keep US Navy F/A-18 Radar Warning Receivers Flying",
-   "link": "https://thedefensepost.com/2026/12/30/raytheon-f-18-radar-warning-receiver/",
-   "date": "2026-12-30T10:29:52Z",
-   "summary": "Raytheon has won a contract worth up to $137.4 million to keep the radar warning receivers on US Navy F/A-18 fighters working through 2031.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "68eeee87d53e6771",
-   "title": "Pentagon Says China’s Nuclear Warhead Stockpile Still ‘in the 600s’",
-   "link": "https://thedefensepost.com/2026/12/30/china-nuclear-warhead-stockpile/",
-   "date": "2026-12-30T09:57:32Z",
-   "summary": "The United States has said in its annual report on Chinese military power that China's nuclear warhead stockpile remains in the 600s, with production slowing after years of rapid growth.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "nuclear"
-   ]
-  },
-  {
-   "id": "53fb6bb429157760",
-   "title": "Iran Eyes Higher Military Spending as War Strains Public Finances",
-   "link": "https://thedefensepost.com/2026/12/30/iran-eyes-higher-military-spending/",
-   "date": "2026-12-30T09:57:05Z",
-   "summary": "Iran plans to allocate nearly 13 percent of its public budget to strengthen its military capabilities next year.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "transfers"
-   ]
-  },
-  {
-   "id": "198fbb29f39b4148",
-   "title": "Belgium Clears Purchase of Brimstone Missile Launchers for MQ-9B Drones",
-   "link": "https://thedefensepost.com/2026/12/30/belgium-mq-9b-brimstone/",
-   "date": "2026-12-30T09:56:37Z",
-   "summary": "Belgium has approved the purchase of launchers for Brimstone 3 missiles, a step toward arming MQ-9B SkyGuardian drones it has so far used for surveillance.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "4ab68f340d262af1",
-   "title": "Military Innovations Shaping Ukraine’s War Effort Heading Into 2027",
-   "link": "https://thedefensepost.com/2026/12/30/military-innovations-ukraines-2027/",
-   "date": "2026-12-30T09:51:56Z",
-   "summary": "Ukraine’s defense industry reached several technological milestones this year, expanding the use of unmanned systems.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "a0ef65c55e3ae26c",
-   "title": "Turkey Says Its Russian S-400 Air Defense Systems Have Left the Country",
-   "link": "https://thedefensepost.com/2026/12/30/turkey-s-400-exit/",
-   "date": "2026-12-30T09:46:46Z",
-   "summary": "Turkey has said its Russian-made S-400 air defense systems have left the country, a step Ankara has tied to lifting US sanctions and reopening its path to the F-35 stealth fighter.",
-   "source": "defensepost",
-   "name": "The Defense Post",
    "group": "news",
    "topics": [
     "defence-tech"
@@ -1543,61 +1608,6 @@
    ]
   },
   {
-   "id": "4e6be9e60b157064",
-   "title": "South Korea Delivers New Frigate to Navy, First-Ever Vessel to Marine Corps",
-   "link": "https://thedefensepost.com/2026/12/30/south-korea-delivers-new-frigate-to-navy-first-ever-vessel-to-marine-corps/",
-   "date": "2026-12-30T06:46:02Z",
-   "summary": "South Korea has delivered a third Ulsan-class Batch-III frigate to its navy and the Marine Corps' first-ever vessel, as it replaces aging warships and bolsters island defenses.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "e4b1783519058dd1",
-   "title": "Romania Commits $60 Million to NATO Program Buying US Arms for Ukraine",
-   "link": "https://thedefensepost.com/2026/12/30/romania-commits-60-million-to-nato-program-buying-us-arms-for-ukraine/",
-   "date": "2026-12-30T06:46:02Z",
-   "summary": "Romania has committed about $60 million to a NATO-coordinated program that buys US weapons for Ukraine, money Kyiv says will go toward American interceptor missiles.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "b7f13487439a263c",
-   "title": "UN Chief Condemns US Strike on Cuba at Emergency Security Council Meeting",
-   "link": "https://thedefensepost.com/2026/12/30/un-chief-condemns-us-strike-on-cuba-at-emergency-security-council-meeting/",
-   "date": "2026-12-30T06:46:02Z",
-   "summary": "The UN secretary-general has condemned the US strike on Cuba as a violation of international law at an emergency Security Council meeting where Washington defended the attack.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "law"
-   ]
-  },
-  {
-   "id": "b46ab2d9530008f0",
-   "title": "Russian Strikes Before New Year Truce Leave 223 Miners Underground, Ukraine Says",
-   "link": "https://thedefensepost.com/2026/12/30/russian-strikes-before-new-year-truce-leave-223-miners-underground-ukraine-says/",
-   "date": "2026-12-30T06:46:02Z",
-   "summary": "Russia has struck Kyiv and other Ukrainian cities with ballistic missiles and drones hours before a New Year's ceasefire, blacking out Kryvyi Rih and leaving 223 miners underground, Ukrainian officials said.",
-   "source": "defensepost",
-   "name": "The Defense Post",
-   "group": "news",
-   "topics": [
-    "space-missiles",
-    "peacebuilding",
-    "defence-tech"
-   ]
-  },
-  {
    "id": "997f0aafafacaa95",
    "title": "Turkish warship destroys jet-powered drone at sea",
    "link": "https://ukdefencejournal.org.uk/turkish-warship-destroys-jet-powered-drone-at-sea/",
@@ -1605,19 +1615,6 @@
    "summary": "ASELSAN's GÖKDENİZ close-in weapon system has detected, tracked, engaged and destroyed a moving aerial target during a live-fire demonstration off the northern coast of Turkey, using a representative high-speed jet-engined UAV as the target. The post Turkish warship destroys jet-powered drone at…",
    "source": "ukdj",
    "name": "UK Defence Journal",
-   "group": "news",
-   "topics": [
-    "defence-tech"
-   ]
-  },
-  {
-   "id": "c15c3723b7307313",
-   "title": "GIUK Gap: The Cold War Submarine Gate Where Undersea Cables Are the New Worry",
-   "link": "https://thedefensepost.com/2026/12/29/giuk-gap-the-cold-war-submarine-gate-where-undersea-cables-are-the-new-worry/",
-   "date": "2026-12-30T02:38:02Z",
-   "summary": "The GIUK gap is the stretch of the North Atlantic between Greenland, Iceland, and the United Kingdom that Russian submarines based in the Arctic must cross to reach the open ocean.",
-   "source": "defensepost",
-   "name": "The Defense Post",
    "group": "news",
    "topics": [
     "defence-tech"
@@ -9161,32 +9158,6 @@
    "topics": [
     "dual-use",
     "law"
-   ]
-  },
-  {
-   "id": "c63c04156323a796",
-   "title": "Geneva Academy Hosts High-Level Expert Meeting on Regional Human Rights Mechanisms and Minority Protection",
-   "link": "https://geneva-academy.ch/geneva-academy-hosts-high-level-expert-meeting-on-regional-human-rights-mechanisms-and-minority-protection/",
-   "date": "2026-09-23T14:18:14Z",
-   "summary": "On 17-18 September 2026, the Geneva Academy of International Humanitarian Law and Human Rights and the UN Special Rapporteur on minority issues, Professor Nicolas Levrat, jointly convened a two-day High-Level Expert Meeting on Cooperation between Regional Human Rights Mechanisms and the UN for the…",
-   "source": "genevaacademy",
-   "name": "Geneva Academy",
-   "group": "law",
-   "topics": [
-    "ihl"
-   ]
-  },
-  {
-   "id": "e2e056f3a5b4f242",
-   "title": "\"We'll Fix It Later\": Education, AI, and the Deferral of Privacy in EdTech",
-   "link": "https://arxiv.org/abs/2609.28137v1",
-   "date": "2026-09-23T13:59:37Z",
-   "summary": "Educational technology (EdTech) platforms collect highly sensitive student data, including behavioral logs, disability records, and academic histories. However, privacy considerations are often postponed rather than treated as a foundational design requirement. We present a mixed-methods study…",
-   "source": "arxiv",
-   "name": "arXiv",
-   "group": "papers",
-   "topics": [
-    "ai-governance"
    ]
   }
  ]

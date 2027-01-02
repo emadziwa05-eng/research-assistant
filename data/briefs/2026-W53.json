@@ -2,27 +2,42 @@
  "id": "2026-W53",
  "start": "2026-12-28",
  "end": "2027-01-03",
- "updated": "2027-01-01T20:54:34Z",
+ "updated": "2027-01-02T04:59:40Z",
  "total": 185,
  "sources": 14,
  "topics": {
-  "defence-tech": 129,
+  "nuclear": 13,
+  "defence-tech": 128,
+  "space-missiles": 52,
+  "ai-military": 3,
+  "ai-governance": 7,
   "conventional": 3,
-  "space-missiles": 54,
-  "peacebuilding": 8,
+  "peacebuilding": 7,
   "sti": 4,
-  "nuclear": 12,
   "cbw": 3,
-  "transfers": 4,
-  "law": 7,
+  "transfers": 3,
+  "law": 6,
   "disarmament": 2,
-  "ai-governance": 6,
-  "ai-military": 2,
   "quantum": 1,
   "cyber": 1,
   "dual-use": 1
  },
  "leading": [
+  {
+   "id": "ed8ea48a2c995cfd",
+   "title": "US Special Operations Command in Europe Buys AI-Enabled Hornet, Bumblebee Drones",
+   "link": "https://thedefensepost.com/2027/01/01/us-special-operations-command-in-europe-buys-ai-enabled-hornet-bumblebee-drones/",
+   "date": "2027-01-02T00:14:02Z",
+   "summary": "US special operations forces in Europe have bought $2 million worth of Hornet strike drones and Bumblebee quadcopters, both of which use artificial intelligence.",
+   "source": "defensepost",
+   "name": "The Defense Post",
+   "group": "news",
+   "topics": [
+    "ai-military",
+    "ai-governance",
+    "defence-tech"
+   ]
+  },
   {
    "id": "4e36c951066726ef",
    "title": "Fleet of French warships destroy drones off coast",
@@ -35,19 +50,6 @@
    "topics": [
     "ai-military",
     "defence-tech"
-   ]
-  },
-  {
-   "id": "76d4b89b98b73eb3",
-   "title": "Security Council LIVE: US attack on Cuba",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169085",
-   "date": "2026-12-29T12:00:00Z",
-   "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
-   "source": "un-news",
-   "name": "UN News: Peace and Security",
-   "group": "un",
-   "topics": [
-    "space-missiles"
    ]
   },
   {
@@ -130,6 +132,19 @@
     "group": "un",
     "topics": [
      "peacebuilding"
+    ]
+   },
+   {
+    "id": "76d4b89b98b73eb3",
+    "title": "Security Council LIVE: US attack on Cuba",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+    "date": "2026-12-29T12:00:00Z",
+    "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
+    "source": "un-news",
+    "name": "UN News: Peace and Security",
+    "group": "un",
+    "topics": [
+     "space-missiles"
     ]
    },
    {
@@ -284,19 +299,6 @@
     ]
    },
    {
-    "id": "b7f13487439a263c",
-    "title": "UN Chief Condemns US Strike on Cuba at Emergency Security Council Meeting",
-    "link": "https://thedefensepost.com/2026/12/30/un-chief-condemns-us-strike-on-cuba-at-emergency-security-council-meeting/",
-    "date": "2026-12-30T06:46:02Z",
-    "summary": "The UN secretary-general has condemned the US strike on Cuba as a violation of international law at an emergency Security Council meeting where Washington defended the attack.",
-    "source": "defensepost",
-    "name": "The Defense Post",
-    "group": "news",
-    "topics": [
-     "law"
-    ]
-   },
-   {
     "id": "5b212974e5661f85",
     "title": "Ukraine Reveals Secret Strikes on Russian Iskander Launchers",
     "link": "https://www.realcleardefense.com/russo-ukraine-war/links/ukraine-reveals-secret-strikes-on-russian-iskander-launchers-2026-12-29",
@@ -410,17 +412,31 @@
     ]
    },
    {
-    "id": "f895bbb1934b50fb",
-    "title": "Kim Says New North Korean ICBM Units to Go on Combat Duty in January",
-    "link": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat/",
-    "date": "2026-12-30T10:46:45Z",
-    "summary": "North Korea's leader has said two newly organized strategic missile units will put mobile intercontinental ballistic missiles on combat duty from January 2027, expanding the country's nuclear-capable missile force.",
+    "id": "cdf276651578bbb2",
+    "title": "CH-NFIRE: Space-Based Interceptor Testing and the Arms Race in Orbit",
+    "link": "https://www.realcleardefense.com/china/links/ch-nfire-space-based-interceptor-testing-and-the-arms-race-in-orbit-2026-12-29",
+    "date": "2026-12-29T05:12:10Z",
+    "summary": "FPRI ... the Chinese test seems to have gone a step further than any previous experiment, firing a projectile from an orbiting satellite towards a missile target.",
+    "source": "realcleardefense",
+    "name": "RealClearDefense",
+    "group": "news",
+    "topics": [
+     "space-missiles",
+     "disarmament",
+     "defence-tech"
+    ]
+   },
+   {
+    "id": "b8dbc29e3a83ff8a",
+    "title": "Northwood Declaration: About 515 Warheads, Two Decision-Makers, No Guarantee for Europe",
+    "link": "https://thedefensepost.com/2027/01/01/northwood-declaration-about-515-warheads-two-decision-makers-no-guarantee-for-europe/",
+    "date": "2027-01-02T02:28:02Z",
+    "summary": "The Northwood Declaration is a July 2025 statement in which the United Kingdom and France said their nuclear forces, while independent, can be coordinated, and that no extreme threat to Europe would go without a response from both.",
     "source": "defensepost",
     "name": "The Defense Post",
     "group": "news",
     "topics": [
-     "nuclear",
-     "space-missiles"
+     "nuclear"
     ]
    }
   ]
